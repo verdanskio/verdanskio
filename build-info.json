@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-28",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 823760539,
-  "pack_sha256": "7fd0173103c971ba0fbaa42c146a9f47583ce88326d2a416739f7de432476c3f",
+  "download_bytes": 802505520,
+  "pack_sha256": "92ced3ecf819ab8493aa03f89ec9bd68063e24ab96e3a74504b598ae1923642c",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,9 +141,29 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Extend menu background bands to fullscreen viewport edges",
+  "latest_change": "Custom startup card; private bot selector 0..125; original MW2019 RGBA8 sky; faster loot and original pickup audio",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
-  "fullscreen_menu_edge_coverage": "PASS: five viewport sizes and resizing"
+  "fullscreen_menu_edge_coverage": "PASS: five viewport sizes and resizing",
+  "bot_selector_range": [
+    0,
+    125
+  ],
+  "native_125_bot_preparation": "PASS; full125 match not tested",
+  "splash_side_crop_pixels": 24,
+  "sky_asset": "MW2019 sky_mp_donetsk 2048x2048",
+  "sky_runtime_encoding": "sqrt RGBM RGBA8",
+  "combined_browser_checks": {
+    "custom_splash_visible": true,
+    "main_menu_ready": true,
+    "lobby_ready": true,
+    "verdansk_ready": true,
+    "chosen_two_bots_used": true,
+    "plane_started": true,
+    "float_linear_extension_disabled": true,
+    "original_sky_visible_without_float_filter_extension": true
+  },
+  "sky_white_fraction_in_browser": 0.05347049302788845,
+  "pickup_original_pcm_check": "PASS"
 }

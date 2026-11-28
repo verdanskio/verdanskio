@@ -121,3 +121,15 @@ Remaining fidelity limits: traversal/fall constants and parts of the animation c
 Application icon placement: the Modern Warfare executable icon is used only for the browser tab and retained for the Windows application/export icon. It is not displayed inside the main menu.
 
 Fullscreen menu correction: header/footer background bands and full-screen shades extend to the viewport edges while menu controls retain their reference layout. Checked at 1920x1003, 1920x1080, 2560x1080, 1280x1024 and 1280x720, including resizing between those dimensions.
+
+## Startup, private match size, sky compatibility and pickup feedback
+
+The startup card now uses the supplied Activision/studios image, with 24 source pixels removed from each side. The card replaces the Godot boot image and also covers browser engine startup. Browser-tab and future Windows application icons retain the Modern Warfare icon; that icon remains absent from the main menu.
+
+Private Match has left/right buttons for **0 through 125 bots**, with the chosen value saved in local settings. The actual match preparation target, countdown population display and loading progress use that value. Native preparation of all 125 actual bot actors was verified; a complete 125-bot match was not tested. Chromium selected two bots through the new buttons and prepared that exact count.
+
+The same recovered **2048x2048 original MW2019 sky_mp_donetsk** texture now uses standard RGBA8 sqrt-RGBM storage instead of a floating-point texture. It is a format conversion of the original HDR pixels, not a replacement cloud image. Source provenance records the quantization error and original HDR hash. Native exposure calibration remains unresolved. Chromium with floating-point linear-filter extensions deliberately unavailable rendered the original clouds rather than an all-white sky. Three native camera directions were also checked.
+
+Crate rewards eject after 0.18 seconds instead of 0.32, with a lower upward impulse and faster downward acceleration. Items become interactable after 0.20 seconds. Collection now dispatches the recovered original **br_pickup_generic** cue, or the original **grenade_pickup** cue for grenades. The imported PCM matches the recovered source sample hashes; a failed or duplicate collection does not play or award the item again. Category-specific aliases take priority when available, with the original generic cue as fallback.
+
+The previous fullscreen menu-band correction remains included. Existing terrain/rendering fidelity limitations, collision-derived navigation and the unidentified aircraft horn are unchanged. The pre-existing Chromium WebGL draw-buffer warnings remain recorded separately from script/JavaScript errors.
