@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-28",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 823759004,
-  "pack_sha256": "fc7cfb0bdd24612e762ceae6ee5e03e418ffdd8cd0165ee6c04f8598799a9ed0",
+  "download_bytes": 823760539,
+  "pack_sha256": "7fd0173103c971ba0fbaa42c146a9f47583ce88326d2a416739f7de432476c3f",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,8 +141,9 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Remove application icon from main menu; retain browser and Windows icon",
+  "latest_change": "Extend menu background bands to fullscreen viewport edges",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
-  "gameplay_validation_base_commit": "0ef1935"
+  "gameplay_validation_base_commit": "0ef1935",
+  "fullscreen_menu_edge_coverage": "PASS: five viewport sizes and resizing"
 }
