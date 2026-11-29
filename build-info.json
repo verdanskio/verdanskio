@@ -1,7 +1,7 @@
 {
   "build_date": "2026-11-29",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 991225078,
+  "download_bytes": 991225811,
   "pack_sha256": "29faddc8a46f1bf623b186b260d371d12cf599846172a82ed5de30a28541074d",
   "checks": {
     "main_menu_ready": true,
