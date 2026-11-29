@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-29",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 986474998,
-  "pack_sha256": "5967d34247949e3be161d7df82c5f7126c183e660e2f568bdc36edc2e7e3566a",
+  "download_bytes": 991225078,
+  "pack_sha256": "29faddc8a46f1bf623b186b260d371d12cf599846172a82ed5de30a28541074d",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Browser audio continuity and sample-buffer reuse; recovered original pistol tactical sprint; loading gradient; source terrain resolution and world texture mipmaps",
+  "latest_change": "Actual browser playtest; short-click firing and HUD readiness; source prop color/UV2 recovery; synchronous scissor-query optimization",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -274,5 +274,30 @@
   "original_single_pistol_tactical_clips": "Recovered and GPU-rendered",
   "world_texture_mipmap_imports": 1690,
   "terrain_color_layer_resolution": 1024,
-  "terrain_original_blend_shader_restored": false
+  "terrain_original_blend_shader_restored": false,
+  "five_bot_round_completed": true,
+  "round_result": "DEFEAT",
+  "standalone_browser_errors": [],
+  "standalone_uses_external_test_patch": false,
+  "source_primary_uv_audit": {
+    "prop_models": 2577,
+    "world_tiles": 230,
+    "surfaces": 40261,
+    "vertices": 5288142
+  },
+  "pack_integrity": {
+    "files": 12257,
+    "all_payload_md5_verified": true,
+    "all_source_or_patch_hashes_match": true,
+    "original_metadata_preserved": true,
+    "size": 950046126
+  },
+  "graphics_query_comparison": {
+    "scene": "stationary post-defeat",
+    "draw_calls": 823,
+    "median_fps_before": 38.0,
+    "median_fps_after": 47.5
+  },
+  "exact_native_material_parity": false,
+  "exact_native_movement_constants": false
 }
