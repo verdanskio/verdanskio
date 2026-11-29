@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-29",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 993889438,
-  "pack_sha256": "f6464da77f5f1ed2d5bb8aedca2762344edf06836554cfd835c2b2ef21f701b6",
+  "download_bytes": 995484318,
+  "pack_sha256": "286e84c83aeec3445ad40d69577202fc5aee5db1e4806d69d1f06a9ac4bbf1af",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -317,7 +317,8 @@
       "cut_key": "C",
       "source_audio": "WZM mp_parachute_cut (original PCM verified)",
       "source_animation": "WZM vm_br_parachute_midair_detatch",
-      "mw2019_exact_parity_verified": false
+      "mw2019_exact_parity_verified": false,
+      "lossless_imported_pcm_verified": true
     },
     "audio": {
       "pickup_routes": "ammo/cash source-linked original samples; weapon/plate original generic; grenade original grenade_pickup",
@@ -333,7 +334,8 @@
       "Exported compiled controller fixture",
       "Original cut audio PCM/rate/frame verification",
       "Original pickup routing/no duplicate and PCM regression",
-      "Production HTML master waveform/overload test at 44.1 and48kHz"
+      "Production HTML master waveform/overload test at 44.1 and48kHz",
+      "Final packed cut WAVs: bit-identical source PCM, rate and channels"
     ],
     "native_movement_code_reconstructed": false
   }
