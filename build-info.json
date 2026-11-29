@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-11-28",
+  "build_date": "2026-11-29",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 802505520,
-  "pack_sha256": "92ced3ecf819ab8493aa03f89ec9bd68063e24ab96e3a74504b598ae1923642c",
+  "download_bytes": 986474998,
+  "pack_sha256": "5967d34247949e3be161d7df82c5f7126c183e660e2f568bdc36edc2e7e3566a",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Custom startup card; private bot selector 0..125; original MW2019 RGBA8 sky; faster loot and original pickup audio",
+  "latest_change": "Browser audio continuity and sample-buffer reuse; recovered original pistol tactical sprint; loading gradient; source terrain resolution and world texture mipmaps",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -165,5 +165,114 @@
     "original_sky_visible_without_float_filter_extension": true
   },
   "sky_white_fraction_in_browser": 0.05347049302788845,
-  "pickup_original_pcm_check": "PASS"
+  "pickup_original_pcm_check": "PASS",
+  "audio_stall_test": {
+    "sample_nodes": [
+      {
+        "loop": true,
+        "length": 48000,
+        "rate": 48000
+      }
+    ],
+    "start": 2.44,
+    "end": 4.261333333333333,
+    "logs": [
+      "[GroupMarkerNotSet(crbug.com/242999)!:A0C02100D41E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.",
+      "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+      "OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL",
+      "Build configuration: Emscripten 4.0.20, single-threaded, no GDExtension support.",
+      "AUDIO_OVERRIDE=1",
+      "AUDIO_DEFAULT_SETTING=0",
+      "[GroupMarkerNotSet(crbug.com/242999)!:A0202200D41E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.",
+      "[GroupMarkerNotSet(crbug.com/242999)!:A0C02100D41E0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.",
+      "[.WebGL-0x3b4c04d65b00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3b4c04d65b00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3b4c04d65b00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "[.WebGL-0x3b4c04d65b00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "STRESS_AUDIO_PLAYING",
+      "STRESS_AUDIO_PLAYING",
+      "STRESS_AUDIO_PLAYING",
+      "STRESS_AUDIO_PLAYING"
+    ],
+    "blocks_during_stall": 608,
+    "silent_blocks": 0,
+    "silent_fraction": 0.0,
+    "segments": [
+      {
+        "t": 2.592,
+        "rms": 0.1862
+      },
+      {
+        "t": 2.699,
+        "rms": 0.1801
+      },
+      {
+        "t": 2.805,
+        "rms": 0.1714
+      },
+      {
+        "t": 2.912,
+        "rms": 0.1661
+      },
+      {
+        "t": 3.019,
+        "rms": 0.1679
+      },
+      {
+        "t": 3.125,
+        "rms": 0.1756
+      },
+      {
+        "t": 3.232,
+        "rms": 0.1837
+      },
+      {
+        "t": 3.339,
+        "rms": 0.1871
+      },
+      {
+        "t": 3.445,
+        "rms": 0.1838
+      },
+      {
+        "t": 3.552,
+        "rms": 0.1757
+      },
+      {
+        "t": 3.659,
+        "rms": 0.168
+      },
+      {
+        "t": 3.765,
+        "rms": 0.166
+      },
+      {
+        "t": 3.872,
+        "rms": 0.1713
+      },
+      {
+        "t": 3.979,
+        "rms": 0.18
+      },
+      {
+        "t": 4.085,
+        "rms": 0.1862
+      },
+      {
+        "t": 4.192,
+        "rms": 0.1862
+      }
+    ],
+    "reuses_decoded_audio_buffer": true
+  },
+  "actual_game_audio_test": {
+    "blocks": 604,
+    "silent_fraction": 0.0,
+    "peak": 0.4890284836292267
+  },
+  "audio_continuity": "PASS",
+  "original_single_pistol_tactical_clips": "Recovered and GPU-rendered",
+  "world_texture_mipmap_imports": 1690,
+  "terrain_color_layer_resolution": 1024,
+  "terrain_original_blend_shader_restored": false
 }

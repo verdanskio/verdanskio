@@ -133,3 +133,15 @@ The same recovered **2048x2048 original MW2019 sky_mp_donetsk** texture now uses
 Crate rewards eject after 0.18 seconds instead of 0.32, with a lower upward impulse and faster downward acceleration. Items become interactable after 0.20 seconds. Collection now dispatches the recovered original **br_pickup_generic** cue, or the original **grenade_pickup** cue for grenades. The imported PCM matches the recovered source sample hashes; a failed or duplicate collection does not play or award the item again. Category-specific aliases take priority when available, with the original generic cue as fallback.
 
 The previous fullscreen menu-band correction remains included. Existing terrain/rendering fidelity limitations, collision-derived navigation and the unidentified aircraft horn are unchanged. The pre-existing Chromium WebGL draw-buffer warnings remain recorded separately from script/JavaScript errors.
+
+## Browser audio, tactical sprint and texture filtering update
+
+Browser audio voices explicitly use sample playback. The custom engine JavaScript now runs forward loops natively in Web Audio rather than restarting them from main-thread ended events, and shares decoded sample buffers between independent playback nodes instead of copying PCM for each shot/footstep. A Web Audio compressor protects the final mix because native Godot bus effects do not process samples. The sample driver also preserves append order when adding audio buses, preventing a circular Master route. Original audio samples remain unchanged.
+
+An automated AudioWorklet regression measured continuous audio during a forced 1.8-second main-thread stall: zero silent blocks after the fix, versus silence throughout the measured stall with the former streaming path. Repeated playback also verified decoded buffer reuse. A complete exported game was checked in Chromium through menu, map loading and aircraft deployment, including a forced stall while actual menu audio played. These are measured continuity checks, not a claim that every device/browser has been audibly evaluated.
+
+The original single-pistol golf17 tactical sprint transition and static additive pose have been recovered and are now composed with its original loop. A native render shows the pistol raised in one hand. Native weapon IK/mask fidelity remains incomplete.
+
+The loading-screen lower gradient spans the viewport and fades in without inset panel edges. Browser terrain now retains the existing source 1024-pixel color layer array and intermediate meshes derived from the original full 4097-height field. Mipmaps are generated for 1690 world/prop texture imports. Three rooftop source textures retain their full available resolution and preserve RGB in alpha-zero pixels. Source pixel values and mip chains were verified from the exported pack.
+
+These changes improve filtering and source-data retention. The original terrain micro-blend shader and some material/mesh fidelity issues remain unresolved; this release does not claim an exact reconstruction of every surface. Existing WebGL draw-buffer warnings remain recorded separately from script/JavaScript errors.

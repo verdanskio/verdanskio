@@ -7,9 +7,30 @@
 'use strict';
 window.__verdanskAudioContexts=[];
 const PreviousContext=window.AudioContext||window.webkitAudioContext;
-if(PreviousContext){window.AudioContext=class extends PreviousContext{constructor(...args){super(...args);window.__verdanskAudioContexts.push(this);}};}
+// Sample playback runs on Web Audio's rendering thread even while assets load.
+// Native Godot bus effects do not process Web samples; protect the final mix here.
+const connectAudioNode=AudioNode.prototype.connect;
+const disconnectAudioNode=AudioNode.prototype.disconnect;
+AudioNode.prototype.connect=function(destination,...ports){
+ const output=this.context.__verdanskMaster;
+ return connectAudioNode.call(this,output&&destination===this.context.destination?output:destination,...ports);
+};
+AudioNode.prototype.disconnect=function(destination,...ports){
+ const output=this.context.__verdanskMaster;
+ if(arguments.length===0)return disconnectAudioNode.call(this);
+ return disconnectAudioNode.call(this,output&&destination===this.context.destination?output:destination,...ports);
+};
+if(PreviousContext){window.AudioContext=class extends PreviousContext{constructor(...args){
+ super(...args);
+ const limiter=this.createDynamicsCompressor();
+ limiter.threshold.value=-6;limiter.knee.value=3;limiter.ratio.value=20;
+ limiter.attack.value=.003;limiter.release.value=.08;
+ connectAudioNode.call(limiter,this.destination);
+ this.__verdanskMaster=limiter;
+ window.__verdanskAudioContexts.push(this);
+}};}
 function resumeVerdanskAudio(){for(const c of window.__verdanskAudioContexts)if(c.state==='suspended')c.resume().catch(()=>{});}window.addEventListener('pointerdown',resumeVerdanskAudio,true);window.addEventListener('keydown',resumeVerdanskAudio,true);
-const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":761344528,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
+const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":945305520,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
 try{username.value=localStorage.getItem('verdanskio.username')||'';}catch{}
 const bootSplash=document.getElementById('engine-splash');let bootShownAt=0;
 function finishBootSplash(){setTimeout(()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{bootSplash.style.display='none';canvas.focus();})),1500);}
