@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-29",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 995484318,
-  "pack_sha256": "286e84c83aeec3445ad40d69577202fc5aee5db1e4806d69d1f06a9ac4bbf1af",
+  "download_bytes": 998359588,
+  "pack_sha256": "665ae7f128667ebe679b2bea5a08fa6a82bae5b9f78a1e3fed9df84a6a05e6a2",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -302,6 +302,45 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-11-29",
+    "scope": "Collision-aware ladder traversal, source X12 ladder poses, one-handed pistol fire, reduced ground movement speeds",
+    "ladder": {
+      "interact_key": "E",
+      "climb_keys": "W/S",
+      "detach_jump": "Space",
+      "uses_original_model_orientation": true,
+      "world_collisions_preserved": true,
+      "top_exit_clearance_tested": true,
+      "blocked_mount_rejected": true,
+      "one_handed_weapon": "X12",
+      "source_clips": [
+        "vm_p24_pi_golf17_ladder_climb_up_wpn",
+        "vm_p24_pi_golf17_ladder_aim_wpn_raise_r_mid"
+      ],
+      "support_arm_preserved_during_fire": true,
+      "original_fire_audio_route": "fire_X12",
+      "exact_ladder_climb_audio_recovered": false,
+      "native_ik_or_blendspace_reconstructed": false
+    },
+    "movement": {
+      "walk_mps": 5,
+      "sprint_mps": 7.5,
+      "tactical_sprint_mps": 9.5,
+      "native_speed_table_verified": false
+    },
+    "tests": [
+      "Packed collision fixture: climb, roof exit, bottom exit, blocked attach",
+      "Packed actual player firing: ammo, shot signal, source fire audio, cooldown, rifle rejection",
+      "GPU original X12 rig: source ladder poses, support-arm mask and recoil",
+      "Final packed slide/parachute C regression",
+      "All changed scripts compile",
+      "Rotated original-placement metadata fixture (45 degrees)",
+      "Packed MW2019 denial route and exact source PCM",
+      "Real browser startup/audio continuity PASS before final equivalent placement-loop optimization"
+    ],
+    "full_map_ladder_match_test_performed": false
+  },
+  "previous_verified_update": {
+    "date": "2026-11-29",
     "scope": "Original pickup cues, transparent Web master limiter, sprint-only slide and C parachute cut",
     "slide": {
       "walking_c_spam_rejected": true,
@@ -338,5 +377,6 @@
       "Final packed cut WAVs: bit-identical source PCM, rate and channels"
     ],
     "native_movement_code_reconstructed": false
-  }
+  },
+  "pack_bytes": 958563376
 }

@@ -1,9 +1,11 @@
-Current update (2026-11-29)
+Current update (2026-11-29): ladders and movement
 
-C now cuts the deployed parachute and transitions to freefall using the recovered original WZM cut cue and detach animation. These assets are verified as WZM sources; identical MW2019 parity is not established.
+Use E near a ladder, W/S to climb, E to detach or Space to jump off. Source ladder orientation is used for attachment. World collisions remain active. The roof exit checks capsule clearance and a supported landing position.
 
-Ground slides require recent forward sprint momentum. Walking plus repeated C presses cannot initiate a slide. Short C taps continue the slide; repeated C during a slide adds no speed. After a slide ends there is an850ms recovery before another slide can start. This input policy is reconstructed, not recovered original native movement code.
+X12 automatically becomes the ladder sidearm where owned. Original WZM X12 climb and weapon-raise keyframes are used. Pistol firing consumes ammo, emits the original fire cue and obeys its rate limit. A reconstructed mask composes original fire-minus-idle recoil over the source ladder pose while preserving the support arm. The previous weapon returns after leaving. Native ladder IK and MW2019 blendspace parity are not established. Exact original ladder climbing/grab audio remains unresolved; no replacement ladder cue is claimed.
 
-Ammo and cash pickups now use their source-linked original samples. Existing original weapon/plate and grenade pickup samples are retained. A transparent Web AudioWorklet limiter replaces the compressor with automatic makeup gain. Normal pickup waveforms are unchanged apart from volume and256-frame delay; overload limiting was tested at44.1 and48kHz.
+Ground movement is lower: walk5m/s, sprint7.5m/s, tactical sprint9.5m/s. These are prototype settings, not verified original native constants.
 
-The additional requested warmup/respawn sequence, MW2019 tactical-map cues, Price drop beep recovery, freefall edge blur and incoming-hit effects are not included in this update.
+Still unfinished from the requested list: airborne combat warmup, MW2019 tactical-map open/close cues, recovered post-Price beep, freefall wind and delayed edge blur, and incoming-damage sounds/textures. Numeric incoming damage already reduces armor before health; this behavior was directly tested. Campaign/co-op denial already routes to original MW2019 ui_select_deny.
+
+The previous sprint-only C slide,850ms recovery, C parachute cut with lossless original WZM audio, corrected original pickup routes and transparent Web master limiter are retained.
