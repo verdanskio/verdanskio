@@ -42,7 +42,7 @@
 window.__verdanskAudioContexts=[];
 const PreviousContext=window.AudioContext||window.webkitAudioContext;
 // Sample playback runs on Web Audio's rendering thread even while assets load.
-// Native Godot bus effects do not process Web samples; protect the final mix here.
+// Preserve normal source waveforms; limit only actual peaks on the audio thread.
 const connectAudioNode=AudioNode.prototype.connect;
 const disconnectAudioNode=AudioNode.prototype.disconnect;
 AudioNode.prototype.connect=function(destination,...ports){
@@ -54,17 +54,41 @@ AudioNode.prototype.disconnect=function(destination,...ports){
  if(arguments.length===0)return disconnectAudioNode.call(this);
  return disconnectAudioNode.call(this,output&&destination===this.context.destination?output:destination,...ports);
 };
+const VERDANSK_LIMITER_PROCESSOR="class VerdanskTransparentLimiter extends AudioWorkletProcessor {\n  constructor() {\n    super();\n    this.delay = 256;\n    this.limit = Math.pow(10, -0.3 / 20);\n    this.buffers = [new Float32Array(this.delay), new Float32Array(this.delay)];\n    this.peaks = new Float32Array(this.delay + 2);\n    this.indices = new Float64Array(this.delay + 2);\n    this.head = 0; this.tail = 0; this.frame = 0; this.slot = 0;\n    this.gain = 1;\n    this.release = 1 - Math.exp(-1 / (0.08 * sampleRate));\n  }\n  process(inputs, outputs) {\n    const input = inputs[0], output = outputs[0], capacity = this.peaks.length;\n    if (!output || output.length === 0) return true;\n    for (let i = 0; i < output[0].length; i++) {\n      let peak = 0;\n      for (let ch = 0; ch < 2; ch++) {\n        const value = input[ch] ? input[ch][i] : 0;\n        peak = Math.max(peak, Math.abs(value));\n      }\n      while (this.head !== this.tail && this.indices[this.head] < this.frame - this.delay) this.head = (this.head + 1) % capacity;\n      while (this.head !== this.tail) {\n        const last = (this.tail + capacity - 1) % capacity;\n        if (this.peaks[last] > peak) break;\n        this.tail = last;\n      }\n      this.peaks[this.tail] = peak; this.indices[this.tail] = this.frame;\n      this.tail = (this.tail + 1) % capacity;\n      const maximum = this.peaks[this.head];\n      const desired = maximum > this.limit ? this.limit / maximum : 1;\n      // A 256-frame lookahead leaves time for a smooth, at-most-64-frame attack.\n      if (desired < this.gain) this.gain = Math.max(desired, this.gain - 1 / 64);\n      else this.gain = Math.min(desired, this.gain + (1 - this.gain) * this.release);\n      for (let ch = 0; ch < output.length; ch++) {\n        const line = this.buffers[ch];\n        if (!line) { output[ch][i] = 0; continue; }\n        const delayed = line[this.slot];\n        line[this.slot] = input[ch] ? input[ch][i] : 0;\n        output[ch][i] = Math.max(-this.limit, Math.min(this.limit, delayed * this.gain));\n      }\n      this.slot = (this.slot + 1) % this.delay; this.frame++;\n    }\n    return true;\n  }\n}\nregisterProcessor('verdansk-transparent-limiter', VerdanskTransparentLimiter);\n";
+// No makeup gain: below the ceiling, original samples retain their waveform.
+function createVerdanskMaster(context) {
+ const input=context.createGain(),output=context.createGain();
+ const fallback=context.createWaveShaper(),fallbackGain=context.createGain();
+ const curve=new Float32Array(65537),limit=Math.pow(10,-.3/20);
+ for(let i=0;i<curve.length;i++)curve[i]=Math.max(-limit,Math.min(limit,2*i/(curve.length-1)-1));
+ fallback.curve=curve;fallback.oversample='none';
+ connectAudioNode.call(input,fallback);connectAudioNode.call(fallback,fallbackGain);
+ connectAudioNode.call(fallbackGain,output);connectAudioNode.call(output,context.destination);
+ context.__verdanskMaster=input;context.__verdanskMasterOutput=output;
+ context.__verdanskLimiterMode='transparent-ceiling-fallback';
+ if(!context.audioWorklet){context.__verdanskMasterReady=Promise.resolve(false);return;}
+ const moduleURL=URL.createObjectURL(new Blob([VERDANSK_LIMITER_PROCESSOR],{type:'text/javascript'}));
+ context.__verdanskMasterReady=context.audioWorklet.addModule(moduleURL).then(()=>{
+  const limiter=new AudioWorkletNode(context,'verdansk-transparent-limiter',{channelCount:2,channelCountMode:'explicit',outputChannelCount:[2]});
+  const activeGain=context.createGain();activeGain.gain.value=0;
+  connectAudioNode.call(input,limiter);connectAudioNode.call(limiter,activeGain);connectAudioNode.call(activeGain,output);
+  // Prime the lookahead before the one-time startup handover.
+  const at=context.currentTime+.02;
+  fallbackGain.gain.setValueAtTime(1,at);fallbackGain.gain.linearRampToValueAtTime(0,at+.005);
+  activeGain.gain.setValueAtTime(0,at);activeGain.gain.linearRampToValueAtTime(1,at+.005);
+  context.__verdanskLimiterMode='transparent-audio-worklet';
+  const tidy=()=>{if(context.state==='closed')return;if(context.currentTime<at+.01){setTimeout(tidy,80);return;}try{disconnectAudioNode.call(input,fallback);disconnectAudioNode.call(fallbackGain,output);}catch{}};setTimeout(tidy,80);
+  return true;
+ }).catch(error=>{console.warn('Audio limiter fallback:',error);return false;}).finally(()=>URL.revokeObjectURL(moduleURL));
+}
+
 if(PreviousContext){window.AudioContext=class extends PreviousContext{constructor(...args){
  super(...args);
- const limiter=this.createDynamicsCompressor();
- limiter.threshold.value=-6;limiter.knee.value=3;limiter.ratio.value=20;
- limiter.attack.value=.003;limiter.release.value=.08;
- connectAudioNode.call(limiter,this.destination);
- this.__verdanskMaster=limiter;
+ createVerdanskMaster(this);
  window.__verdanskAudioContexts.push(this);
 }};}
 function resumeVerdanskAudio(){for(const c of window.__verdanskAudioContexts)if(c.state==='suspended')c.resume().catch(()=>{});}window.addEventListener('pointerdown',resumeVerdanskAudio,true);window.addEventListener('keydown',resumeVerdanskAudio,true);
-const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":950046126,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
+const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":954374684,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
 try{username.value=localStorage.getItem('verdanskio.username')||'';}catch{}
 const bootSplash=document.getElementById('engine-splash');let bootShownAt=0;
 function finishBootSplash(){setTimeout(()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{bootSplash.style.display='none';canvas.focus();})),1500);}

@@ -1,0 +1,9 @@
+Current update (2026-11-29)
+
+C now cuts the deployed parachute and transitions to freefall using the recovered original WZM cut cue and detach animation. These assets are verified as WZM sources; identical MW2019 parity is not established.
+
+Ground slides require recent forward sprint momentum. Walking plus repeated C presses cannot initiate a slide. Short C taps continue the slide; repeated C during a slide adds no speed. After a slide ends there is an850ms recovery before another slide can start. This input policy is reconstructed, not recovered original native movement code.
+
+Ammo and cash pickups now use their source-linked original samples. Existing original weapon/plate and grenade pickup samples are retained. A transparent Web AudioWorklet limiter replaces the compressor with automatic makeup gain. Normal pickup waveforms are unchanged apart from volume and256-frame delay; overload limiting was tested at44.1 and48kHz.
+
+The additional requested warmup/respawn sequence, MW2019 tactical-map cues, Price drop beep recovery, freefall edge blur and incoming-hit effects are not included in this update.

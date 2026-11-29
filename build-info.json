@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-29",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 991225811,
-  "pack_sha256": "29faddc8a46f1bf623b186b260d371d12cf599846172a82ed5de30a28541074d",
+  "download_bytes": 993889438,
+  "pack_sha256": "f6464da77f5f1ed2d5bb8aedca2762344edf06836554cfd835c2b2ef21f701b6",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -299,5 +299,42 @@
     "median_fps_after": 47.5
   },
   "exact_native_material_parity": false,
-  "exact_native_movement_constants": false
+  "exact_native_movement_constants": false,
+  "latest_update": {
+    "date": "2026-11-29",
+    "scope": "Original pickup cues, transparent Web master limiter, sprint-only slide and C parachute cut",
+    "slide": {
+      "walking_c_spam_rejected": true,
+      "sprint_momentum_required": true,
+      "minimum_speed_mps": 6.5,
+      "recent_sprint_grace_ms": 180,
+      "recovery_ms": 850,
+      "short_c_tap_continues_slide": true,
+      "repeat_c_during_slide_ignored": true,
+      "speed_boost_injection_removed": true
+    },
+    "parachute": {
+      "cut_key": "C",
+      "source_audio": "WZM mp_parachute_cut (original PCM verified)",
+      "source_animation": "WZM vm_br_parachute_midair_detatch",
+      "mw2019_exact_parity_verified": false
+    },
+    "audio": {
+      "pickup_routes": "ammo/cash source-linked original samples; weapon/plate original generic; grenade original grenade_pickup",
+      "master": "Transparent AudioWorklet lookahead limiter, no makeup gain",
+      "normal_original_waveform_error": 0,
+      "tested_sample_rates": [
+        44100,
+        48000
+      ]
+    },
+    "tests": [
+      "Actual controller methods and key events in grounded physics fixture",
+      "Exported compiled controller fixture",
+      "Original cut audio PCM/rate/frame verification",
+      "Original pickup routing/no duplicate and PCM regression",
+      "Production HTML master waveform/overload test at 44.1 and48kHz"
+    ],
+    "native_movement_code_reconstructed": false
+  }
 }
