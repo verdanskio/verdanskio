@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-30",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 974691548,
-  "pack_sha256": "f6bb69310b30cf97d6196b321353970162bf2af0f6bb2ccc80035d7ad982f4b9",
+  "download_bytes": 974885628,
+  "pack_sha256": "506e893915756159763c74fffc800528792830c5e519823d685f185c688de2a8",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "high-resolution-selectable-operators-parachute-loot-menu-fixes",
+  "revision": "manual-loot-roof-drop-mp5-ladder-lods-original-menu-video",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -396,13 +396,32 @@
     "original_canopy_wind_samples": true,
     "loot_model_bounds_floor_collision": true,
     "manual_loot_reach_meters": 3.0,
-    "tactical_map_layout": true
+    "tactical_map_layout": true,
+    "manual_loot_only": true,
+    "front_side_crate_ejection": true,
+    "post_slide_sprint_reset": true,
+    "roof_falls_keep_weapon": true,
+    "roof_parachute_eligibility_approx_meters": 9.5,
+    "space_no_longer_cuts_parachute": true,
+    "c_cuts_parachute": true,
+    "original_mp5_walk_and_sprint_streams": true,
+    "mp5_shared_bone_pointer_resolution": "unique original array matching all MP5 channel counts; native pointer relocation not independently reconstructed",
+    "common_original_weapon_idle_layers": true,
+    "automatic_ladder_forward_approach": true,
+    "pistol_ads_on_ladder": true,
+    "hold_shift_keeps_tactical_sprint": true,
+    "dynamic_camera_wall_clearance": true,
+    "original_mw2019_gray_plate_icon": true,
+    "generated_mesh_lod_toggle": true,
+    "original_mw2019_blurred_browser_intro_video": true,
+    "large_frame_fov_and_viewmodel_overshoot_fixed": true
   },
   "remaining_work": {
     "roof_auto_chute_threshold_native_parity": false,
-    "all_loot_manual_only": false,
-    "mw2019_flat_plate_inventory_icon": false,
+    "all_loot_manual_only": true,
+    "mw2019_flat_plate_inventory_icon": true,
     "all_fps_issues_resolved": false,
-    "exact_native_gameplay_parity": false
+    "exact_native_gameplay_parity": false,
+    "original_wzm_grenade_detonation_audio_recovered": false
   }
 }

@@ -1,0 +1,8 @@
+{
+  "source": "Original MW2019 main_menu.bik decoded to existing main_menu.ogv",
+  "source_decoded_sha256": "b283899484630e8f0af61a79410ed82dc0b347efe7482f450ebec285fda4bc9d",
+  "browser_file": "intro-menu.mp4",
+  "browser_sha256": "425fd97ea1a5ca34b8d44f8492d1f44a55b778508e6393a2c0878c24fb645984",
+  "blur": "CSS 5px; original content unchanged",
+  "webm_sha256": "6758f547be204885679eb1ab3e8a77a3d7a4580ae1503a344570dbdba4146d01"
+}
