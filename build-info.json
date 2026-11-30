@@ -1,8 +1,8 @@
 {
   "build_date": "2026-11-30",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 974885628,
-  "pack_sha256": "506e893915756159763c74fffc800528792830c5e519823d685f185c688de2a8",
+  "download_bytes": 983504104,
+  "pack_sha256": "c748a26acfb578a57e188bafd10e1972ce7c91774231a6fe956eb3c54021ad9a",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "manual-loot-roof-drop-mp5-ladder-lods-original-menu-video",
+  "revision": "privacy-audited-minimap-vault-canopy-streaming",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -397,6 +397,26 @@
     "loot_model_bounds_floor_collision": true,
     "manual_loot_reach_meters": 3.0,
     "tactical_map_layout": true,
+    "shift_stands_from_crouch": true,
+    "settings_rows_do_not_overlap": true,
+    "static_isolated_weapon_hud_icons": true,
+    "weapon_switch_clears_stale_locomotion": true,
+    "ladder_ads_does_not_overwrite_normal_ads": true,
+    "auto_reload_toggle": true,
+    "original_wzm_rpg_model_animations_materials_and_pcm": true,
+    "rpg_trail_original_wzm_atlas": true,
+    "rpg_trail_emission_reconstructed": true,
+    "rpg_splash_damage_and_ballistics_reconstructed": true,
+    "rpg_blast_visual_scale": 2,
+    "menu_hover_gain_db": 4,
+    "loot_information_card": true,
+    "loot_and_crate_outline_halo": true,
+    "crate_single_open_xp": 100,
+    "c_cancel_slide_stands": true,
+    "sprint_jump_hold_c_queues_slide": true,
+    "grenade_model_center_follows_palm": true,
+    "hitmarker_text_encoding_fixed": true,
+    "cash_white_above_squad_gradient": true,
     "manual_loot_only": true,
     "front_side_crate_ejection": true,
     "post_slide_sprint_reset": true,
@@ -414,7 +434,15 @@
     "original_mw2019_gray_plate_icon": true,
     "generated_mesh_lod_toggle": true,
     "original_mw2019_blurred_browser_intro_video": true,
-    "large_frame_fov_and_viewmodel_overshoot_fixed": true
+    "large_frame_fov_and_viewmodel_overshoot_fixed": true,
+    "round_minimap_across_four_aspects": true,
+    "timer_centered_below_minimap": true,
+    "one_hand_source_vault_contact": true,
+    "parachute_hand_grip_alignment": true,
+    "parachute_only_hold_A_camera": true,
+    "foliage_source_opacity_masks": true,
+    "nearest_streaming_priority": true,
+    "crouch_debounce": true
   },
   "remaining_work": {
     "roof_auto_chute_threshold_native_parity": false,
@@ -422,6 +450,23 @@
     "mw2019_flat_plate_inventory_icon": true,
     "all_fps_issues_resolved": false,
     "exact_native_gameplay_parity": false,
+    "original_mw2019_forest_lobby_background_and_animation": false,
+    "original_full_resolution_bullet_mask_recovered": false,
+    "exact_native_rpg_ballistics": false,
     "original_wzm_grenade_detonation_audio_recovered": false
+  },
+  "privacy": {
+    "personal_documents_in_export": false,
+    "local_account_paths_in_export": false,
+    "credential_patterns_detected": false,
+    "export_metadata_paths_removed": true,
+    "audited_pack_entries": 12583,
+    "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
+  },
+  "pending_current_work": {
+    "all_wzm_weapons_playable": false,
+    "native_wzm_gas_timings_and_visual_audio_parity": false,
+    "gas_enabled_in_regular_matches": false,
+    "full_world_memory_leak_free_verified": false
   }
 }

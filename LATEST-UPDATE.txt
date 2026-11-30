@@ -1,11 +1,7 @@
-Current update (2026-11-29): ladders and movement
+Verdanskio - 30 November 2026
 
-Use E near a ladder, W/S to climb, E to detach or Space to jump off. Source ladder orientation is used for attachment. World collisions remain active. The roof exit checks capsule clearance and a supported landing position.
+Privacy-audited game build. Local development paths removed from exported asset metadata. No personal documents or credentials detected by the release inventory and pattern scan.
 
-X12 automatically becomes the ladder sidearm where owned. Original WZM X12 climb and weapon-raise keyframes are used. Pistol firing consumes ammo, emits the original fire cue and obeys its rate limit. A reconstructed mask composes original fire-minus-idle recoil over the source ladder pose while preserving the support arm. The previous weapon returns after leaving. Native ladder IK and MW2019 blendspace parity are not established. Exact original ladder climbing/grab audio remains unresolved; no replacement ladder cue is claimed.
+Round minimap at four screen aspect ratios, centered timer, original one-hand vault action with reconstructed hand contact, improved parachute grips and body visibility, parachute-only hold-A camera, original foliage opacity masks, nearest-first streaming and crouch debounce.
 
-Ground movement is lower: walk5m/s, sprint7.5m/s, tactical sprint9.5m/s. These are prototype settings, not verified original native constants.
-
-Still unfinished from the requested list: airborne combat warmup, MW2019 tactical-map open/close cues, recovered post-Price beep, freefall wind and delayed edge blur, and incoming-damage sounds/textures. Numeric incoming damage already reduces armor before health; this behavior was directly tested. Campaign/co-op denial already routes to original MW2019 ui_select_deny.
-
-The previous sprint-only C slide,850ms recovery, C parachute cut with lossless original WZM audio, corrected original pickup routes and transparent Web master limiter are retained.
+Original engine parity remains incomplete. Additional recovered weapons are not all playable. Gas native timing, visual and audio recovery remains pending, and experimental gas stays disabled in normal matches. Full-map FPS and memory leak freedom are not established.
