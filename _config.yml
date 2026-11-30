@@ -1,0 +1,6 @@
+# Optional operator files are served from the same public repository through its raw CDN.
+# Keep them outside the Pages artifact and the game startup download.
+exclude:
+  - operator-assets
+  - README.md
+  - README.txt
