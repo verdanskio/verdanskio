@@ -1,2 +1,4 @@
 *.pck binary
 *.wasm binary
+
+operator-assets/* binary

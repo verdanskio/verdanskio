@@ -37,7 +37,7 @@
   }
 })();
 
-</script><script src="index.js?v=f3b01f0278d2299c"></script><script>
+</script><script src="index.js?v=899f4487dca0f4e9"></script><script>
 'use strict';
 window.__verdanskAudioContexts=[];
 const PreviousContext=window.AudioContext||window.webkitAudioContext;
@@ -88,7 +88,7 @@ if(PreviousContext){window.AudioContext=class extends PreviousContext{constructo
  window.__verdanskAudioContexts.push(this);
 }};}
 function resumeVerdanskAudio(){for(const c of window.__verdanskAudioContexts)if(c.state==='suspended')c.resume().catch(()=>{});}window.addEventListener('pointerdown',resumeVerdanskAudio,true);window.addEventListener('keydown',resumeVerdanskAudio,true);
-const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":958579824,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
+const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":974691548,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
 try{username.value=localStorage.getItem('verdanskio.username')||'';}catch{}
 const bootSplash=document.getElementById('engine-splash');let bootShownAt=0;
 function finishBootSplash(){setTimeout(()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{bootSplash.style.display='none';canvas.focus();})),1500);}

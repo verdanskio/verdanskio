@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-11-29",
+  "build_date": "2026-11-30",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 998376036,
-  "pack_sha256": "1b7b9ddcc69d56440451875900fedaf83120c44b84ac85c805974bfe47a35858",
+  "download_bytes": 974691548,
+  "pack_sha256": "f6bb69310b30cf97d6196b321353970162bf2af0f6bb2ccc80035d7ad982f4b9",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "original-slide-legs-bot-loot-xp-and-bounded-landing",
+  "revision": "high-resolution-selectable-operators-parachute-loot-menu-fixes",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -378,5 +378,31 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 958579824
+  "pack_bytes": 958579824,
+  "operators": {
+    "validated_skins": 149,
+    "operator_groups": 69,
+    "original_high_mip_textures": 1805,
+    "loading": "Optional original models and textures requested on demand with size and SHA256 verification",
+    "complete_original_catalog": false
+  },
+  "current_release_fixes": {
+    "menu_tabs_clickable": true,
+    "equip_and_settings_preserve_fullscreen": true,
+    "freefall_hands": true,
+    "manual_rooftop_parachute": true,
+    "auto_parachute_setting": true,
+    "canopy_gunfire_blocked": true,
+    "original_canopy_wind_samples": true,
+    "loot_model_bounds_floor_collision": true,
+    "manual_loot_reach_meters": 3.0,
+    "tactical_map_layout": true
+  },
+  "remaining_work": {
+    "roof_auto_chute_threshold_native_parity": false,
+    "all_loot_manual_only": false,
+    "mw2019_flat_plate_inventory_icon": false,
+    "all_fps_issues_resolved": false,
+    "exact_native_gameplay_parity": false
+  }
 }
