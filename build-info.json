@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-01",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1092490836,
-  "pack_sha256": "89f6ceddad002b903d9084b82d99a3287f5da1f56b9af2f96e1e868bb19f3492",
+  "download_bytes": 1092507972,
+  "pack_sha256": "587d923b58347051250cb760b0a4667fe35d7875012f382443be04136d215b6c",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -479,7 +479,8 @@
     "two_equipped_spawn_plates": true,
     "pistol_only_live_spawn": true,
     "menu_weapon_warmup_only": true,
-    "readable_operator_skin_labels": true
+    "readable_operator_skin_labels": true,
+    "map_pin_tip_anchor": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
