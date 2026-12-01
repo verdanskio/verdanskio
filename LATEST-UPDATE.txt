@@ -1,3 +1,9 @@
+Verdanskio - world-anchored loot information
+
+Loot information is now attached above the actual visible item rather than fixed at the crosshair. It follows camera movement and item position/rotation, uses the actual item name/category/rarity and disappears when collected, reserved, freed, out of range or offscreen. UI scaling remains readable across resolutions without clamping the card to screen edges.
+
+Native and packaged GPU tests passed. Full pack privacy scan: no findings.
+
 Verdanskio - 1 December 2026
 
 Tested update: original scope lens alignment and viewport UVs; low-altitude C-hold landing slide (within 3 meters, requires forward momentum); original MW2019 directional hit texture tinted red; INFO in menu and pause settings with t.me/warzonerevived; original armor plate hidden at its insertion notify.

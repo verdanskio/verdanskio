@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-01",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1092854192,
-  "pack_sha256": "89e2fb112a59478976372af15d9e7501a761f4889f7c3b5a4dfc5d2653e1a0f8",
+  "download_bytes": 1092864812,
+  "pack_sha256": "cc39bac93189d0a1d64fc358fcd2e5b11b82669462adf2945b4d57459f12b7ad",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -488,7 +488,10 @@
     "settings_info_telegram": true,
     "prepared_nearest_crate_rewards": true,
     "loot_one_item_per_frame": true,
-    "armor_plate_hidden_at_insert_notify": true
+    "armor_plate_hidden_at_insert_notify": true,
+    "loot_information_anchored_to_visible_world_model": true,
+    "loot_information_follows_camera_and_item_motion": true,
+    "loot_information_hidden_when_collected_or_offscreen": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -513,6 +516,7 @@
     ],
     "crate_open_ms_in_fixture": 3.539,
     "prepared_item_release_ms_in_fixture": 0.025,
-    "full_match_browser_performance_measured": false
+    "full_match_browser_performance_measured": false,
+    "world_anchored_loot_information_native_and_packaged_gpu": "passed"
   }
 }
