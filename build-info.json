@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-11-30",
+  "build_date": "2026-12-01",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 983504104,
-  "pack_sha256": "c748a26acfb578a57e188bafd10e1972ce7c91774231a6fe956eb3c54021ad9a",
+  "download_bytes": 1092490836,
+  "pack_sha256": "89f6ceddad002b903d9084b82d99a3287f5da1f56b9af2f96e1e868bb19f3492",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 12583,
+    "audited_pack_entries": 13401,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -468,5 +468,30 @@
     "native_wzm_gas_timings_and_visual_audio_parity": false,
     "gas_enabled_in_regular_matches": false,
     "full_world_memory_leak_free_verified": false
+  },
+  "latest_verified_changes": {
+    "bot_parachute_deployment": true,
+    "finite_height_fallback": true,
+    "mountain_snow_transition": true,
+    "map_ping_terrain_height": true,
+    "set_timer_command": true,
+    "solo_extraction_scene": true,
+    "two_equipped_spawn_plates": true,
+    "pistol_only_live_spawn": true,
+    "menu_weapon_warmup_only": true,
+    "readable_operator_skin_labels": true
+  },
+  "limitations": {
+    "exact_mw2019_engine_parity": false,
+    "three_pilot_materials_use_documented_original_asset_fallbacks": true,
+    "native_compass_registration_fully_verified": false,
+    "additional_85_weapon_sets_browser_ready": false
+  },
+  "uploaded_weapon_sets": {
+    "sets": 85,
+    "files": 3511,
+    "bytes": 412204997,
+    "privacy_scanned": true,
+    "browser_runtime_connected": false
   }
 }

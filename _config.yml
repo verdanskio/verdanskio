@@ -4,3 +4,5 @@ exclude:
   - operator-assets
   - README.md
   - README.txt
+  - game-data
+  - weapon-assets

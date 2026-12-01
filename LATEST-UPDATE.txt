@@ -1,7 +1,11 @@
-Verdanskio - 30 November 2026
+Verdanskio - 1 December 2026
 
-Privacy-audited game build. Local development paths removed from exported asset metadata. No personal documents or credentials detected by the release inventory and pattern scan.
+Tested fixes: repeat bot parachute deployment, high-mountain snow transition, terrain-height map pings without streamed collision, set_timer <seconds> during prematch, readable operator skin labels, two equipped spawn plates and pistol-only live deployment. Menu weapon selection is used for warmup.
 
-Round minimap at four screen aspect ratios, centered timer, original one-hand vault action with reconstructed hand contact, improved parachute grips and body visibility, parachute-only hold-A camera, original foliage opacity masks, nearest-first streaming and crouch debounce.
+Original recovered MW2019 solo helicopter extraction shots and audio are connected to the final kill, followed by results controls. Rendering is adapted to Godot; three original pilot material definitions remain unavailable and use documented source-asset fallbacks.
 
-Original engine parity remains incomplete. Additional recovered weapons are not all playable. Gas native timing, visual and audio recovery remains pending, and experimental gas stays disabled in normal matches. Full-map FPS and memory leak freedom are not established.
+The final pack was inventoried, hashed and scanned for personal documents, user paths, credential patterns and development paths. Local test profiles and reports are not included.
+
+Remaining limitations: full native compass registration and exact engine parity are not verified. The additional 85 weapon sets remain local and are not advertised as browser-ready. Full-map memory-leak freedom and native gas timing parity are not established.
+
+85 additional source weapon sets are uploaded separately, with sanitized metadata and validated file hashes. Their browser gameplay loading is not connected yet.
