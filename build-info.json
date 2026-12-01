@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-01",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1092507972,
-  "pack_sha256": "587d923b58347051250cb760b0a4667fe35d7875012f382443be04136d215b6c",
+  "download_bytes": 1092854192,
+  "pack_sha256": "89e2fb112a59478976372af15d9e7501a761f4889f7c3b5a4dfc5d2653e1a0f8",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13401,
+    "audited_pack_entries": 13404,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -480,7 +480,15 @@
     "pistol_only_live_spawn": true,
     "menu_weapon_warmup_only": true,
     "readable_operator_skin_labels": true,
-    "map_pin_tip_anchor": true
+    "map_pin_tip_anchor": true,
+    "original_scope_lens_alignment_and_uvs": true,
+    "scope_render_disabled_when_not_aiming": true,
+    "near_ground_parachute_landing_slide": true,
+    "original_red_directional_damage_texture": true,
+    "settings_info_telegram": true,
+    "prepared_nearest_crate_rewards": true,
+    "loot_one_item_per_frame": true,
+    "armor_plate_hidden_at_insert_notify": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -494,5 +502,17 @@
     "bytes": 412204997,
     "privacy_scanned": true,
     "browser_runtime_connected": false
+  },
+  "latest_validation": {
+    "native_gpu": "passed",
+    "packaged_gpu": "passed",
+    "source_weapon_models_audited": 90,
+    "actual_original_optics_configured": [
+      "KAR98K",
+      "p38_dm_crossbow"
+    ],
+    "crate_open_ms_in_fixture": 3.539,
+    "prepared_item_release_ms_in_fixture": 0.025,
+    "full_match_browser_performance_measured": false
   }
 }

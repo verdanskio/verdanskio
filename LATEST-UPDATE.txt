@@ -1,9 +1,13 @@
 Verdanskio - 1 December 2026
 
-Tested fixes: repeat bot parachute deployment, high-mountain snow transition, terrain-height map pings without streamed collision, set_timer <seconds> during prematch, readable operator skin labels, two equipped spawn plates and pistol-only live deployment. Menu weapon selection is used for warmup.
+Tested update: original scope lens alignment and viewport UVs; low-altitude C-hold landing slide (within 3 meters, requires forward momentum); original MW2019 directional hit texture tinted red; INFO in menu and pause settings with t.me/warzonerevived; original armor plate hidden at its insertion notify.
 
-Original recovered MW2019 solo helicopter extraction shots and audio are connected to the final kill, followed by results controls. Rendering is adapted to Godot; three original pilot material definitions remain unavailable and use documented source-asset fallbacks.
+Crate opening now reuses a warmed original actor/animation and prepares only one nearby crate's rewards. Loot is released one item per frame after the original ejection delay. Hidden prepared loot cannot be picked up and is freed when leaving range. Original opening/pickup audio and +100 XP remain enabled.
 
-The final pack was inventoried, hashed and scanned for personal documents, user paths, credential patterns and development paths. Local test profiles and reports are not included.
+Native and packaged GPU regressions passed. The isolated prepared-crate test measured about 3.5 ms to open and 0.03 ms to release one prepared item; these are fixture measurements, not full-match browser FPS guarantees.
 
-Remaining limitations: full native compass registration and exact engine parity are not verified. The additional 85 weapon sets are uploaded separately, with sanitized metadata and file hashes; browser gameplay loading is not connected yet. Full-map memory-leak freedom and native gas timing parity are not established.
+All 90 available source weapon models were examined. Actual lens surfaces are configured for KAR98K and the integrated crossbow optic. Other supplied models retain their original iron sights. Magnification/reticle presentation is adapted to Godot; literal MW2019 engine-code parity is not claimed.
+
+The pack was inventoried, hashed and scanned for personal documents, account paths, credentials and development paths: no findings. Local profiles and test reports are excluded.
+
+85 additional weapon sets remain uploaded separately. Their browser gameplay loading is not connected yet. Previous extraction, spawn, bot parachute, terrain and map-ping fixes remain included.
