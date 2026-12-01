@@ -499,7 +499,8 @@
     "original_first_person_parachute_viewmodel": true,
     "original_canopy_grip_triangles": true,
     "compact_high_window_vault": true,
-    "original_alder_and_salsola_opacity_masks": true
+    "original_alder_and_salsola_opacity_masks": true,
+    "browser_splash_log_independent_completion": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -527,6 +528,7 @@
     "full_match_browser_performance_measured": false,
     "world_anchored_loot_information_native_and_packaged_gpu": "passed",
     "death_orbit_window_bush_native_and_packaged_gpu": "passed",
-    "death_camera_gulag_redeploy_regression": "passed"
+    "death_camera_gulag_redeploy_regression": "passed",
+    "browser_boot_without_menu_log": "passed"
   }
 }

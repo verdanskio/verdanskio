@@ -1,3 +1,5 @@
+Browser startup hotfix: the Activision overlay no longer waits indefinitely for an optional menu log. Successful engine startup also completes the overlay; duplicate readiness, startup failure and early exit cases are tested. The existing game data is unchanged.
+
 Camera, parachute, window and foliage update
 
 Lethal damage now transitions to a third-person camera focused on the player's body before the Gulag transition. The camera resets on redeployment; final defeat and warm-up respawns retain their match rules. The camera and collision logic are Godot adaptations using the recovered WZM body transition, not literal MW2019 engine code.
