@@ -1,3 +1,13 @@
+Camera, parachute, window and foliage update
+
+Lethal damage now transitions to a third-person camera focused on the player's body before the Gulag transition. The camera resets on redeployment; final defeat and warm-up respawns retain their match rules. The camera and collision logic are Godot adaptations using the recovered WZM body transition, not literal MW2019 engine code.
+
+Holding A while parachuting now slowly orbits the camera; mouse movement adjusts the orbit independently from player heading. The correct original first-person parachute model is used with original source grip triangles retained, rather than rendering the world-model pack through the first-person body.
+
+High window vaults use a compact collision silhouette during the recovered source animation, then restore standing clearance. Blocked openings still reject traversal. The original slot-5 opacity masks are restored for alder and salsola bushes; original leaf pixels, meshes and UVs are retained.
+
+Native and packaged GPU regressions passed, including original Gulag intro/countdown, duel victory, redeployment and second-death final defeat. Full pack privacy scan: no findings.
+
 INFO language update: Telegram information is now in English in both the main-menu settings and pause-menu settings.
 
 Verdanskio - world-anchored loot information

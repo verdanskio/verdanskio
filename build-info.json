@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-01",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1092900364,
-  "pack_sha256": "80e2cbbc1892e7d7779efbdc5c9d6da3664c016f106d7b770dbe3db7d5d85444",
+  "download_bytes": 1093021468,
+  "pack_sha256": "e5ee1aa81e110914bd918cb52747905aa11f2b64463d956535647f1926e6bf3c",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13404,
+    "audited_pack_entries": 13409,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -492,7 +492,14 @@
     "loot_information_anchored_to_visible_world_model": true,
     "loot_information_follows_camera_and_item_motion": true,
     "loot_information_hidden_when_collected_or_offscreen": true,
-    "telegram_info_english_in_menu_and_pause": true
+    "telegram_info_english_in_menu_and_pause": true,
+    "third_person_body_focus_on_death": true,
+    "death_camera_before_gulag": true,
+    "parachute_hold_a_camera_orbit": true,
+    "original_first_person_parachute_viewmodel": true,
+    "original_canopy_grip_triangles": true,
+    "compact_high_window_vault": true,
+    "original_alder_and_salsola_opacity_masks": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -518,6 +525,8 @@
     "crate_open_ms_in_fixture": 3.539,
     "prepared_item_release_ms_in_fixture": 0.025,
     "full_match_browser_performance_measured": false,
-    "world_anchored_loot_information_native_and_packaged_gpu": "passed"
+    "world_anchored_loot_information_native_and_packaged_gpu": "passed",
+    "death_orbit_window_bush_native_and_packaged_gpu": "passed",
+    "death_camera_gulag_redeploy_regression": "passed"
   }
 }
