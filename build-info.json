@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-01",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1092864812,
-  "pack_sha256": "cc39bac93189d0a1d64fc358fcd2e5b11b82669462adf2945b4d57459f12b7ad",
+  "download_bytes": 1092900364,
+  "pack_sha256": "80e2cbbc1892e7d7779efbdc5c9d6da3664c016f106d7b770dbe3db7d5d85444",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -491,7 +491,8 @@
     "armor_plate_hidden_at_insert_notify": true,
     "loot_information_anchored_to_visible_world_model": true,
     "loot_information_follows_camera_and_item_motion": true,
-    "loot_information_hidden_when_collected_or_offscreen": true
+    "loot_information_hidden_when_collected_or_offscreen": true,
+    "telegram_info_english_in_menu_and_pause": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,

@@ -1,3 +1,5 @@
+INFO language update: Telegram information is now in English in both the main-menu settings and pause-menu settings.
+
 Verdanskio - world-anchored loot information
 
 Loot information is now attached above the actual visible item rather than fixed at the crosshair. It follows camera movement and item position/rotation, uses the actual item name/category/rarity and disappears when collected, reserved, freed, out of range or offscreen. UI scaling remains readable across resolutions without clamping the card to screen edges.
