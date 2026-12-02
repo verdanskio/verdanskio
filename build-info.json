@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1093396244,
-  "pack_sha256": "830d524ced47b84b1f8bf9b51d7232a50790d04bcece26dadced3e2694e7ace8",
+  "download_bytes": 1094860732,
+  "pack_sha256": "3888e60b907c5389dfb60dc08de0470fc55baae022598fda9c6e2949e4ba487a",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13409,
+    "audited_pack_entries": 13412,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -510,7 +510,13 @@
     "persistent_original_peripheral_mountains": true,
     "mountains_ready_before_warmup_and_flight": true,
     "peripheral_and_nearby_shared_source_snow": true,
-    "complete_mountain_camera_range": true
+    "complete_mountain_camera_range": true,
+    "first_person_canopy_world_frame": true,
+    "warmup_black_fade_original_aircraft_movie": true,
+    "original_mp_donetsk_c130_intro_frames": true,
+    "original_movie_then_interactive_flight": true,
+    "death_camera_all_elimination_paths": true,
+    "death_camera_freecam_reset": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -549,6 +555,16 @@
     "flight_route_positions": 3,
     "flight_camera_directions": 4,
     "peripheral_models": 10,
-    "original_peripheral_placements_preserved": true
+    "original_peripheral_placements_preserved": true,
+    "intro_canopy_death_native_gpu": "passed",
+    "intro_canopy_death_packaged_gpu": "passed",
+    "intro_movie_visual_decode": "passed",
+    "first_person_cloth_camera_pitches": 3,
+    "death_routes": [
+      "bullet",
+      "fall",
+      "direct_elimination",
+      "gulag_loss"
+    ]
   }
 }

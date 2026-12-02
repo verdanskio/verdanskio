@@ -1,5 +1,15 @@
 Verdanskio - 2 December 2026
 
+Warm-up now fades to black, plays the original MW2019 mp_donetsk_c130_intro movie and hands off to the existing interactive aircraft scene. The source movie is 4K Bink 2; browser playback uses a metadata-free 720p Theora conversion of its original frames. Existing original infil music accompanies the silent source video. Jumping stays locked through the movie and the subsequent Price briefing/drop signal. Fade and runtime hand-off are Godot adaptations. Native squad/interior cinematic choreography is not restored by this change.
+
+First-person cloth uses the stabilized world canopy frame while original camera-space hand animations and hand-grip constraints remain enabled. Looking up and down no longer tips the cloth sideways. World cloth rotation and grip constraints are checked at three camera pitches.
+
+Death camera now covers bullet damage, falls, direct elimination and Gulag loss. Parachute freecam resets on death and cannot return the camera to first person. The camera slowly orbits the original downed body, hides the first-person render pass and resets on respawn.
+
+Native and packaged GPU regressions cover real movie playback/end, transition locks, first-person cloth alignment, hand grips, four elimination routes, body focus and orbit. Visual decode checks and the full-pack privacy scan passed.
+
+Verdanskio - 2 December 2026
+
 The ten original peripheral mountain models now load independently of nearby props and stay resident through warm-up, the aircraft sequence and parachute deployment. Their original placements, geometry and texture UVs are preserved. Ordinary nearby streaming excludes them to prevent duplicate models.
 
 The exterior skirt uses the same original snow texture and altitude transition as the nearby terrain. A Godot-specific distant-light and haze calibration keeps the snow visible instead of a dark grey border. This is a rendering adaptation, not recovered native IW8 lighting code. Both player and aircraft cameras include the complete mountain extent.
