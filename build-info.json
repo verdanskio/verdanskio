@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1201284508,
-  "pack_sha256": "93df652d920591080356d45b0f669ca9e64223f0031260e2be5413c3ecceda9e",
+  "download_bytes": 1213626692,
+  "pack_sha256": "ec80bc60233f0852db147cde3e4d93a108a739f4e61cef930e0f8ace9982697c",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13702,
+    "audited_pack_entries": 13707,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included.",
     "personal_document_files": 0,
     "local_account_paths_found": 0,
@@ -561,7 +561,12 @@
     "original_forest_3d_lobby": true,
     "original_forest_models": 28,
     "original_forest_placements": 310,
-    "original_squad_walking_lobby_verified": true
+    "original_squad_walking_lobby_verified": true,
+    "forest_lobby_direction_reversed": true,
+    "original_aircraft_interior_exterior_audio_connected": true,
+    "flight_jump_hud_visible": true,
+    "player_and_bot_physics_ragdolls": true,
+    "ragdoll_respawn_cleanup": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -580,7 +585,9 @@
     "scope_zoom_and_reticle": "Original lenses/components with Godot viewport and presentation tuning; native zoom/reticle tables not fully recovered",
     "forest_scene": "Original MW2019 mp_frontend2 geometry/UVs/placements; available source variant has winter assets",
     "forest_rendering": "Native four-layer ground blend, shadow/vision shader and CSC conveyor speed are not reproduced; Godot adaptation uses available original road albedo and original tile spacing",
-    "distant_buildings": "Generated coarse meshes from actual source geometry and albedo, not authored native IW8 LODs"
+    "distant_buildings": "Generated coarse meshes from actual source geometry and albedo, not authored native IW8 LODs",
+    "ragdoll_physics": "Godot physical bones start from the original downed animation; twelve bodies per corpse, at most sixteen active bot corpses. Native IW8 ragdoll parameters are not ported.",
+    "intro_audio": "Original MW2019 exterior/interior aircraft source PCM is connected to the converted silent movie and preparation; original native cinematic audio timeline is not ported."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -651,7 +658,8 @@
     "source_HTTP_payloads": "three weapon families fetched with124HTTPrequests and SHA verification",
     "world_lifetime": "three load/unload cycles; zero orphan nodes after cleanup",
     "forest_lobby": "28source models/310original placements/two-tile wrap/locked camera/fullscreen/release checked",
-    "privacy": "all active PCK payloads and staged optional files scanned"
+    "privacy": "all active PCK payloads and staged optional files scanned",
+    "lobby_flight_ragdoll": "Packaged GPU: reversed scenery and wrap; actual nonzero mixer output in movie and preparation; flight HUD; physical corpses and respawn cleanup"
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

@@ -1,3 +1,12 @@
+Verdanskio - lobby, aircraft and physical corpses update
+
+The original forest road now scrolls in the opposite direction with continuous tile wrapping. Original MW2019 interior/exterior aircraft audio plays during the intro movie, squad preparation and flight; the aircraft ambience stops and releases its PCM resources after jumping. User sound-volume settings remain respected. The minimap, compass, squad health and match counters remain visible during flight.
+
+Eliminated players and bots transition from the original downed animation into twelve connected Godot physical bones, with world collision and a body-tracking death camera. Respawning removes the physical corpse and restores movement collision. Active bot corpse physics is limited to sixteen and retains the existing corpse lifetime. The native IW8 ragdoll parameters and cinematic sound timeline have not been ported.
+
+The packaged GPU/physics/audio regression suite passed. The full active build privacy scan found no personal information or document files. Authenticated browser decryption is verified separately before publication.
+
+Previous verified update:
 Verdanskio - 2 December 2026
 
 All 90 selectable source weapon rigs were checked for aiming, firing, reloading and walking. Original ADS fire/reload variants are connected for 66 sets; shell-by-shell ADS reload sequences are registered on every component. Ten original optic components were recovered, bringing the tested optical viewports to twelve. Missing weapon-local locomotion uses original shared additive motion. Native zoom/reticle tables and every native animation-package binding have not been recovered.
