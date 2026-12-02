@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1118492908,
-  "pack_sha256": "9c0aac704b6ed2c5b5bfc82c5c8d848f7dffdf8d31377fa86f82f56ecc8102de",
+  "download_bytes": 1201284508,
+  "pack_sha256": "93df652d920591080356d45b0f669ca9e64223f0031260e2be5413c3ecceda9e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,8 +460,11 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13419,
-    "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
+    "audited_pack_entries": 13702,
+    "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included.",
+    "personal_document_files": 0,
+    "local_account_paths_found": 0,
+    "private_tokens_found": 0
   },
   "pending_current_work": {
     "all_wzm_weapons_playable": false,
@@ -534,7 +537,31 @@
     "two_left_lobby_buttons": true,
     "smaller_horizontal_private_match": true,
     "encrypted_pck_downloads": true,
-    "original_mw2019_squad_walking_lobby": true
+    "original_mw2019_squad_walking_lobby": true,
+    "original_aircraft_preparation_connected": true,
+    "original_map_legend_icons": true,
+    "double_enemy_ping": true,
+    "walking_held_c_slide": true,
+    "full_bleed_lobby_background": true,
+    "repeated_door_loot_shot_work_reduced": true,
+    "circle_driven_gulag_closure_timer": true,
+    "stationary_world_cloud_layer": true,
+    "roof_fall_weapon_fire_and_ads": true,
+    "cancelled_loot_download_retries_cleaned": true,
+    "all_90_weapon_ads_fire_reload_walk_checked": true,
+    "recovered_original_scope_components": 10,
+    "working_optical_scopes": 12,
+    "source_ads_variants": 231,
+    "source_ads_sets": 66,
+    "structural_world_streaming_priority": true,
+    "distant_original_building_lods": 230,
+    "incorrect_ground_team_line_removed_from_aircraft": true,
+    "source_drop_buzzer_unlocks_after_playback": true,
+    "deployment_overlay_text_removed": true,
+    "original_forest_3d_lobby": true,
+    "original_forest_models": 28,
+    "original_forest_placements": 310,
+    "original_squad_walking_lobby_verified": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -544,14 +571,24 @@
     "automatic_browser_decryption_key_extractable": true,
     "historical_plaintext_git_versions_remain": true,
     "separate_operator_and_weapon_downloads_encrypted": false,
-    "new_reference_winter_lobby_exact_scene_identified": false
+    "new_reference_winter_lobby_exact_scene_identified": false,
+    "native_MW2019_gulag_playlist_timing_verified": false,
+    "aircraft_preparation_renderer": "Original MW2019 body/camera keys on source operator/interior models in Godot; native animated aircraft rig and its notify sound bindings are not connected",
+    "full_map_fps_guaranteed": false,
+    "native_weapon_locomotion_binding_verified_for_every_set": false,
+    "missing_weapon_local_locomotion": "Original shared M4 additive motion is used where a weapon-local loop is unavailable",
+    "scope_zoom_and_reticle": "Original lenses/components with Godot viewport and presentation tuning; native zoom/reticle tables not fully recovered",
+    "forest_scene": "Original MW2019 mp_frontend2 geometry/UVs/placements; available source variant has winter assets",
+    "forest_rendering": "Native four-layer ground blend, shadow/vision shader and CSC conveyor speed are not reproduced; Godot adaptation uses available original road albedo and original tile spacing",
+    "distant_buildings": "Generated coarse meshes from actual source geometry and albedo, not authored native IW8 LODs"
   },
   "uploaded_weapon_sets": {
     "sets": 85,
-    "files": 3511,
+    "files": 3535,
     "bytes": 412204997,
     "privacy_scanned": true,
-    "browser_runtime_connected": true
+    "browser_runtime_connected": true,
+    "asset_commit": "31047f90c512b598d63283047d8f60aa0243961a"
   },
   "latest_validation": {
     "native_gpu": "passed",
@@ -606,11 +643,27 @@
     "original_hangar_armed_lobby": "passed_native_and_packaged_gpu",
     "browser_pck_decryption": "authenticated_webcrypto_sha256",
     "operator_head_root_and_rifle_grip": "retargeted_to_selected_operator",
-    "original_squad_male_female_walk": "passed_native_and_packaged_gpu"
+    "original_squad_male_female_walk": "passed_native_and_packaged_gpu",
+    "interaction_update": "native_and_packaged_gpu_passed",
+    "all_85_imported_weapons": "equip_fire_original_audio_reload_and_cleanup_passed",
+    "focused_build": "native_and_packaged_GPU_checks_passed",
+    "weapons": "90 source rigs; ADS/fire/reload/walk and12optical viewports checked",
+    "source_HTTP_payloads": "three weapon families fetched with124HTTPrequests and SHA verification",
+    "world_lifetime": "three load/unload cycles; zero orphan nodes after cleanup",
+    "forest_lobby": "28source models/310original placements/two-tile wrap/locked camera/fullscreen/release checked",
+    "privacy": "all active PCK payloads and staged optional files scanned"
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
     "automatic_browser_decryption": true,
     "access_control": false
+  },
+  "performance": {
+    "lobby_texture_mip_max": 1024,
+    "original_source_mip_pixels": true,
+    "retired_payload_bytes_removed": 156903648,
+    "distant_building_triangles": 291690,
+    "source_building_triangles": 3279556,
+    "full_map_FPS_guaranteed": false
   }
 }

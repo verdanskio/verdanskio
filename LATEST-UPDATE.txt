@@ -1,11 +1,15 @@
 Verdanskio - 2 December 2026
 
-Original MW2019 chr_menu_mp_squad_male_01 and chr_menu_mp_squad_female_01 source animation keys now drive the walking operator lobby, replacing the earlier stationary rifle idle. Both 11.5-second source clips are tested for actual animated footsteps, selected operator skin, head/body seam and cleanup in native and packaged GPU runs.
+All 90 selectable source weapon rigs were checked for aiming, firing, reloading and walking. Original ADS fire/reload variants are connected for 66 sets; shell-by-shell ADS reload sequences are registered on every component. Ten original optic components were recovered, bringing the tested optical viewports to twelve. Missing weapon-local locomotion uses original shared additive motion. Native zoom/reticle tables and every native animation-package binding have not been recovered.
 
-The original textured 3D hangar and the two left-side buttons remain: a large Battle Royale card and a smaller horizontal Private Match button underneath. All 90 weapons remain available through the top navigation.
+230 compact distant building meshes now retain real source silhouettes beyond detailed streaming distance. Structural world geometry has priority over detailed ground tiles; the local TV Station fixture loaded 93 nearby tiles after30seconds, compared with40 in the previous measurement. These are generated Godot LODs derived from original geometry, not authored IW8 LODs.
 
-The latest reference image's exact winter environment has not been positively identified in the available local source. Source mp_frontend3 camera and primary actor anchors have been recovered and recorded; they are not applied to an unrelated hangar room. No claim is made that the available hangar is the exact winter/Dam location from that image. Godot lighting, operator retargeting and rifle grip remain renderer adaptations.
+The Play lobby uses actual MW2019 mp_frontend2 scenery:28models,310original script-model placements and native camera/actor anchors. Two original road brush models form the scrolling road. Source texture mips appropriate for menu rendering reduce memory use. The available source variant includes winter foliage; native ground blending, vision/shadow shaders and conveyor speed remain Godot adaptations.
 
-PCK downloads retain authenticated AES-256-GCM encryption with automatic browser decryption and SHA256 checks. Unchanged encrypted chunks are reused. The client decryption key remains extractable; historical plaintext Git versions and separate operator/weapon downloads remain accessible. This is download encryption, not DRM or access control.
+After the original aircraft movie, the source squad preparation runs before exterior flight. The incorrect ground-team speech is removed from the aircraft briefing; jumping and bot deployment wait until the original drop-point instruction and buzzer have finished. The deployment overlay text is removed.
 
-Full-pack privacy scan and source/payload checks passed before publication.
+Original MW2019 map legend textures and regular/red enemy pings are connected. Double Alt or two nearby map clicks place a danger ping. The Gulag availability timer follows the current circle schedule. Holding C while walking initiates one slide; cooldown and cancellation remain enforced. Clouds remain anchored in the world. Ordinary rooftop falls retain firing/aiming; actual skydiving and open parachutes block weapons. Fullscreen menu gradients cover all window edges.
+
+Repeated door/crate/shot work is bounded and prepared in advance. Abandoned completed streaming requests are released during traversal; world resources were checked across three load/unload cycles with no growing orphan-node count. Targeted results do not guarantee a particular full-map FPS on every device.
+
+The complete private PCK and staged optional weapon payloads were scanned for personal paths, local account names, private tokens and key material; no findings remained. No personal document, mail-store, database or key files are included. PCK downloads remain publicly and automatically decryptable; this is authenticated download encryption, not DRM.
