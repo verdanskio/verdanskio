@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1213633380,
-  "pack_sha256": "c058e70f1ecbb16d2b9a2f061abe823e4bb2cf0a1d3ca3eb5cd25dfc623f285a",
+  "download_bytes": 1213798856,
+  "pack_sha256": "8319dd4faeffd3aad6bbaee1a99eb7affbc6c23723895547794d0cb028b23764",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13707,
+    "audited_pack_entries": 13708,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included.",
     "personal_document_files": 0,
     "local_account_paths_found": 0,
@@ -567,7 +567,12 @@
     "flight_jump_hud_visible": true,
     "player_and_bot_physics_ragdolls": true,
     "ragdoll_respawn_cleanup": true,
-    "lobby_rifle_direction_corrected": true
+    "lobby_rifle_direction_corrected": true,
+    "gulag_upper_waiting_gallery": true,
+    "gulag_pairing_requires_real_elimination": true,
+    "gulag_background_battle_continues": true,
+    "lobby_tracks_selected_operator_and_weapon": true,
+    "lobby_support_hand_constraints": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -588,7 +593,9 @@
     "forest_rendering": "Native four-layer ground blend, shadow/vision shader and CSC conveyor speed are not reproduced; Godot adaptation uses available original road albedo and original tile spacing",
     "distant_buildings": "Generated coarse meshes from actual source geometry and albedo, not authored native IW8 LODs",
     "ragdoll_physics": "Godot physical bones start from the original downed animation; twelve bodies per corpse, at most sixteen active bot corpses. Native IW8 ragdoll parameters are not ported.",
-    "intro_audio": "Original MW2019 exterior/interior aircraft source PCM is connected to the converted silent movie and preparation; original native cinematic audio timeline is not ported."
+    "intro_audio": "Original MW2019 exterior/interior aircraft source PCM is connected to the converted silent movie and preparation; original native cinematic audio timeline is not ported.",
+    "gulag_stones": "Deferred at user request until exact original stone-specific models/animation/audio are recovered; no substitute rock assets added.",
+    "lobby_support_hand": "Original squad walking clips with Godot support-arm constraints and model-based grip attachment; native per-weapon menu animation graphs are not ported."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -661,7 +668,8 @@
     "forest_lobby": "28source models/310original placements/two-tile wrap/locked camera/fullscreen/release checked",
     "privacy": "all active PCK payloads and staged optional files scanned",
     "lobby_flight_ragdoll": "Packaged GPU: reversed scenery and wrap; actual nonzero mixer output in movie and preparation; flight HUD; physical corpses and respawn cleanup",
-    "lobby_rifle": "GPU / packaged: forward barrel direction and unchanged trigger-hand anchor across four original lobby animation poses"
+    "lobby_rifle": "GPU / packaged: forward barrel direction and unchanged trigger-hand anchor across four original lobby animation poses",
+    "gulag_lobby": "Native and packaged GPU queue/duel/redeploy; ninety native lobby assemblies plus different skins/body; real HTTP operator and weapon assets with checksum verification."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

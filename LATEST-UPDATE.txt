@@ -1,3 +1,13 @@
+Gulag and selected lobby loadout update
+
+After the first elimination, the player waits in the original upper Gulag gallery. The remaining participants keep fighting; another actual bot elimination supplies the next duel opponent. The existing briefing, countdown, fight and redeployment follow pairing. A second bounded streaming interest keeps the background battle area loaded during the Gulag visit.
+
+The 3D lobby follows the equipped operator skin and selected warm-up weapon. Actual model muzzle/grip anchors and a support-arm constraint keep the hands attached while the original squad walking animation plays. All90weapon assemblies and different operator bodies were checked in the native restored project; packaged HTTP actor/weapon loading was also verified.
+
+Five throwable stones remain deferred at the user's request until exact original stone-specific assets can be recovered. Substitute rock models or throw animations are not included.
+
+The full active package privacy and payload integrity checks passed. Previous verified updates follow.
+
 Lobby rifle direction corrected by 180 degrees around the grip up axis, preserving the original right-hand attachment throughout the lobby animation. Packaged GPU verification and full build privacy scan passed.
 
 Verdanskio - lobby, aircraft and physical corpses update
