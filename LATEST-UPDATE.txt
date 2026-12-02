@@ -1,3 +1,5 @@
+Lobby rifle direction corrected by 180 degrees around the grip up axis, preserving the original right-hand attachment throughout the lobby animation. Packaged GPU verification and full build privacy scan passed.
+
 Verdanskio - lobby, aircraft and physical corpses update
 
 The original forest road now scrolls in the opposite direction with continuous tile wrapping. Original MW2019 interior/exterior aircraft audio plays during the intro movie, squad preparation and flight; the aircraft ambience stops and releases its PCM resources after jumping. User sound-volume settings remain respected. The minimap, compass, squad health and match counters remain visible during flight.

@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1213626692,
-  "pack_sha256": "ec80bc60233f0852db147cde3e4d93a108a739f4e61cef930e0f8ace9982697c",
+  "download_bytes": 1213633380,
+  "pack_sha256": "c058e70f1ecbb16d2b9a2f061abe823e4bb2cf0a1d3ca3eb5cd25dfc623f285a",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -566,7 +566,8 @@
     "original_aircraft_interior_exterior_audio_connected": true,
     "flight_jump_hud_visible": true,
     "player_and_bot_physics_ragdolls": true,
-    "ragdoll_respawn_cleanup": true
+    "ragdoll_respawn_cleanup": true,
+    "lobby_rifle_direction_corrected": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -659,7 +660,8 @@
     "world_lifetime": "three load/unload cycles; zero orphan nodes after cleanup",
     "forest_lobby": "28source models/310original placements/two-tile wrap/locked camera/fullscreen/release checked",
     "privacy": "all active PCK payloads and staged optional files scanned",
-    "lobby_flight_ragdoll": "Packaged GPU: reversed scenery and wrap; actual nonzero mixer output in movie and preparation; flight HUD; physical corpses and respawn cleanup"
+    "lobby_flight_ragdoll": "Packaged GPU: reversed scenery and wrap; actual nonzero mixer output in movie and preparation; flight HUD; physical corpses and respawn cleanup",
+    "lobby_rifle": "GPU / packaged: forward barrel direction and unchanged trigger-hand anchor across four original lobby animation poses"
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
