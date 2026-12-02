@@ -1,3 +1,15 @@
+Verdanskio - 2 December 2026
+
+Warm-up deployment now initializes the original freefall hands before the first rendered frame. The chosen weapon remains in the loadout and appears after landing; spawn and airborne weapon selection do not flash a gun.
+
+Parachute freecam uses physical Q: Q on QWERTY and A on AZERTY. The movement A key remains independent. The controls screen describes both layouts. Synthetic key events and mouse orbit are validated in the source project and packaged runtime.
+
+The world canopy keeps its suspended horizontal frame instead of inheriting torso pitch/roll and a duplicate cloth-root coordinate compensation. Original child cloth motion and first-person grip-frame animation remain enabled. Player and NPC idle/redeployment are tested.
+
+First-person coverage retains the full original torso/clothing hierarchy, including waist and coat branches. The camera is placed in front of the neck/hood while grounded foot height is preserved. Three native operator rigs and the packaged core rig are validated with original mesh UVs and weights.
+
+GPU regressions and full-pack privacy scan passed. Browser startup fallback remains included and the canonical menu-ready notification is restored for subsequent exports. The additional weapon-set browser loader remains unconnected as previously documented.
+
 Browser startup hotfix: the Activision overlay no longer waits indefinitely for an optional menu log. Successful engine startup also completes the overlay; duplicate readiness, startup failure and early exit cases are tested. The existing game data is unchanged.
 
 Camera, parachute, window and foliage update

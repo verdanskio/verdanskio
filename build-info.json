@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-01",
+  "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1093021468,
-  "pack_sha256": "e5ee1aa81e110914bd918cb52747905aa11f2b64463d956535647f1926e6bf3c",
+  "download_bytes": 1093280036,
+  "pack_sha256": "9c1c71cbcb55cc24f0df4b2ad1b4662ae949403563dc4246430f75aa3fc53577",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -495,12 +495,18 @@
     "telegram_info_english_in_menu_and_pause": true,
     "third_person_body_focus_on_death": true,
     "death_camera_before_gulag": true,
-    "parachute_hold_a_camera_orbit": true,
     "original_first_person_parachute_viewmodel": true,
     "original_canopy_grip_triangles": true,
     "compact_high_window_vault": true,
     "original_alder_and_salsola_opacity_masks": true,
-    "browser_splash_log_independent_completion": true
+    "browser_splash_log_independent_completion": true,
+    "warmup_immediate_freefall_no_weapon_flash": true,
+    "physical_q_qwerty_a_azerty_freecam": true,
+    "stable_horizontal_world_canopy_frame": true,
+    "original_first_person_grip_animation_preserved": true,
+    "complete_first_person_torso_clothing": true,
+    "first_person_neck_eye_clearance": true,
+    "canonical_menu_ready_notification": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -529,6 +535,10 @@
     "world_anchored_loot_information_native_and_packaged_gpu": "passed",
     "death_orbit_window_bush_native_and_packaged_gpu": "passed",
     "death_camera_gulag_redeploy_regression": "passed",
-    "browser_boot_without_menu_log": "passed"
+    "browser_boot_without_menu_log": "passed",
+    "warmup_freecam_body_native_operator_rigs": 3,
+    "warmup_freecam_body_packaged_core_gpu": "passed",
+    "synthetic_qwerty_and_azerty_physical_key_events": "passed",
+    "npc_canopy_repeat_deployment": "passed"
   }
 }
