@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1116258044,
-  "pack_sha256": "ff6647a37c81cfc0687f7fa74f5f57dddc0942a52c4fbab037290bdd54c3f118",
+  "download_bytes": 1118492908,
+  "pack_sha256": "9c0aac704b6ed2c5b5bfc82c5c8d848f7dffdf8d31377fa86f82f56ecc8102de",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -533,7 +533,8 @@
     "original_mw2019_armed_lobby_idle": true,
     "two_left_lobby_buttons": true,
     "smaller_horizontal_private_match": true,
-    "encrypted_pck_downloads": true
+    "encrypted_pck_downloads": true,
+    "original_mw2019_squad_walking_lobby": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -542,7 +543,8 @@
     "native_mw2019_lighting_and_full_scene_parity": false,
     "automatic_browser_decryption_key_extractable": true,
     "historical_plaintext_git_versions_remain": true,
-    "separate_operator_and_weapon_downloads_encrypted": false
+    "separate_operator_and_weapon_downloads_encrypted": false,
+    "new_reference_winter_lobby_exact_scene_identified": false
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -603,7 +605,8 @@
     "lobby_operator_cleanup": "passed",
     "original_hangar_armed_lobby": "passed_native_and_packaged_gpu",
     "browser_pck_decryption": "authenticated_webcrypto_sha256",
-    "operator_head_root_and_rifle_grip": "retargeted_to_selected_operator"
+    "operator_head_root_and_rifle_grip": "retargeted_to_selected_operator",
+    "original_squad_male_female_walk": "passed_native_and_packaged_gpu"
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

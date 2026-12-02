@@ -1,28 +1,11 @@
 Verdanskio - 2 December 2026
 
-Original MW2019 military_frontend_west_set_b hangar meshes, authored UVs, native color and opacity textures are connected to the 3D Play lobby. Original chr_menu_male_idle_01_ar keyframes animate the selected operator with an assembled source M4. The head root and rifle grip are adapted to the WZM operator skeleton. A floor extension uses the original hangar floor texture. Lighting and scene playback are adapted to Godot.
+Original MW2019 chr_menu_mp_squad_male_01 and chr_menu_mp_squad_female_01 source animation keys now drive the walking operator lobby, replacing the earlier stationary rifle idle. Both 11.5-second source clips are tested for actual animated footsteps, selected operator skin, head/body seam and cleanup in native and packaged GPU runs.
 
-The left column contains a large Battle Royale card and a smaller horizontal Private Match button directly beneath it. Weapons, Operators and Barracks remain accessible through the top tabs; all 90 weapon entries are retained.
+The original textured 3D hangar and the two left-side buttons remain: a large Battle Royale card and a smaller horizontal Private Match button underneath. All 90 weapons remain available through the top navigation.
 
-Current PCK downloads are encrypted with AES-256-GCM per chunk, with authenticated metadata and ciphertext/plaintext SHA256 verification. The public browser automatically decrypts before loading Godot. This is download encryption, not DRM or access control: the public client contains a usable decryption key, previous unencrypted Git revisions remain available, and separate operator/weapon files retain their existing download format.
+The latest reference image's exact winter environment has not been positively identified in the available local source. Source mp_frontend3 camera and primary actor anchors have been recovered and recorded; they are not applied to an unrelated hangar room. No claim is made that the available hangar is the exact winter/Dam location from that image. Godot lighting, operator retargeting and rifle grip remain renderer adaptations.
 
-Native and packaged GPU regressions and full-pack privacy checks passed. Browser decryption and corrupted-download rejection are tested before publication.
+PCK downloads retain authenticated AES-256-GCM encryption with automatic browser decryption and SHA256 checks. Unchanged encrypted chunks are reused. The client decryption key remains extractable; historical plaintext Git versions and separate operator/weapon downloads remain accessible. This is download encryption, not DRM or access control.
 
-Verdanskio - 2 December 2026
-
-Parachute freecam: hold physical Q (Q on QWERTY / A on AZERTY) and use the mouse to look around your character. Holding the key no longer rotates the camera automatically. Releasing it restores first-person view.
-
-The Play lobby uses original MW2019 source fonts, gradients, music and UI audio with translucent playlist panels, selected tabs, shadows and a short fade. Your selected original operator is rendered in 3D with source idle animation. The preview is released when leaving Play. All 90 weapon entries, Operators, Barracks and private match controls remain accessible. Three window aspect ratios are visually checked. The exact native MW2019 hangar scene and armed lobby choreography have not been restored; the available original menu background remains in use.
-
-Native and packaged GPU regressions passed. Full pack privacy and payload checks passed before publication.
-
-Verdanskio - 2 December 2026
-
-All 90 previously imported weapons are selectable again: five bundled base weapons plus 85 original source sets. The catalogue no longer hides a set merely because its optional files are not inside the startup pack. Source GLB models, PNG textures, animation actions and WAV samples load on demand from SHA256-verified immutable assets. Forty-five missing shared-audio dependency references are repaired.
-
-Menu previews use the original 3D source assemblies and can be rotated. The chosen weapon survives the menu-to-warm-up transition. Live BR still starts with the Glock and two equipped armor plates, as configured previously. All 90 weapons participate in randomized crate loot; physical drops wait for their own source assets before enabling pickup and collision.
-
-Decoded weapon resources are owned separately from operator resources. Changing operators cannot evict weapon meshes, and retired previews/equipped rigs release their decoded assets. Raw verified downloads are cached in local game storage. Two simultaneous transfers, bounded retries, cancellation and hash checks avoid loading the complete catalogue eagerly.
-
-All 85 optional sets are tested from their SHA256-verified source cache for equip, firing, original source audio and reloading, in both source and packaged GPU runs. Network transfer, browser CORS, corrupted responses and cancellation are checked separately. Menu selection, rotation, cross-scene warm-up selection, crate randomization, pickup, resource lifetime, cancellation, corrupted downloads and public asset CORS are checked. Full-pack privacy scan passed. Native IW8/WZM engine parity and full-map FPS/memory-leak freedom are not claimed.
-
+Full-pack privacy scan and source/payload checks passed before publication.
