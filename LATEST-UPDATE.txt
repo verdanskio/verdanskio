@@ -1,5 +1,15 @@
 Verdanskio - 2 December 2026
 
+Original MW2019 military_frontend_west_set_b hangar meshes, authored UVs, native color and opacity textures are connected to the 3D Play lobby. Original chr_menu_male_idle_01_ar keyframes animate the selected operator with an assembled source M4. The head root and rifle grip are adapted to the WZM operator skeleton. A floor extension uses the original hangar floor texture. Lighting and scene playback are adapted to Godot.
+
+The left column contains a large Battle Royale card and a smaller horizontal Private Match button directly beneath it. Weapons, Operators and Barracks remain accessible through the top tabs; all 90 weapon entries are retained.
+
+Current PCK downloads are encrypted with AES-256-GCM per chunk, with authenticated metadata and ciphertext/plaintext SHA256 verification. The public browser automatically decrypts before loading Godot. This is download encryption, not DRM or access control: the public client contains a usable decryption key, previous unencrypted Git revisions remain available, and separate operator/weapon files retain their existing download format.
+
+Native and packaged GPU regressions and full-pack privacy checks passed. Browser decryption and corrupted-download rejection are tested before publication.
+
+Verdanskio - 2 December 2026
+
 Parachute freecam: hold physical Q (Q on QWERTY / A on AZERTY) and use the mouse to look around your character. Holding the key no longer rotates the camera automatically. Releasing it restores first-person view.
 
 The Play lobby uses original MW2019 source fonts, gradients, music and UI audio with translucent playlist panels, selected tabs, shadows and a short fade. Your selected original operator is rendered in 3D with source idle animation. The preview is released when leaving Play. All 90 weapon entries, Operators, Barracks and private match controls remain accessible. Three window aspect ratios are visually checked. The exact native MW2019 hangar scene and armed lobby choreography have not been restored; the available original menu background remains in use.

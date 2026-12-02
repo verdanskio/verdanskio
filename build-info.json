@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1097862568,
-  "pack_sha256": "3681302b27edc6c70c6a4240c5b35e7e4f94bff30e068b7bc6ed4a2730254799",
+  "download_bytes": 1116258044,
+  "pack_sha256": "ff6647a37c81cfc0687f7fa74f5f57dddc0942a52c4fbab037290bdd54c3f118",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13414,
+    "audited_pack_entries": 13419,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -528,13 +528,21 @@
     "mouse_only_parachute_freecam": true,
     "no_automatic_parachute_orbit": true,
     "source_menu_gradients_and_fade": true,
-    "animated_selected_operator_in_play_lobby": true
+    "animated_selected_operator_in_play_lobby": true,
+    "original_3d_hangar_meshes": true,
+    "original_mw2019_armed_lobby_idle": true,
+    "two_left_lobby_buttons": true,
+    "smaller_horizontal_private_match": true,
+    "encrypted_pck_downloads": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
     "three_pilot_materials_use_documented_original_asset_fallbacks": true,
     "native_compass_registration_fully_verified": false,
-    "exact_mw2019_hangar_lobby_restored": false
+    "native_mw2019_lighting_and_full_scene_parity": false,
+    "automatic_browser_decryption_key_extractable": true,
+    "historical_plaintext_git_versions_remain": true,
+    "separate_operator_and_weapon_downloads_encrypted": false
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -592,6 +600,14 @@
       "1440x900"
     ],
     "weapon_buttons_retained": 90,
-    "lobby_operator_cleanup": "passed"
+    "lobby_operator_cleanup": "passed",
+    "original_hangar_armed_lobby": "passed_native_and_packaged_gpu",
+    "browser_pck_decryption": "authenticated_webcrypto_sha256",
+    "operator_head_root_and_rifle_grip": "retargeted_to_selected_operator"
+  },
+  "pck_download_encryption": {
+    "algorithm": "AES-256-GCM",
+    "automatic_browser_decryption": true,
+    "access_control": false
   }
 }
