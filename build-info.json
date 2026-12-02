@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1096325180,
-  "pack_sha256": "4d8c15abe515307f6f26f9d756e58e32b25b863427a3f7f6e3e7dd93b4fb0968",
+  "download_bytes": 1097824480,
+  "pack_sha256": "03e5f52af3bc238e3285bd9e2178f129393671ef967f434dd37ef159e4b95c21",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13412,
+    "audited_pack_entries": 13413,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -516,20 +516,27 @@
     "original_mp_donetsk_c130_intro_frames": true,
     "original_movie_then_interactive_flight": true,
     "death_camera_all_elimination_paths": true,
-    "death_camera_freecam_reset": true
+    "death_camera_freecam_reset": true,
+    "full_90_weapon_catalogue": true,
+    "all_85_imported_sets_browser_loading": true,
+    "rotatable_imported_weapon_previews": true,
+    "imported_weapons_in_random_crate_loot": true,
+    "original_weapon_audio_dependencies_complete": true,
+    "weapon_operator_cache_isolation": true,
+    "weapon_warmup_selection_preserved": true,
+    "decoded_weapon_resources_released": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
     "three_pilot_materials_use_documented_original_asset_fallbacks": true,
-    "native_compass_registration_fully_verified": false,
-    "additional_85_weapon_sets_browser_ready": false
+    "native_compass_registration_fully_verified": false
   },
   "uploaded_weapon_sets": {
     "sets": 85,
     "files": 3511,
     "bytes": 412204997,
     "privacy_scanned": true,
-    "browser_runtime_connected": false
+    "browser_runtime_connected": true
   },
   "latest_validation": {
     "native_gpu": "passed",
@@ -565,6 +572,13 @@
       "fall",
       "direct_elimination",
       "gulag_loss"
-    ]
+    ],
+    "all_85_streamed_weapon_equip_fire_audio_reload": "passed_native_and_packaged",
+    "menu_buttons": 90,
+    "crate_random_pool": 90,
+    "payload_sha256_verified_files": 3511,
+    "missing_shared_audio_references_repaired": 45,
+    "download_cancel_and_corruption_guards": "passed",
+    "immutable_online_glb_png_wav_json_cors": "passed"
   }
 }

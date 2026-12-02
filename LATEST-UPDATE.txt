@@ -1,73 +1,10 @@
 Verdanskio - 2 December 2026
 
-Warm-up now fades to black, plays the original MW2019 mp_donetsk_c130_intro movie and hands off to the existing interactive aircraft scene. The source movie is 4K Bink 2; browser playback uses a metadata-free 720p Theora conversion of its original frames. Existing original infil music accompanies the silent source video. Jumping stays locked through the movie and the subsequent Price briefing/drop signal. Fade and runtime hand-off are Godot adaptations. Native squad/interior cinematic choreography is not restored by this change.
+All 90 previously imported weapons are selectable again: five bundled base weapons plus 85 original source sets. The catalogue no longer hides a set merely because its optional files are not inside the startup pack. Source GLB models, PNG textures, animation actions and WAV samples load on demand from SHA256-verified immutable assets. Forty-five missing shared-audio dependency references are repaired.
 
-First-person cloth uses the stabilized world canopy frame while original camera-space hand animations and hand-grip constraints remain enabled. Looking up and down no longer tips the cloth sideways. World cloth rotation and grip constraints are checked at three camera pitches.
+Menu previews use the original 3D source assemblies and can be rotated. The chosen weapon survives the menu-to-warm-up transition. Live BR still starts with the Glock and two equipped armor plates, as configured previously. All 90 weapons participate in randomized crate loot; physical drops wait for their own source assets before enabling pickup and collision.
 
-Death camera now covers bullet damage, falls, direct elimination and Gulag loss. Parachute freecam resets on death and cannot return the camera to first person. The camera slowly orbits the original downed body, hides the first-person render pass and resets on respawn.
+Decoded weapon resources are owned separately from operator resources. Changing operators cannot evict weapon meshes, and retired previews/equipped rigs release their decoded assets. Raw verified downloads are cached in local game storage. Two simultaneous transfers, bounded retries, cancellation and hash checks avoid loading the complete catalogue eagerly.
 
-Native and packaged GPU regressions cover real movie playback/end, transition locks, first-person cloth alignment, hand grips, four elimination routes, body focus and orbit. Visual decode checks and the full-pack privacy scan passed.
+All 85 optional sets are tested from their SHA256-verified source cache for equip, firing, original source audio and reloading, in both source and packaged GPU runs. Network transfer, browser CORS, corrupted responses and cancellation are checked separately. Menu selection, rotation, cross-scene warm-up selection, crate randomization, pickup, resource lifetime, cancellation, corrupted downloads and public asset CORS are checked. Full-pack privacy scan passed. Native IW8/WZM engine parity and full-map FPS/memory-leak freedom are not claimed.
 
-Verdanskio - 2 December 2026
-
-Warm-up now fades to black, plays the original MW2019 mp_donetsk_c130_intro movie and hands off to the existing interactive aircraft scene. The source movie is 4K Bink 2; browser playback uses a metadata-free 720p Theora conversion of its original frames. Existing original infil music accompanies the silent source video. Jumping stays locked through the movie and the subsequent Price briefing/drop signal. Fade and runtime hand-off are Godot adaptations. Native squad/interior cinematic choreography is not restored by this change.
-
-First-person cloth uses the stabilized world canopy frame while original camera-space hand animations and hand-grip constraints remain enabled. Looking up and down no longer tips the cloth sideways. World cloth rotation and grip constraints are checked at three camera pitches.
-
-Death camera now covers bullet damage, falls, direct elimination and Gulag loss. Parachute freecam resets on death and cannot return the camera to first person. The camera slowly orbits the original downed body, hides the first-person render pass and resets on respawn.
-
-Native and packaged GPU regressions cover real movie playback/end, transition locks, first-person cloth alignment, hand grips, four elimination routes, body focus and orbit. Visual decode checks and the full-pack privacy scan passed.
-
-Verdanskio - 2 December 2026
-
-The ten original peripheral mountain models now load independently of nearby props and stay resident through warm-up, the aircraft sequence and parachute deployment. Their original placements, geometry and texture UVs are preserved. Ordinary nearby streaming excludes them to prevent duplicate models.
-
-The exterior skirt uses the same original snow texture and altitude transition as the nearby terrain. A Godot-specific distant-light and haze calibration keeps the snow visible instead of a dark grey border. This is a rendering adaptation, not recovered native IW8 lighting code. Both player and aircraft cameras include the complete mountain extent.
-
-Source-project and packaged GPU regressions cover all ten models, three positions along the flight route, four orbit directions and the plane-to-parachute transition. Full-pack privacy scan passed. Additional weapon streaming and original camo integration remain in progress.
-
-Verdanskio - 2 December 2026
-
-Warm-up deployment now initializes the original freefall hands before the first rendered frame. The chosen weapon remains in the loadout and appears after landing; spawn and airborne weapon selection do not flash a gun.
-
-Parachute freecam uses physical Q: Q on QWERTY and A on AZERTY. The movement A key remains independent. The controls screen describes both layouts. Synthetic key events and mouse orbit are validated in the source project and packaged runtime.
-
-The world canopy keeps its suspended horizontal frame instead of inheriting torso pitch/roll and a duplicate cloth-root coordinate compensation. Original child cloth motion and first-person grip-frame animation remain enabled. Player and NPC idle/redeployment are tested.
-
-First-person coverage retains the full original torso/clothing hierarchy, including waist and coat branches. The camera is placed in front of the neck/hood while grounded foot height is preserved. Three native operator rigs and the packaged core rig are validated with original mesh UVs and weights.
-
-GPU regressions and full-pack privacy scan passed. Browser startup fallback remains included and the canonical menu-ready notification is restored for subsequent exports. The additional weapon-set browser loader remains unconnected as previously documented.
-
-Browser startup hotfix: the Activision overlay no longer waits indefinitely for an optional menu log. Successful engine startup also completes the overlay; duplicate readiness, startup failure and early exit cases are tested. The existing game data is unchanged.
-
-Camera, parachute, window and foliage update
-
-Lethal damage now transitions to a third-person camera focused on the player's body before the Gulag transition. The camera resets on redeployment; final defeat and warm-up respawns retain their match rules. The camera and collision logic are Godot adaptations using the recovered WZM body transition, not literal MW2019 engine code.
-
-Holding A while parachuting now slowly orbits the camera; mouse movement adjusts the orbit independently from player heading. The correct original first-person parachute model is used with original source grip triangles retained, rather than rendering the world-model pack through the first-person body.
-
-High window vaults use a compact collision silhouette during the recovered source animation, then restore standing clearance. Blocked openings still reject traversal. The original slot-5 opacity masks are restored for alder and salsola bushes; original leaf pixels, meshes and UVs are retained.
-
-Native and packaged GPU regressions passed, including original Gulag intro/countdown, duel victory, redeployment and second-death final defeat. Full pack privacy scan: no findings.
-
-INFO language update: Telegram information is now in English in both the main-menu settings and pause-menu settings.
-
-Verdanskio - world-anchored loot information
-
-Loot information is now attached above the actual visible item rather than fixed at the crosshair. It follows camera movement and item position/rotation, uses the actual item name/category/rarity and disappears when collected, reserved, freed, out of range or offscreen. UI scaling remains readable across resolutions without clamping the card to screen edges.
-
-Native and packaged GPU tests passed. Full pack privacy scan: no findings.
-
-Verdanskio - 1 December 2026
-
-Tested update: original scope lens alignment and viewport UVs; low-altitude C-hold landing slide (within 3 meters, requires forward momentum); original MW2019 directional hit texture tinted red; INFO in menu and pause settings with t.me/warzonerevived; original armor plate hidden at its insertion notify.
-
-Crate opening now reuses a warmed original actor/animation and prepares only one nearby crate's rewards. Loot is released one item per frame after the original ejection delay. Hidden prepared loot cannot be picked up and is freed when leaving range. Original opening/pickup audio and +100 XP remain enabled.
-
-Native and packaged GPU regressions passed. The isolated prepared-crate test measured about 3.5 ms to open and 0.03 ms to release one prepared item; these are fixture measurements, not full-match browser FPS guarantees.
-
-All 90 available source weapon models were examined. Actual lens surfaces are configured for KAR98K and the integrated crossbow optic. Other supplied models retain their original iron sights. Magnification/reticle presentation is adapted to Godot; literal MW2019 engine-code parity is not claimed.
-
-The pack was inventoried, hashed and scanned for personal documents, account paths, credentials and development paths: no findings. Local profiles and test reports are excluded.
-
-85 additional weapon sets remain uploaded separately. Their browser gameplay loading is not connected yet. Previous extraction, spawn, bot parachute, terrain and map-ping fixes remain included.
