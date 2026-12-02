@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1097824480,
-  "pack_sha256": "03e5f52af3bc238e3285bd9e2178f129393671ef967f434dd37ef159e4b95c21",
+  "download_bytes": 1097862568,
+  "pack_sha256": "3681302b27edc6c70c6a4240c5b35e7e4f94bff30e068b7bc6ed4a2730254799",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13413,
+    "audited_pack_entries": 13414,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included."
   },
   "pending_current_work": {
@@ -524,12 +524,17 @@
     "original_weapon_audio_dependencies_complete": true,
     "weapon_operator_cache_isolation": true,
     "weapon_warmup_selection_preserved": true,
-    "decoded_weapon_resources_released": true
+    "decoded_weapon_resources_released": true,
+    "mouse_only_parachute_freecam": true,
+    "no_automatic_parachute_orbit": true,
+    "source_menu_gradients_and_fade": true,
+    "animated_selected_operator_in_play_lobby": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
     "three_pilot_materials_use_documented_original_asset_fallbacks": true,
-    "native_compass_registration_fully_verified": false
+    "native_compass_registration_fully_verified": false,
+    "exact_mw2019_hangar_lobby_restored": false
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -579,6 +584,14 @@
     "payload_sha256_verified_files": 3511,
     "missing_shared_audio_references_repaired": 45,
     "download_cancel_and_corruption_guards": "passed",
-    "immutable_online_glb_png_wav_json_cors": "passed"
+    "immutable_online_glb_png_wav_json_cors": "passed",
+    "mouse_only_camera_and_lobby": "passed_native_and_packaged_gpu",
+    "lobby_sizes": [
+      "1280x720",
+      "1600x900",
+      "1440x900"
+    ],
+    "weapon_buttons_retained": 90,
+    "lobby_operator_cleanup": "passed"
   }
 }

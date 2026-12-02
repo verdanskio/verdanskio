@@ -1,5 +1,13 @@
 Verdanskio - 2 December 2026
 
+Parachute freecam: hold physical Q (Q on QWERTY / A on AZERTY) and use the mouse to look around your character. Holding the key no longer rotates the camera automatically. Releasing it restores first-person view.
+
+The Play lobby uses original MW2019 source fonts, gradients, music and UI audio with translucent playlist panels, selected tabs, shadows and a short fade. Your selected original operator is rendered in 3D with source idle animation. The preview is released when leaving Play. All 90 weapon entries, Operators, Barracks and private match controls remain accessible. Three window aspect ratios are visually checked. The exact native MW2019 hangar scene and armed lobby choreography have not been restored; the available original menu background remains in use.
+
+Native and packaged GPU regressions passed. Full pack privacy and payload checks passed before publication.
+
+Verdanskio - 2 December 2026
+
 All 90 previously imported weapons are selectable again: five bundled base weapons plus 85 original source sets. The catalogue no longer hides a set merely because its optional files are not inside the startup pack. Source GLB models, PNG textures, animation actions and WAV samples load on demand from SHA256-verified immutable assets. Forty-five missing shared-audio dependency references are repaired.
 
 Menu previews use the original 3D source assemblies and can be rotated. The chosen weapon survives the menu-to-warm-up transition. Live BR still starts with the Glock and two equipped armor plates, as configured previously. All 90 weapons participate in randomized crate loot; physical drops wait for their own source assets before enabling pickup and collision.
