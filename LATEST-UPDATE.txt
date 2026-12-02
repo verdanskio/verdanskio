@@ -1,5 +1,13 @@
 Verdanskio - 2 December 2026
 
+The ten original peripheral mountain models now load independently of nearby props and stay resident through warm-up, the aircraft sequence and parachute deployment. Their original placements, geometry and texture UVs are preserved. Ordinary nearby streaming excludes them to prevent duplicate models.
+
+The exterior skirt uses the same original snow texture and altitude transition as the nearby terrain. A Godot-specific distant-light and haze calibration keeps the snow visible instead of a dark grey border. This is a rendering adaptation, not recovered native IW8 lighting code. Both player and aircraft cameras include the complete mountain extent.
+
+Source-project and packaged GPU regressions cover all ten models, three positions along the flight route, four orbit directions and the plane-to-parachute transition. Full-pack privacy scan passed. Additional weapon streaming and original camo integration remain in progress.
+
+Verdanskio - 2 December 2026
+
 Warm-up deployment now initializes the original freefall hands before the first rendered frame. The chosen weapon remains in the loadout and appears after landing; spawn and airborne weapon selection do not flash a gun.
 
 Parachute freecam uses physical Q: Q on QWERTY and A on AZERTY. The movement A key remains independent. The controls screen describes both layouts. Synthetic key events and mouse orbit are validated in the source project and packaged runtime.

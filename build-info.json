@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-02",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1093280036,
-  "pack_sha256": "9c1c71cbcb55cc24f0df4b2ad1b4662ae949403563dc4246430f75aa3fc53577",
+  "download_bytes": 1093396244,
+  "pack_sha256": "830d524ced47b84b1f8bf9b51d7232a50790d04bcece26dadced3e2694e7ace8",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -506,7 +506,11 @@
     "original_first_person_grip_animation_preserved": true,
     "complete_first_person_torso_clothing": true,
     "first_person_neck_eye_clearance": true,
-    "canonical_menu_ready_notification": true
+    "canonical_menu_ready_notification": true,
+    "persistent_original_peripheral_mountains": true,
+    "mountains_ready_before_warmup_and_flight": true,
+    "peripheral_and_nearby_shared_source_snow": true,
+    "complete_mountain_camera_range": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -539,6 +543,12 @@
     "warmup_freecam_body_native_operator_rigs": 3,
     "warmup_freecam_body_packaged_core_gpu": "passed",
     "synthetic_qwerty_and_azerty_physical_key_events": "passed",
-    "npc_canopy_repeat_deployment": "passed"
+    "npc_canopy_repeat_deployment": "passed",
+    "flight_mountains_native_gpu": "passed",
+    "flight_mountains_packaged_gpu": "passed",
+    "flight_route_positions": 3,
+    "flight_camera_directions": 4,
+    "peripheral_models": 10,
+    "original_peripheral_placements_preserved": true
   }
 }
