@@ -1,3 +1,7 @@
+Browser operator streaming compatibility
+
+Browser builds keep asynchronous operator downloads on the web-compatible path; native builds can use background request threads. Verified source skins, smoke effects and prior checks are preserved.
+
 Weapon smoke and varied operator skins
 
 Every playable weapon now emits a small muzzle-smoke effect from its source muzzle tag or recovered barrel end. Original MW2019 smoke textures replace the reused grenade atlas. Bots also emit muzzle smoke. Both RPG variants leave a continuous camera-facing smoke trail instead of separated puffs; trails fade after impact or removal.

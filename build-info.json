@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-03",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1214637632,
-  "pack_sha256": "a1675a2bca8ed66cc2c23c6c8863c5b208ecf503d3cd2eb2bfeadfb20f0eed11",
+  "download_bytes": 1214648320,
+  "pack_sha256": "73524b929c33b86562b9a1ff948d9062da7be072bd392b5e56f8226e6bc2c109",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -581,7 +581,8 @@
     "continuous_rpg_smoke_ribbon": true,
     "unique_bot_skins_up_to_125": true,
     "distinct_aircraft_passenger_skins": true,
-    "npc_asset_cache_cleanup": true
+    "npc_asset_cache_cleanup": true,
+    "browser_operator_download_without_native_threads": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
