@@ -1,3 +1,11 @@
+Equipment, inventory and gameplay polish
+
+Maximum two ordered weapon slots; replacing a weapon drops its remaining ammunition with it. Weapon pickup is blocked while inserting armor. Flashbang hold permits hipfire but blocks aiming. Grenade palm placement, equipment transitions, stationary/aimed idle motion, ladder support hands and the upright flashbang HUD icon have been refined.
+
+Adaptive stair probes, world-anchored supply box information, original textured crosshair, immediate aircraft preparation handoff and WZM-inspired mobile control positions are included. Native gameplay, 90 weapon idle/offhand fixtures and GPU checks passed. Package integrity and privacy checks passed. Some animation composition uses reconstructed Godot behavior and shared original idle layers; exact native per-weapon blendspaces are not claimed.
+
+Previous verified updates follow.
+
 Opt-in mobile controls
 
 Enable Settings > Controls > Mobile Controls before entering a match. The choice is saved locally. A virtual left joystick, independent touch look, fire/aim, sprint, jump/parachute, crouch/cut, reload, interact, weapon swap, plate, frag, flashbang, ping, held parachute free look, map and menu controls use the existing gameplay actions and restrictions. Multiple fingers can move, look and shoot together. A close-map target and Return to Game button keep navigation accessible without a keyboard.
