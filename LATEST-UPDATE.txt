@@ -1,3 +1,13 @@
+Weapon smoke and varied operator skins
+
+Every playable weapon now emits a small muzzle-smoke effect from its source muzzle tag or recovered barrel end. Original MW2019 smoke textures replace the reused grenade atlas. Bots also emit muzzle smoke. Both RPG variants leave a continuous camera-facing smoke trail instead of separated puffs; trails fade after impact or removal.
+
+Bots receive shuffled, distinct available operator skins (up to 125), excluding the player's chosen skin. The original aircraft preparation scene uses five different skins and keeps the player's selection in the player's slot. Passenger audio starts when the animated scene is ready.
+
+NPC streaming loads body, head and required albedos only. NPC textures are limited to 512px and caches are released after use. Player and menu texture quality is preserved. Smoke instances are reused with a fixed limit, and rocket trails use one bounded ribbon per rocket.
+
+These are Godot adaptations using original source assets, not a native IW8 runtime port. Native and packaged tests passed, including all 90 animated weapon rigs, real HTTP skin streaming, the rendered aircraft scene and cleanup. Full active-package privacy and integrity checks passed. Previous verified updates follow.
+
 Original WZM Gulag spectator stones
 
 Five stones are available while waiting in the upper Gulag gallery. Left mouse throws quickly; hold G to prepare and release G to throw. The original pull, cook and throw hand clips are used, with release at the original hide notify. Cancelling before release consumes no stone.

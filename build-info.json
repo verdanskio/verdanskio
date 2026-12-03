@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-03",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1214242868,
-  "pack_sha256": "dafae048361fd6233d09407bbfc25218c5ee42f8d2b97338563c951f4e2150ec",
+  "download_bytes": 1214637632,
+  "pack_sha256": "a1675a2bca8ed66cc2c23c6c8863c5b208ecf503d3cd2eb2bfeadfb20f0eed11",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -460,7 +460,7 @@
     "local_account_paths_in_export": false,
     "credential_patterns_detected": false,
     "export_metadata_paths_removed": true,
-    "audited_pack_entries": 13718,
+    "audited_pack_entries": 13723,
     "note": "Pattern and file inventory audit of published game content; no personal configuration or local test logs included.",
     "personal_document_files": 0,
     "local_account_paths_found": 0,
@@ -575,7 +575,13 @@
     "lobby_support_hand_constraints": true,
     "gulag_five_original_throwable_stones": true,
     "gulag_stones_original_view_clips_and_icon": true,
-    "gulag_stone_hold_release_and_collision": true
+    "gulag_stone_hold_release_and_collision": true,
+    "all_90_weapon_muzzle_smoke": true,
+    "original_mw2019_smoke_textures": true,
+    "continuous_rpg_smoke_ribbon": true,
+    "unique_bot_skins_up_to_125": true,
+    "distinct_aircraft_passenger_skins": true,
+    "npc_asset_cache_cleanup": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -598,7 +604,8 @@
     "ragdoll_physics": "Godot physical bones start from the original downed animation; twelve bodies per corpse, at most sixteen active bot corpses. Native IW8 ragdoll parameters are not ported.",
     "intro_audio": "Original MW2019 exterior/interior aircraft source PCM is connected to the converted silent movie and preparation; original native cinematic audio timeline is not ported.",
     "gulag_stones": "Playable with original WZM meshes, view clips and icon. Projectile simulation adapted to Godot. Exact stone-specific sound aliases remain unidentified; no substitute sounds added. World mesh uses highest locally available original LOD; 64px source texture mips, higher CDN payloads absent.",
-    "lobby_support_hand": "Original squad walking clips with Godot support-arm constraints and model-based grip attachment; native per-weapon menu animation graphs are not ported."
+    "lobby_support_hand": "Original squad walking clips with Godot support-arm constraints and model-based grip attachment; native per-weapon menu animation graphs are not ported.",
+    "weapon_smoke_and_bot_skins": "Original MW2019 smoke burst and geometric trail textures; Godot emission/ribbon implementation adapts the effects instead of running native IW8 code. Four recovered weapon models lack muzzle tags and use their geometric barrel ends. NPC albedos are limited to 512px for memory use; player/menu textures remain full quality. Operator body/head geometry stays original."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -673,7 +680,8 @@
     "lobby_flight_ragdoll": "Packaged GPU: reversed scenery and wrap; actual nonzero mixer output in movie and preparation; flight HUD; physical corpses and respawn cleanup",
     "lobby_rifle": "GPU / packaged: forward barrel direction and unchanged trigger-hand anchor across four original lobby animation poses",
     "gulag_lobby": "Native and packaged GPU queue/duel/redeploy; ninety native lobby assemblies plus different skins/body; real HTTP operator and weapon assets with checksum verification.",
-    "gulag_stones": "Native and packaged GPU tests: original held mesh visibility, hold/release G, quick throw, source hide notify, cancellation, five-stone limit, wall collision, one hit, stage cleanup, restored weapon transform and zero orphan nodes. No new full browser match test."
+    "gulag_stones": "Native and packaged GPU tests: original held mesh visibility, hold/release G, quick throw, source hide notify, cancellation, five-stone limit, wall collision, one hit, stage cleanup, restored weapon transform and zero orphan nodes. No new full browser match test.",
+    "weapon_smoke_and_bot_skins": "All 90 original first-person rigs fired with finite component-owned muzzle anchors; 86 original tags and four geometric barrel ends. Both available launcher variants emitted continuous trails and faded after removal. 125 unique shuffled bot skin IDs excluding the player. Original aircraft scene rendered five distinct operators. Native and packed tests, real local HTTP asset streaming, bounded smoke pool, source hash checks, NPC texture limit and zero orphan node cleanup passed. No new complete browser match test."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
