@@ -1,3 +1,11 @@
+MW2019 location ambience and gas-circle music
+
+Original MW2019 ambience now changes across 17 Verdansk areas using 30 original exterior trigger volumes, including their hull/slab boundaries, priorities and transition times. Two bounded audio voices crossfade between areas; compressed source streams are prepared once rather than loaded during shots or loot actions.
+
+Twenty-two original MW2019 gas-circle music variants are connected to the countdown and circle events: warning music at 15 seconds before closing, danger music during the last 15 seconds of movement, and final-circle music at final movement start. The available MW2019 script reference supplies phase thresholds and duplicate-avoidance behavior. Cues are gated during the Gulag and after the match.
+
+Native and packed tests passed for source durations, looping, location selection, crossfades, event timing and zero orphan cleanup. Full package integrity and personal-data scans passed. Playback uses a Godot stereo adaptation of IW8 mixing; native room reverb, surround and occlusion are not included. Previous verified updates follow.
+
 Aircraft interior lighting and official WZM weapon camouflage
 
 The aircraft preparation scene uses the original WZM interior vision exposure and interior color lookup table, with separate neutral cabin lights, ramp daylight and red signal lighting. Interior surfaces no longer use exterior atmospheric fog shading. The outside lighting is restored when the scene ends.
