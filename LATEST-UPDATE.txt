@@ -1,3 +1,13 @@
+Original WZM Gulag spectator stones
+
+Five stones are available while waiting in the upper Gulag gallery. Left mouse throws quickly; hold G to prepare and release G to throw. The original pull, cook and throw hand clips are used, with release at the original hide notify. Cancelling before release consumes no stone.
+
+Original WZM hand/world rock geometry, UVs, stone albedos and the Gulag rock icon are restored. Stones collide with walls, apply a single one-point hit, and are removed before a duel starts. The original weapon-view position is restored after throwing or cancellation.
+
+Physics are a Godot adaptation. Exact stone-specific audio remains unidentified; substitute sounds are not included. The world mesh uses the highest original LOD available locally, and source albedos use locally available 64px mips. Higher CDN geometry/texture payloads are absent.
+
+Native and packaged GPU fixtures and the full active package privacy/integrity scan passed. Previous verified updates follow.
+
 Gulag and selected lobby loadout update
 
 After the first elimination, the player waits in the original upper Gulag gallery. The remaining participants keep fighting; another actual bot elimination supplies the next duel opponent. The existing briefing, countdown, fight and redeployment follow pairing. A second bounded streaming interest keeps the background battle area loaded during the Gulag visit.
