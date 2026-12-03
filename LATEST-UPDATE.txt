@@ -1,3 +1,13 @@
+Aircraft interior lighting and official WZM weapon camouflage
+
+The aircraft preparation scene uses the original WZM interior vision exposure and interior color lookup table, with separate neutral cabin lights, ramp daylight and red signal lighting. Interior surfaces no longer use exterior atmospheric fog shading. The outside lighting is restored when the scene ends.
+
+The Weapons menu has a row of clickable original WZM camouflage swatches under the rotatable 3D preview. 694 locally recoverable original patterns are available across all 90 playable weapons. Selecting a swatch updates the preview directly and saves an independent choice per weapon on the device. Default restores the original materials. Choices also appear on equipped weapons and their world models; hands and optical components are excluded.
+
+Original camouflage textures/icons use available source mips. The Godot material blend adapts the native material system; encrypted original display names remain unresolved, so labels use readable source categories/identifiers. The original source assets are retained without invented replacement patterns.
+
+Native and packaged tests passed, including all 90 weapons, menu selection/rotation/persistence, aircraft lighting restoration and zero orphan node cleanup. Full active-package privacy and integrity checks passed. Previous verified updates follow.
+
 Browser operator streaming compatibility
 
 Browser builds keep asynchronous operator downloads on the web-compatible path; native builds can use background request threads. Verified source skins, smoke effects and prior checks are preserved.
