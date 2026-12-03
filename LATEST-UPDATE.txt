@@ -1,3 +1,11 @@
+Opt-in mobile controls
+
+Enable Settings > Controls > Mobile Controls before entering a match. The choice is saved locally. A virtual left joystick, independent touch look, fire/aim, sprint, jump/parachute, crouch/cut, reload, interact, weapon swap, plate, frag, flashbang, ping, held parachute free look, map and menu controls use the existing gameplay actions and restrictions. Multiple fingers can move, look and shoot together. A close-map target and Return to Game button keep navigation accessible without a keyboard.
+
+Touch actions release on canceled touches, UI transitions, loss of focus and disabling the setting. Native menu touch emulation is restored while game controls are hidden. Canvas touch scrolling/pinch gestures are disabled. The setting does not change window size or fullscreen. Desktop controls remain available with Mobile Controls disabled.
+
+Native and packed synthesized-touch tests, settings persistence, real player input gates, GPU landscape/portrait/settings layouts, flashbang regression, zero orphan cleanup and full package privacy/integrity checks passed. Actual physical-phone browser performance has not been benchmarked; existing game download and memory requirements remain. Previous verified updates follow.
+
 Original WZM left-hand flashbangs
 
 Flash grenades now appear occasionally in chests and use manual pickup. Hold physical Q (A on AZERTY) to ready one and release to throw from the left hand while the weapon remains in the right hand. Tactical inventory holds two flashbangs independently of frag grenades. Original WZM pull, hold, toss and cancel animation tracks, model geometry, UVs and icons are imported.

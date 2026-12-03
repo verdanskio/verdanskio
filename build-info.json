@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-03",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1339301772,
-  "pack_sha256": "59e5b766a24a3a26734ed52a2b90326f8b4a52cd0cb39b0b8fd2898085a82499",
+  "download_bytes": 1339650120,
+  "pack_sha256": "8d78961b642f4fe448ae461881ef55c72c65e0c43a3599dfaf43b4489c39eb17",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -596,7 +596,10 @@
     "flashbang_tactical_inventory": true,
     "flashbang_rare_manual_chest_loot": true,
     "flashbang_line_of_sight_exposure": true,
-    "flashbang_all_90_weapon_rigs_tested": true
+    "flashbang_all_90_weapon_rigs_tested": true,
+    "mobile_controls_setting": true,
+    "multitouch_move_look_fire": true,
+    "touch_inventory_map_and_pause_controls": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -624,7 +627,8 @@
     "weapon_camouflages": "Original WZM camouflage textures and swatches, using highest locally available source mips. Native per-surface camo material graph/masks are adapted in Godot; base albedo detail is preserved and optical components are excluded. Display labels use readable original category/identifier because encrypted original localized display names are not recovered. Source camo definitions without a usable local color texture are omitted.",
     "aircraft_interior_lighting": "Original WZM interior vision exposure and native 32-cubed color lookup table. Cabin and ramp lights are reconstructed in source aircraft coordinates; native light-grid/GI is not executed.",
     "mw2019_map_audio": "Original local MW2019 source audio transcoded to Vorbis quality 6 without gain, pitch or timing changes. Native exterior trigger geometry, priorities and scriptDelay are retained. The Godot stereo mixer adapts IW8 routing; native room reverb, surround, occlusion and full music-state machine are not ported. Gas music logic uses the available MW2019 1.30 script reference with local 1.20 source tracks.",
-    "wzm_flashbang": "Original WZM view LOD1 and 64x64 local albedo are used; higher geometry/mip payloads are absent locally. Original icons and animation tracks retained. The WZM detonation alias/payload remains unresolved: detonation uses dedicated original MW2019 flashbang body/transient layers, explicitly identified in source-sounds.json. Pin, throw, bounce and tinnitus are original WZM. Exposure/fuse/trajectory/loot mixing is a Godot adaptation, not native WZM code execution; the encrypted toss-notify label and native Opus preskip parity remain unresolved."
+    "wzm_flashbang": "Original WZM view LOD1 and 64x64 local albedo are used; higher geometry/mip payloads are absent locally. Original icons and animation tracks retained. The WZM detonation alias/payload remains unresolved: detonation uses dedicated original MW2019 flashbang body/transient layers, explicitly identified in source-sounds.json. Pin, throw, bounce and tinnitus are original WZM. Exposure/fuse/trajectory/loot mixing is a Godot adaptation, not native WZM code execution; the encrypted toss-notify label and native Opus preskip parity remain unresolved.",
+    "mobile_controls": "Desktop synthesized-touch and GPU layout tests passed. No physical phone browser or full mobile match performance benchmark was available. Mobile Controls is opt-in and does not reduce the existing game download/memory requirements."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -703,7 +707,8 @@
     "weapon_smoke_and_bot_skins": "All 90 original first-person rigs fired with finite component-owned muzzle anchors; 86 original tags and four geometric barrel ends. Both available launcher variants emitted continuous trails and faded after removal. 125 unique shuffled bot skin IDs excluding the player. Original aircraft scene rendered five distinct operators. Native and packed tests, real local HTTP asset streaming, bounded smoke pool, source hash checks, NPC texture limit and zero orphan node cleanup passed. No new complete browser match test.",
     "aircraft_lighting_and_weapon_camos": "694 original camouflage textures and icons decoded from local WZM files; all 90 world weapon models tested with apply/swap/default restoration; six first-person rigs checked for hands/optics exclusion and firing. Native and packed GPU menu tests exercised 695 tiles, direct preview updates, rotation, independent weapon choices and unchanged window size. Aircraft frames 0/4/8/12/15 rendered with the source interior LUT/exposure; external light masks restored. Cleanup had zero orphan nodes. No new complete browser match test.",
     "mw2019_map_audio": "Native and packed tests loaded all 39 original source tracks; verified duration/loop flags, 30 native Verdansk exterior audio trigger volumes with hull/slab geometry and priority, location selection, ambience crossfades, 15-second warning/danger music, final-circle music, nonrepeating cues, Gulag/end gating, and zero orphan cleanup. FLAC source decoding checked every frame count and CRC. Full active-package integrity/privacy and complete raw package privacy scan passed. No new complete browser match benchmark.",
-    "wzm_flashbang": "Native and packed gameplay tests exercised original pull/hold/toss/cancel clips, single inventory consumption, repeated-input rejection, capsule CCD, facing/distance exposure, wall occlusion, self/bot effects, tinnitus fade, real player inventory cap, manual pickup and loot resting above the floor. Seeded 1000-crate test produced 179 flashbang drops. All 90 source weapon rigs passed original left-hand clips/grip/cancel restoration. GPU renders inspected actual glove and grenade positioning. Zero orphan-node cleanup. Full package integrity/privacy, raw-byte privacy and browser WebCrypto checks passed. No new complete browser match benchmark."
+    "wzm_flashbang": "Native and packed gameplay tests exercised original pull/hold/toss/cancel clips, single inventory consumption, repeated-input rejection, capsule CCD, facing/distance exposure, wall occlusion, self/bot effects, tinnitus fade, real player inventory cap, manual pickup and loot resting above the floor. Seeded 1000-crate test produced 179 flashbang drops. All 90 source weapon rigs passed original left-hand clips/grip/cancel restoration. GPU renders inspected actual glove and grenade positioning. Zero orphan-node cleanup. Full package integrity/privacy, raw-byte privacy and browser WebCrypto checks passed. No new complete browser match benchmark.",
+    "mobile_controls": "Native and packed fixtures exercised simultaneous move/look/fire, independent finger ownership, canceled touch release, menu/setting cleanup, portrait/landscape targets, existing player look/fire input, desktop gate, persisted opt-in setting without changing fullscreen/window size and zero orphan cleanup. GPU renders inspected HUD and settings layout. Packed flashbang gameplay regression passed. Full package integrity/privacy, raw-byte privacy and WebCrypto checks passed."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
