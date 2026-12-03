@@ -1,3 +1,11 @@
+Original WZM left-hand flashbangs
+
+Flash grenades now appear occasionally in chests and use manual pickup. Hold physical Q (A on AZERTY) to ready one and release to throw from the left hand while the weapon remains in the right hand. Tactical inventory holds two flashbangs independently of frag grenades. Original WZM pull, hold, toss and cancel animation tracks, model geometry, UVs and icons are imported.
+
+The projectile uses capsule collision and CCD. The flash affects the player and bots according to distance, view direction and a real world-geometry visibility ray. Walls block exposure. White exposure and original WZM tinnitus fade away, with no damage. Original WZM pin, throw and bounce sounds are included. Dedicated original MW2019 flashbang body/transient layers provide the detonation while its exact WZM alias/payload remains unresolved.
+
+Only the original local view LOD1 and 64x64 albedo are available; missing higher CDN payloads have not been fabricated or upscaled. Native exposure/physics/fuse/loot code is adapted for Godot. All 90 weapon rigs, native/packed gameplay, GPU hand placement, manual pickup/ground collision, seeded crate distribution and zero orphan cleanup passed. Full package integrity and personal-data scans passed. Previous verified updates follow.
+
 MW2019 location ambience and gas-circle music
 
 Original MW2019 ambience now changes across 17 Verdansk areas using 30 original exterior trigger volumes, including their hull/slab boundaries, priorities and transition times. Two bounded audio voices crossfade between areas; compressed source streams are prepared once rather than loaded during shots or loot actions.
