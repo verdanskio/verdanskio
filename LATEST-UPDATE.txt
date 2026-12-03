@@ -1,3 +1,13 @@
+Ladder, weapon transitions and tracer polish
+
+Ladder movement now stops at its physical endpoints even when the top exit is obstructed, while clear roof exits and bottom dismounts remain available. The flashbang HUD icon is compact, with its size applied after texture sizing is disabled.
+
+All 90 weapon locomotion transitions run their destination loop immediately instead of waiting through long entry clips. Fire and reload actions retain reduced locomotion overlays. Bullet tracers share a camera-facing bright core and soft additive halo; their mesh is no longer rebuilt every frame. Rocket smoke remains on its existing renderer.
+
+Building/object LODs stay enabled, including for previously disabled saved settings. The enable/disable button has been removed from both settings menus; detail adjustment remains available. Native endpoint tests, all 90 weapon transition fixtures, representative actual firing poses, GPU tracer/HUD checks, hand-anchor and flashbang regressions passed. Privacy and encryption checks follow before release. Effects and animation composition use reconstructed Godot behavior.
+
+Previous verified updates follow.
+
 Equipment, inventory and gameplay polish
 
 Maximum two ordered weapon slots; replacing a weapon drops its remaining ammunition with it. Weapon pickup is blocked while inserting armor. Flashbang hold permits hipfire but blocks aiming. Grenade palm placement, equipment transitions, stationary/aimed idle motion, ladder support hands and the upright flashbang HUD icon have been refined.
