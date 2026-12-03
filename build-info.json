@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-03",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1339970512,
-  "pack_sha256": "0735dd27696e3b88742fe7d0e4fcea5acb8ca832b69892ac8b9ca98be1cd2c20",
+  "download_bytes": 1366574736,
+  "pack_sha256": "cb8a153149c8a60fa49641bc9a17c7996ef4e49130aa85d2b120ba0a3040999b",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -610,7 +610,20 @@
     "compact_flashbang_hud": true,
     "soft_luminous_tracers": true,
     "building_lods_always_enabled": true,
-    "continuous_weapon_locomotion_transitions": true
+    "continuous_weapon_locomotion_transitions": true,
+    "hay_original_opacity": true,
+    "fence_no_draw_helpers_hidden": true,
+    "single_ladder_hand_pair": true,
+    "crate_reward_preparation": true,
+    "async_xp_profile_save": true,
+    "tv_station_zone_157_restored": true,
+    "original_world_surface_coverage": 40492,
+    "mw2019_bush_placements": 21631,
+    "original_curved_hedge_instances": 29,
+    "original_littlebird_spawn_points": 11,
+    "flyable_littlebird": true,
+    "original_pilot_animation_and_four_ik_anchors": true,
+    "original_littlebird_map_icons": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -641,7 +654,8 @@
     "wzm_flashbang": "Original WZM view LOD1 and 64x64 local albedo are used; higher geometry/mip payloads are absent locally. Original icons and animation tracks retained. The WZM detonation alias/payload remains unresolved: detonation uses dedicated original MW2019 flashbang body/transient layers, explicitly identified in source-sounds.json. Pin, throw, bounce and tinnitus are original WZM. Exposure/fuse/trajectory/loot mixing is a Godot adaptation, not native WZM code execution; the encrypted toss-notify label and native Opus preskip parity remain unresolved.",
     "mobile_controls": "Desktop synthesized-touch and GPU layout tests passed. No physical phone browser or full mobile match performance benchmark was available. Mobile Controls is opt-in and does not reduce the existing game download/memory requirements.",
     "equipment_polish": "Hand anchoring and animation composition are reconstructed in Godot. Shared original WZM idle deltas are used where local bindings are unavailable. Native weapon-specific crosshair dimensions and complete blendspaces are not claimed. Physical phone performance and every staircase have not been exhaustively benchmarked.",
-    "traversal_polish": "Tracer shaders and reduced locomotion overlays during firearm actions are reconstructed Godot effects, not recovered native engine code. Launcher rocket smoke retains its existing renderer. Every map ladder and physical-phone GPU performance have not been exhaustively benchmarked."
+    "traversal_polish": "Tracer shaders and reduced locomotion overlays during firearm actions are reconstructed Godot effects, not recovered native engine code. Launcher rocket smoke retains its existing renderer. Every map ladder and physical-phone GPU performance have not been exhaustively benchmarked.",
+    "map_and_vehicles": "Aircraft physics, interactions, vehicle HUD layout and effects use a Godot adapter, not the native MW2019 Havok simulation or full original vehicle UI code. The original model, six mesh LODs, skeleton, pilot clips, four IK targets, 11 flight sound sources, five UI textures and 11 source spawn coordinates are used. Foliage uses original polygon LODs rather than the native impostor shader. One externally referenced alder branch mesh could not be resolved and is excluded; 21631 other source placements, including 29 original spline-deformed hedges, are restored. Browser/mobile GPU performance and every spawn have not been exhaustively benchmarked."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -723,7 +737,9 @@
     "wzm_flashbang": "Native and packed gameplay tests exercised original pull/hold/toss/cancel clips, single inventory consumption, repeated-input rejection, capsule CCD, facing/distance exposure, wall occlusion, self/bot effects, tinnitus fade, real player inventory cap, manual pickup and loot resting above the floor. Seeded 1000-crate test produced 179 flashbang drops. All 90 source weapon rigs passed original left-hand clips/grip/cancel restoration. GPU renders inspected actual glove and grenade positioning. Zero orphan-node cleanup. Full package integrity/privacy, raw-byte privacy and browser WebCrypto checks passed. No new complete browser match benchmark.",
     "mobile_controls": "Native and packed fixtures exercised simultaneous move/look/fire, independent finger ownership, canceled touch release, menu/setting cleanup, portrait/landscape targets, existing player look/fire input, desktop gate, persisted opt-in setting without changing fullscreen/window size and zero orphan cleanup. GPU renders inspected HUD and settings layout. Packed flashbang gameplay regression passed. Full package integrity/privacy, raw-byte privacy and WebCrypto checks passed.",
     "equipment_polish": "Native inventory, flash hold hipfire, ADS restrictions, grenade palm placement, equipment blending, ladder support hands, 90 weapon idle layers, playable warmup, aircraft handoff, stairs, loot card and crosshair fixtures passed. Source/mirror parity checked. Full active PCK payload integrity/privacy and raw-byte privacy checked.",
-    "traversal_polish": "Blocked ladder top sustained climb, clear roof exit and bottom exit passed. All 90 weapon locomotion transitions advanced their loop immediately; actual M4, X12 and MP5 fire poses retained locomotion. GPU tests verified soft tracer core/halo on both bullet renderer paths, shared resources and zero orphan cleanup, plus compact flashbang icon. Both settings menus omit the LOD toggle; legacy disabling is rejected. Ladder hand and flashbang firing regressions passed."
+    "traversal_polish": "Blocked ladder top sustained climb, clear roof exit and bottom exit passed. All 90 weapon locomotion transitions advanced their loop immediately; actual M4, X12 and MP5 fire poses retained locomotion. GPU tests verified soft tracer core/halo on both bullet renderer paths, shared resources and zero orphan cleanup, plus compact flashbang icon. Both settings menus omit the LOD toggle; legacy disabling is rejected. Ladder hand and flashbang firing regressions passed.",
+    "map_and_vehicles": "Native and packaged-world tests passed for loading, TV Station full detail, 11 original helicopter spawn points, boarding, original seated pilot animation, four source IK anchors, camera orbit, ascent/forward flight, exit, damage, phase camera preservation, crouch capsule/ADS FOV/third-person exit restoration, driver HUD and map icons. Source bush matrices, alpha cutouts, original polygon LOD selection and unload cleanup passed. Restored TV geometry and far/detail handover cover all 40492 original WZM world surfaces. Cold crate preparation, GPU warmup, item ejection and zero owner/resource/orphan leaks passed; rapid XP coalescing, shutdown flush and backup preservation passed. Source, mirror and all 129 changed package files match.",
+    "map_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

@@ -1,3 +1,15 @@
+Map materials, TV Station, original bushes and Little Bird update
+
+Hay now uses its recovered original opacity map; fence editor no-draw surfaces are hidden. The close first-person torso/legs mesh no longer adds a second pair of arms on ladders. Crate contents are prepared nearby and their shared materials are warmed before reveal; native XP profile writes are coalesced off the opening frame.
+
+The missing TV Station zone is restored with original geometry, UVs and material bindings, plus a generated far LOD and proper full-detail handover. All 40492 WZM source world surfaces are covered. 21631 original MW2019 bush placements are restored using source models, alpha masks and polygon LODs, including 29 hedges evaluated on their native spline coefficients. One unresolved external branch mesh remains excluded.
+
+Flyable Little Birds are placed at 11 original MW2019 spawn coordinates. They use the original six-LOD model, rig, pilot animations, four pilot IK anchors, flight sounds and map icons. Press E to enter/exit; W/S moves forward/back, A/D turns, SPACE/CTRL changes height and the mouse orbits the camera. Flight physics and the vehicle HUD are Godot adaptations; exact native engine behavior is not claimed.
+
+Native and packaged-world, crate, material, animation, LOD, source/mirror/package integrity, resource-field privacy and full package privacy checks passed. Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
+Previous verified updates follow.
+
 Ladder, weapon transitions and tracer polish
 
 Ladder movement now stops at its physical endpoints even when the top exit is obstructed, while clear roof exits and bottom dismounts remain available. The flashbang HUD icon is compact, with its size applied after texture sizing is disabled.
