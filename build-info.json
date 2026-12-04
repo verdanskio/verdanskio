@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-04",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1367119524,
-  "pack_sha256": "620652a375f29578c60e937e5df7177814455b04c1a65422158cb3eb730cd67d",
+  "download_bytes": 1367202048,
+  "pack_sha256": "2fc63f1c8512e3c3989b328ccea7ec7d2d1e939b8d9b501414121392b936f58e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -637,7 +637,10 @@
     "controller_browser_pointer_lock_independent": true,
     "mw2019_pickup_icons": true,
     "pistol_three_line_crosshair": true,
-    "movement_dot_crosshair": true
+    "movement_dot_crosshair": true,
+    "distance_footstep_timing": true,
+    "synchronized_vault_clock": true,
+    "swept_camera_clearance": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -759,7 +762,9 @@
     "controller_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "pickup_hud": "Isolated Godot HUD regression passed: all pistol categories, walking and tactical dot, ADS/parachute hiding, bounded pickup queue and fade; source/mirror parity verified. Full source-project startup timed out before test body; no in-game visual test.",
     "pickup_packed_game": "Godot loaded the actual release PCK and passed pickup icons, all imported pistol categories, movement/tactical dot, ADS/parachute hiding, queue fade, and player/physical-loot script parsing. No full-match visual test is claimed.",
-    "pickup_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "pickup_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "movement_fixes": "Godot physics tests passed: identical distance cadence at 30/60/120 Hz, silent wall pushes, direction transitions, sprint samples, camera sweeps through thin walls across yaw and FOV, synchronized vault phases and clock restoration on completion and cancellation. Source/player scripts parsed. No full-match visual test.",
+    "movement_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
