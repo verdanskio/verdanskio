@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-04",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1366913816,
-  "pack_sha256": "33a45f06ef392c2bf8ef136c049dd9686e38c6cbba8767aefa4bc3df58272ee4",
+  "download_bytes": 1367119524,
+  "pack_sha256": "620652a375f29578c60e937e5df7177814455b04c1a65422158cb3eb730cd67d",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -634,7 +634,10 @@
     "controller_tactical_layout": true,
     "controller_safe_disconnect": true,
     "controller_vibration": true,
-    "controller_browser_pointer_lock_independent": true
+    "controller_browser_pointer_lock_independent": true,
+    "mw2019_pickup_icons": true,
+    "pistol_three_line_crosshair": true,
+    "movement_dot_crosshair": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -753,7 +756,10 @@
     "map_and_vehicles": "Native and packaged-world tests passed for loading, TV Station full detail, 11 original helicopter spawn points, boarding, original seated pilot animation, four source IK anchors, camera orbit, ascent/forward flight, exit, damage, phase camera preservation, crouch capsule/ADS FOV/third-person exit restoration, driver HUD and map icons. Source bush matrices, alpha cutouts, original polygon LOD selection and unload cleanup passed. Restored TV geometry and far/detail handover cover all 40492 original WZM world surfaces. Cold crate preparation, GPU warmup, item ejection and zero owner/resource/orphan leaks passed; rapid XP coalescing, shutdown flush and backup preservation passed. Source, mirror and all 129 changed package files match.",
     "map_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "controller": "Virtual controller events passed default and Tactical input routing, radial deadzones, analog walking, frame-rate-independent look, independent mouse/controller inversion in aircraft and parachute views, real Glock firing/reload/ADS, sprint and original fist melee, plates, map, pause, original 3D lobby tabs, popup stick/D-pad navigation and persistence, PlayStation touchpad and prompts, visibility-tested optional ADS slowdown, focus/disconnect safety and zero-orphan lifecycle checks. Controller movement, shooting, aircraft look and Gulag stone throws were verified without mouse capture; deploy gating and existing keyboard capture checks were preserved. Source/mirror/package parity and privacy were verified. No physical controller was connected.",
-    "controller_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "controller_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "pickup_hud": "Isolated Godot HUD regression passed: all pistol categories, walking and tactical dot, ADS/parachute hiding, bounded pickup queue and fade; source/mirror parity verified. Full source-project startup timed out before test body; no in-game visual test.",
+    "pickup_packed_game": "Godot loaded the actual release PCK and passed pickup icons, all imported pistol categories, movement/tactical dot, ADS/parachute hiding, queue fade, and player/physical-loot script parsing. No full-match visual test is claimed.",
+    "pickup_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

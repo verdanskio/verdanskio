@@ -1,3 +1,9 @@
+MW2019 pickup icons and crosshair update
+
+Original MW2019 ammunition, money and armor-plate icons appear briefly beside the crosshair after successful pickups. Pistols use a center dot and left, right and lower reticle lines. Other weapons show a white center dot during movement and tactical sprint. Pickup notifications are bounded and fade out.
+
+HUD logic regression, source/mirror parity and the actual release-PCK test passed, including player and loot script parsing. No full-match or in-game visual validation is claimed.
+
 Controller support and PlayStation controls
 
 Default and Tactical layouts now support analog walking and look, separate horizontal/vertical sensitivity, radial stick deadzones, trigger thresholds, ADS sensitivity, inversion, optional aim slowdown and vibration. Tap X/Square to reload; hold to interact. Tap Y/Triangle to swap the two weapons; hold for plates. L3 sprints and double L3 requests tactical sprint. R3 melees; under a parachute it holds free look. L1/R1 throw tactical/lethal equipment. D-pad up pings, including danger on a double press. View/PlayStation touchpad opens the map.
