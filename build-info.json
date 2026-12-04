@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-03",
+  "build_date": "2026-12-04",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1366574736,
-  "pack_sha256": "cb8a153149c8a60fa49641bc9a17c7996ef4e49130aa85d2b120ba0a3040999b",
+  "download_bytes": 1366913816,
+  "pack_sha256": "33a45f06ef392c2bf8ef136c049dd9686e38c6cbba8767aefa4bc3df58272ee4",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -623,7 +623,18 @@
     "original_littlebird_spawn_points": 11,
     "flyable_littlebird": true,
     "original_pilot_animation_and_four_ik_anchors": true,
-    "original_littlebird_map_icons": true
+    "original_littlebird_map_icons": true,
+    "controller_support": true,
+    "controller_analog_movement": true,
+    "controller_deadzone_settings": true,
+    "controller_ads_and_trigger_support": true,
+    "controller_menu_navigation": true,
+    "controller_map_cursor": true,
+    "playstation_touchpad_map": true,
+    "controller_tactical_layout": true,
+    "controller_safe_disconnect": true,
+    "controller_vibration": true,
+    "controller_browser_pointer_lock_independent": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -655,7 +666,8 @@
     "mobile_controls": "Desktop synthesized-touch and GPU layout tests passed. No physical phone browser or full mobile match performance benchmark was available. Mobile Controls is opt-in and does not reduce the existing game download/memory requirements.",
     "equipment_polish": "Hand anchoring and animation composition are reconstructed in Godot. Shared original WZM idle deltas are used where local bindings are unavailable. Native weapon-specific crosshair dimensions and complete blendspaces are not claimed. Physical phone performance and every staircase have not been exhaustively benchmarked.",
     "traversal_polish": "Tracer shaders and reduced locomotion overlays during firearm actions are reconstructed Godot effects, not recovered native engine code. Launcher rocket smoke retains its existing renderer. Every map ladder and physical-phone GPU performance have not been exhaustively benchmarked.",
-    "map_and_vehicles": "Aircraft physics, interactions, vehicle HUD layout and effects use a Godot adapter, not the native MW2019 Havok simulation or full original vehicle UI code. The original model, six mesh LODs, skeleton, pilot clips, four IK targets, 11 flight sound sources, five UI textures and 11 source spawn coordinates are used. Foliage uses original polygon LODs rather than the native impostor shader. One externally referenced alder branch mesh could not be resolved and is excluded; 21631 other source placements, including 29 original spline-deformed hedges, are restored. Browser/mobile GPU performance and every spawn have not been exhaustively benchmarked."
+    "map_and_vehicles": "Aircraft physics, interactions, vehicle HUD layout and effects use a Godot adapter, not the native MW2019 Havok simulation or full original vehicle UI code. The original model, six mesh LODs, skeleton, pilot clips, four IK targets, 11 flight sound sources, five UI textures and 11 source spawn coordinates are used. Foliage uses original polygon LODs rather than the native impostor shader. One externally referenced alder branch mesh could not be resolved and is excluded; 21631 other source placements, including 29 original spline-deformed hedges, are restored. Browser/mobile GPU performance and every spawn have not been exhaustively benchmarked.",
+    "controller": "Godot adapter informed by recovered WZM buttons_default profile and controller-setting names, plus the official WZM control guide. Native WZM engine code, exact aim-assist coefficients and original controller glyph textures were not ported. PlayStation prompts use button names. Melee uses the recovered original fist action when weapon-specific melee clips are unavailable. Physical DualShock/DualSense, browser, Bluetooth and vibration hardware behavior require device testing."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -739,7 +751,9 @@
     "equipment_polish": "Native inventory, flash hold hipfire, ADS restrictions, grenade palm placement, equipment blending, ladder support hands, 90 weapon idle layers, playable warmup, aircraft handoff, stairs, loot card and crosshair fixtures passed. Source/mirror parity checked. Full active PCK payload integrity/privacy and raw-byte privacy checked.",
     "traversal_polish": "Blocked ladder top sustained climb, clear roof exit and bottom exit passed. All 90 weapon locomotion transitions advanced their loop immediately; actual M4, X12 and MP5 fire poses retained locomotion. GPU tests verified soft tracer core/halo on both bullet renderer paths, shared resources and zero orphan cleanup, plus compact flashbang icon. Both settings menus omit the LOD toggle; legacy disabling is rejected. Ladder hand and flashbang firing regressions passed.",
     "map_and_vehicles": "Native and packaged-world tests passed for loading, TV Station full detail, 11 original helicopter spawn points, boarding, original seated pilot animation, four source IK anchors, camera orbit, ascent/forward flight, exit, damage, phase camera preservation, crouch capsule/ADS FOV/third-person exit restoration, driver HUD and map icons. Source bush matrices, alpha cutouts, original polygon LOD selection and unload cleanup passed. Restored TV geometry and far/detail handover cover all 40492 original WZM world surfaces. Cold crate preparation, GPU warmup, item ejection and zero owner/resource/orphan leaks passed; rapid XP coalescing, shutdown flush and backup preservation passed. Source, mirror and all 129 changed package files match.",
-    "map_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "map_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "controller": "Virtual controller events passed default and Tactical input routing, radial deadzones, analog walking, frame-rate-independent look, independent mouse/controller inversion in aircraft and parachute views, real Glock firing/reload/ADS, sprint and original fist melee, plates, map, pause, original 3D lobby tabs, popup stick/D-pad navigation and persistence, PlayStation touchpad and prompts, visibility-tested optional ADS slowdown, focus/disconnect safety and zero-orphan lifecycle checks. Controller movement, shooting, aircraft look and Gulag stone throws were verified without mouse capture; deploy gating and existing keyboard capture checks were preserved. Source/mirror/package parity and privacy were verified. No physical controller was connected.",
+    "controller_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

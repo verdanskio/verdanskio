@@ -1,3 +1,15 @@
+Controller support and PlayStation controls
+
+Default and Tactical layouts now support analog walking and look, separate horizontal/vertical sensitivity, radial stick deadzones, trigger thresholds, ADS sensitivity, inversion, optional aim slowdown and vibration. Tap X/Square to reload; hold to interact. Tap Y/Triangle to swap the two weapons; hold for plates. L3 sprints and double L3 requests tactical sprint. R3 melees; under a parachute it holds free look. L1/R1 throw tactical/lethal equipment. D-pad up pings, including danger on a double press. View/PlayStation touchpad opens the map.
+
+Menus support sticks/D-pad, confirm/back and shoulder tab navigation, including internal choice popups. R3 toggles a cursor for dragging original 3D previews. The tactical map supports cursor, pan, zoom, pings and recentering. Helicopter controls support sticks, A/Cross ascent, B/Circle descent and X/Square exit. Controller settings are available from the main menu and pause menu. Held actions are released safely on focus loss, menu transitions and disconnect.
+
+This is a Godot adaptation based on recovered WZM controller setting names and its standard controller conventions; native WZM code and exact native aim-assist behavior are not claimed. Physical controller and browser/rumble hardware testing is still needed. PlayStation prompts use button names rather than unrecovered original glyph textures.
+
+Source, actual-player and frontend simulation tests, lifecycle cleanup and complete package privacy checks passed. Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
+Previous verified updates follow.
+
 Map materials, TV Station, original bushes and Little Bird update
 
 Hay now uses its recovered original opacity map; fence editor no-draw surfaces are hidden. The close first-person torso/legs mesh no longer adds a second pair of arms on ladders. Crate contents are prepared nearby and their shared materials are warmed before reveal; native XP profile writes are coalesced off the opening frame.
