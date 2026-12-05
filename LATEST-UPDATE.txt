@@ -1,3 +1,11 @@
+Squadleader HUD, weapon animation and original grass update
+
+Fixed oversized squadleader badge and gradient, plus tactical/lethal equipment icons. Bots now die immediately with ragdolls rather than entering a downed phase. Reset stale spawn/switch state, preserve original multi-stage equip clips and allow locomotion when a sight cannot be calibrated. Inactive weapon rigs are suspended. Terrain coverage uses a conservative mask with exact boundary tests, and teardown no longer loads unused terrain.
+
+Added 105 original MW2019 grass models with 356 available polygon LODs at 63,878 original placements, using original UVs and alpha textures. 46 placements lack usable geometry and remain excluded. Nearby spatial buckets limit loading and distant grass is not loaded during high-altitude flight.
+
+Includes the original parachute grip/riser and cloth-pose corrections, Campaign navigation (levels and exact Campaign artwork remain unavailable), and the native equipment HUD. Release-package regressions, original GPU renders, source/mirror parity and full package personal-data/integrity checks passed. No full-match FPS improvement is claimed. Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 MW2019 pickup icons and crosshair update
 
 Original MW2019 ammunition, money and armor-plate icons appear briefly beside the crosshair after successful pickups. Pistols use a center dot and left, right and lower reticle lines. Other weapons show a white center dot during movement and tactical sprint. Pickup notifications are bounded and fade out.

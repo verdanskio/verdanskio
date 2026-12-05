@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-04",
+  "build_date": "2026-12-05",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1367202048,
-  "pack_sha256": "2fc63f1c8512e3c3989b328ccea7ec7d2d1e939b8d9b501414121392b936f58e",
+  "download_bytes": 1383799912,
+  "pack_sha256": "615313d05099314a05d427a203f5a12b6f832e0f6f33f1c811a6c2ecccbbabec",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -640,7 +640,17 @@
     "movement_dot_crosshair": true,
     "distance_footstep_timing": true,
     "synchronized_vault_clock": true,
-    "swept_camera_clearance": true
+    "swept_camera_clearance": true,
+    "squadleader_fixed_texture_dimensions": true,
+    "bot_direct_elimination": true,
+    "weapon_spawn_and_pickup_animation": true,
+    "inactive_weapon_rigs_suspended": true,
+    "terrain_coverage_acceleration": true,
+    "mw2019_grass_models": 105,
+    "mw2019_grass_placements": 63878,
+    "parachute_original_grips_and_risers": true,
+    "campaign_navigation": true,
+    "mw2019_equipment_hud": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -673,7 +683,9 @@
     "equipment_polish": "Hand anchoring and animation composition are reconstructed in Godot. Shared original WZM idle deltas are used where local bindings are unavailable. Native weapon-specific crosshair dimensions and complete blendspaces are not claimed. Physical phone performance and every staircase have not been exhaustively benchmarked.",
     "traversal_polish": "Tracer shaders and reduced locomotion overlays during firearm actions are reconstructed Godot effects, not recovered native engine code. Launcher rocket smoke retains its existing renderer. Every map ladder and physical-phone GPU performance have not been exhaustively benchmarked.",
     "map_and_vehicles": "Aircraft physics, interactions, vehicle HUD layout and effects use a Godot adapter, not the native MW2019 Havok simulation or full original vehicle UI code. The original model, six mesh LODs, skeleton, pilot clips, four IK targets, 11 flight sound sources, five UI textures and 11 source spawn coordinates are used. Foliage uses original polygon LODs rather than the native impostor shader. One externally referenced alder branch mesh could not be resolved and is excluded; 21631 other source placements, including 29 original spline-deformed hedges, are restored. Browser/mobile GPU performance and every spawn have not been exhaustively benchmarked.",
-    "controller": "Godot adapter informed by recovered WZM buttons_default profile and controller-setting names, plus the official WZM control guide. Native WZM engine code, exact aim-assist coefficients and original controller glyph textures were not ported. PlayStation prompts use button names. Melee uses the recovered original fist action when weapon-specific melee clips are unavailable. Physical DualShock/DualSense, browser, Bluetooth and vibration hardware behavior require device testing."
+    "controller": "Godot adapter informed by recovered WZM buttons_default profile and controller-setting names, plus the official WZM control guide. Native WZM engine code, exact aim-assist coefficients and original controller glyph textures were not ported. PlayStation prompts use button names. Melee uses the recovered original fist action when weapon-specific melee clips are unavailable. Physical DualShock/DualSense, browser, Bluetooth and vibration hardware behavior require device testing.",
+    "campaign_artwork": "Campaign menu navigation is available; levels are unavailable. Original campaign map/mission thumbnails and SP-specific music could not be recovered; native generic backdrop and numeric tiles remain.",
+    "grass": "46 source placements have no usable source geometry and are excluded. Grass uses original geometry, alpha textures, available polygon LODs and placement transforms with Godot spatial streaming; native foliage wind/render graph is not ported."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -764,7 +776,9 @@
     "pickup_packed_game": "Godot loaded the actual release PCK and passed pickup icons, all imported pistol categories, movement/tactical dot, ADS/parachute hiding, queue fade, and player/physical-loot script parsing. No full-match visual test is claimed.",
     "pickup_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "movement_fixes": "Godot physics tests passed: identical distance cadence at 30/60/120 Hz, silent wall pushes, direction transitions, sprint samples, camera sweeps through thin walls across yaw and FOV, synchronized vault phases and clock restoration on completion and cancellation. Source/player scripts parsed. No full-match visual test.",
-    "movement_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "movement_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "squad_grass": "Actual release PCK passed frontend and gameplay regressions: HUD texture dimensions, direct bot elimination and single ragdoll, five original weapon rigs with spawn/movement/raise, original action sequences, 25,000 exact terrain coverage points, 105 grass models and 356 LOD meshes, spatial streaming. Original grass, squad HUD and both terrain shaders rendered on RTX 2070 SUPER. Complete package integrity and personal-data scan passed. No full-match FPS measurement.",
+    "squad_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
