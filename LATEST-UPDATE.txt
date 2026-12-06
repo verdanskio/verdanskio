@@ -1,3 +1,9 @@
+Low-settings grass and bush rendering correction
+
+Neutral white source grass now receives terrain coloration. Native foliage shadow helper surfaces are excluded from visible rendering, preventing helper cards from appearing as dark ground flecks. Applies to grass, bushes and the forest lobby. Original color/opacity textures, visible mesh vertices, UVs and placements are preserved. No quality setting is raised.
+
+Checked 161 models and 576 native LOD meshes, including 154 shadow helper surfaces. GPU render checks passed at 100% and 50% render resolution; actual source placement streaming passed with shadows off and low draw distance. Tested on RTX 2070 SUPER at low settings, not physical ThinkPad hardware. Full package integrity and personal-data checks passed.
+
 Native Verdansk ground and vegetation / warmup countdown
 
 Original countdown ticks from 10 to 1 are 20 dB louder. Upgraded 55 original grass and bush materials to their highest recovered native resolution, preserving original UVs, geometry and placements. Applied 27 native MW2019 combined terrain maps, 60 native detail color images, 507 paint masks and 101 source UV transforms. GPU compression preserves texture resolution with lower texture memory use.

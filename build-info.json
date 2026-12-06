@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-06",
+  "build_date": "2026-12-07",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1737389540,
-  "pack_sha256": "91b251573d8c5f5a93ed987c7bc422f7b529534bf2c1f1ef7738fb975a76b7b9",
+  "download_bytes": 1737407360,
+  "pack_sha256": "077d5c320ae098b6d0b26016cdecfa3cf33a2fae9a6cc1c824d1e95295b87845",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Louder native warmup countdown; original MW2019 high-resolution vegetation and native Verdansk ground textures; tested Shipment and local follow-ups.",
+  "latest_change": "Fix white neutral grass and visible shadow-only foliage helper cards, including low render resolutions.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -658,7 +658,10 @@
     "native_ground_uv_transforms": 101,
     "high_resolution_vegetation_materials": 55,
     "native_gpu_texture_compression": true,
-    "shipment_private_map": true
+    "shipment_private_map": true,
+    "neutral_grass_terrain_tint": true,
+    "foliage_shadow_helpers_not_visible": true,
+    "foliage_lod_meshes_checked": 576
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -789,7 +792,9 @@
     "squad_grass": "Actual release PCK passed frontend and gameplay regressions: HUD texture dimensions, direct bot elimination and single ragdoll, five original weapon rigs with spawn/movement/raise, original action sequences, 25,000 exact terrain coverage points, 105 grass models and 356 LOD meshes, spatial streaming. Original grass, squad HUD and both terrain shaders rendered on RTX 2070 SUPER. Complete package integrity and personal-data scan passed. No full-match FPS measurement.",
     "squad_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "native_ground_vegetation": "GPU shader and compression checks, original source dimensions and placement preservation, mud/grass/snow/gravel closeups, actual Verdansk world streaming, frontend regression, complete payload integrity and privacy checks passed. Full-match browser FPS not measured.",
-    "native_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "native_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "foliage_low_settings": "161 original grass and bush models and 576 native LOD meshes checked; 154 shadow helper surfaces excluded from visible passes; original visible vertices and UVs preserved. White neutral grass checked at render scales 1.0 and 0.5. Actual source placement streaming passed at 45m object distance with shadows off, plus frontend regression. Tested on RTX 2070 SUPER with low settings; physical ThinkPad hardware not tested.",
+    "foliage_hotfix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
