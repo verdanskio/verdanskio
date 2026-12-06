@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-05",
+  "build_date": "2026-12-06",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1383799912,
-  "pack_sha256": "615313d05099314a05d427a203f5a12b6f832e0f6f33f1c811a6c2ecccbbabec",
+  "download_bytes": 1737389540,
+  "pack_sha256": "91b251573d8c5f5a93ed987c7bc422f7b529534bf2c1f1ef7738fb975a76b7b9",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Actual browser playtest; short-click firing and HUD readiness; source prop color/UV2 recovery; synchronous scissor-query optimization",
+  "latest_change": "Louder native warmup countdown; original MW2019 high-resolution vegetation and native Verdansk ground textures; tested Shipment and local follow-ups.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -650,7 +650,15 @@
     "mw2019_grass_placements": 63878,
     "parachute_original_grips_and_risers": true,
     "campaign_navigation": true,
-    "mw2019_equipment_hud": true
+    "mw2019_equipment_hud": true,
+    "warmup_countdown_boost_db": 20,
+    "native_ground_combined_maps": 27,
+    "native_ground_detail_colors": 60,
+    "native_ground_paint_masks": 507,
+    "native_ground_uv_transforms": 101,
+    "high_resolution_vegetation_materials": 55,
+    "native_gpu_texture_compression": true,
+    "shipment_private_map": true
   },
   "limitations": {
     "exact_mw2019_engine_parity": false,
@@ -685,7 +693,8 @@
     "map_and_vehicles": "Aircraft physics, interactions, vehicle HUD layout and effects use a Godot adapter, not the native MW2019 Havok simulation or full original vehicle UI code. The original model, six mesh LODs, skeleton, pilot clips, four IK targets, 11 flight sound sources, five UI textures and 11 source spawn coordinates are used. Foliage uses original polygon LODs rather than the native impostor shader. One externally referenced alder branch mesh could not be resolved and is excluded; 21631 other source placements, including 29 original spline-deformed hedges, are restored. Browser/mobile GPU performance and every spawn have not been exhaustively benchmarked.",
     "controller": "Godot adapter informed by recovered WZM buttons_default profile and controller-setting names, plus the official WZM control guide. Native WZM engine code, exact aim-assist coefficients and original controller glyph textures were not ported. PlayStation prompts use button names. Melee uses the recovered original fist action when weapon-specific melee clips are unavailable. Physical DualShock/DualSense, browser, Bluetooth and vibration hardware behavior require device testing.",
     "campaign_artwork": "Campaign menu navigation is available; levels are unavailable. Original campaign map/mission thumbnails and SP-specific music could not be recovered; native generic backdrop and numeric tiles remain.",
-    "grass": "46 source placements have no usable source geometry and are excluded. Grass uses original geometry, alpha textures, available polygon LODs and placement transforms with Godot spatial streaming; native foliage wind/render graph is not ported."
+    "grass": "46 source placements have no usable source geometry and are excluded. Grass uses original geometry, alpha textures, available polygon LODs and placement transforms with Godot spatial streaming; native foliage wind/render graph is not ported.",
+    "native_ground": "Original MW2019 albedo, mask and UV assets adapted to Godot rendering; original normal/reveal shader parity is not claimed."
   },
   "uploaded_weapon_sets": {
     "sets": 85,
@@ -778,7 +787,9 @@
     "movement_fixes": "Godot physics tests passed: identical distance cadence at 30/60/120 Hz, silent wall pushes, direction transitions, sprint samples, camera sweeps through thin walls across yaw and FOV, synchronized vault phases and clock restoration on completion and cancellation. Source/player scripts parsed. No full-match visual test.",
     "movement_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "squad_grass": "Actual release PCK passed frontend and gameplay regressions: HUD texture dimensions, direct bot elimination and single ragdoll, five original weapon rigs with spawn/movement/raise, original action sequences, 25,000 exact terrain coverage points, 105 grass models and 356 LOD meshes, spatial streaming. Original grass, squad HUD and both terrain shaders rendered on RTX 2070 SUPER. Complete package integrity and personal-data scan passed. No full-match FPS measurement.",
-    "squad_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "squad_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "native_ground_vegetation": "GPU shader and compression checks, original source dimensions and placement preservation, mud/grass/snow/gravel closeups, actual Verdansk world streaming, frontend regression, complete payload integrity and privacy checks passed. Full-match browser FPS not measured.",
+    "native_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

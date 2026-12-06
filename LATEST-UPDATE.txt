@@ -1,3 +1,9 @@
+Native Verdansk ground and vegetation / warmup countdown
+
+Original countdown ticks from 10 to 1 are 20 dB louder. Upgraded 55 original grass and bush materials to their highest recovered native resolution, preserving original UVs, geometry and placements. Applied 27 native MW2019 combined terrain maps, 60 native detail color images, 507 paint masks and 101 source UV transforms. GPU compression preserves texture resolution with lower texture memory use.
+
+Includes locally tested Shipment private map and menu/gameplay follow-ups. Godot rendering adaptation; original engine normal/reveal shader and complete UI fidelity are not claimed. GPU module, terrain closeups, actual Verdansk streaming, frontend, package integrity and personal-data checks passed. Full browser match performance remains unmeasured.
+
 Squadleader HUD, weapon animation and original grass update
 
 Fixed oversized squadleader badge and gradient, plus tactical/lethal equipment icons. Bots now die immediately with ragdolls rather than entering a downed phase. Reset stale spawn/switch state, preserve original multi-stage equip clips and allow locomotion when a sight cannot be calibrated. Inactive weapon rigs are suspended. Terrain coverage uses a conservative mask with exact boundary tests, and teardown no longer loads unused terrain.
