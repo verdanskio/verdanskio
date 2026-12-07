@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-07",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1737407360,
-  "pack_sha256": "077d5c320ae098b6d0b26016cdecfa3cf33a2fae9a6cc1c824d1e95295b87845",
+  "download_bytes": 1747982168,
+  "pack_sha256": "ba46c7f50886a463d424cacd914cf639a4a1c5f63f7bf2d3e7aeafec66be8dd8",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Fix white neutral grass and visible shadow-only foliage helper cards, including low render resolutions.",
+  "latest_change": "Update movement, armor controls, local audio, gas countdown, lobby and defeat replay.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",

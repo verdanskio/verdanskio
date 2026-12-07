@@ -1,3 +1,9 @@
+Gameplay and frontend update
+
+Queued and held armor insertion, Gulag input and FOV fixes, synchronized gas countdown cues, locally synthesized feedback, gradual dive recovery, bounded killcam and live spectating, persistent lobby background and matching flow fixes, and foliage material corrections.
+
+Movement and gas schedules use local tuning. The defeat panel and replay are custom implementations. Local gameplay and Shipment regression checks passed. Package integrity and privacy checks are performed for this release.
+
 Low-settings grass and bush rendering correction
 
 Neutral white source grass now receives terrain coloration. Native foliage shadow helper surfaces are excluded from visible rendering, preventing helper cards from appearing as dark ground flecks. Applies to grass, bushes and the forest lobby. Original color/opacity textures, visible mesh vertices, UVs and placements are preserved. No quality setting is raised.
