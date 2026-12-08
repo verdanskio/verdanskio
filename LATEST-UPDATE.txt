@@ -1,3 +1,9 @@
+Final-death presentation correction
+
+Replaced the unintended Final Result / Match lost panel with the red WARZONE DEFEAT presentation. Restored the original MW2019 defeat stinger and menu hover/confirm audio. Play Again and Return to Menu remain on the right, with killcam followed by live spectating.
+
+The banner uses the available font and gradient assets with reconstructed Godot drawing. Replay is the game's bounded offline replay implementation. Final death and Gulag loss were tested, including preservation and redeployment of the Gulag winner after replay. Environment streaming follows the spectator camera.
+
 Shipment rendering, AI and aiming settings
 
 Corrected imported face winding and material handling for the Shipment deck and container walls. Deck surfaces use local world-space texture projection to reduce stretching. Bots use obstacle routes, line-of-sight acquisition, reaction delays, limited turn speed, angular inaccuracy and short bursts.
