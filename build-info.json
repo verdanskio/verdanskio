@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-08",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1748447700,
-  "pack_sha256": "e1edb64423209cedb0261c08311862f1fa610a3c0644fe736eded74c35e506c2",
+  "download_bytes": 1758809408,
+  "pack_sha256": "fc9dffd06a164c66c52fc8236458a148c3bddc892c7fcf8437891f58bf92ff3e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Classic Warzone health regeneration, native blood/damage feedback and map-wide airborne warm-up spawns.",
+  "latest_change": "Shipment-specific original MW2019 loading art and ambience, enemy-first bots, Tab scoreboard, arena clip volumes and thinner reticle.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -797,7 +797,8 @@
     "foliage_hotfix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "shipment_ads": "Local render, combat, AI reaction/navigation/spread, ADS settings callbacks and persistence tests passed.",
     "defeat_restore": "Actual final-death controller and Gulag-loss paths tested, including preserving the Gulag winner for live spectating; native defeat PCM, banner and spectator streaming verified.",
-    "health_warmup": "5-second damage-free delay, 120 HP/s recovery, interruptions from bullets/gas/falls, armor independence, death/reset guards, native blood masks and pain samples checked. 64 finite terrain targets and actual 8-bot warm-up spawning/respawning checked."
+    "health_warmup": "5-second damage-free delay, 120 HP/s recovery, interruptions from bullets/gas/falls, armor independence, death/reset guards, native blood masks and pain samples checked. 64 finite terrain targets and actual 8-bot warm-up spawning/respawning checked.",
+    "shipment_frontend_gameplay": "Actual menu start route, original Shipment loading art, single hostile bot, native ambient loops, scoreboard/stat persistence, physical capsule escape checks on four boundaries, combat scoring/respawn, packed resource loading, integrity and privacy verified."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

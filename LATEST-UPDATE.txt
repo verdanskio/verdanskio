@@ -1,3 +1,13 @@
+Shipment loading, teams, scoreboard, audio and boundaries
+
+The Shipment start card now uses the original MW2019 loading_mp_shipment_bg artwork and routes through a dedicated Shipment loading screen, rather than Verdansk. The original high-resolution artwork, fonts and gradient are used; screen assembly and loading flow are reconstructed in Godot.
+
+The first bot joins the enemy team, including single-bot matches. Team roles and scoreboard totals survive respawns. Hold Tab to view the two-team scoreboard, using original MW2019 fonts and scoreboard row assets with live score, kills and deaths. Original Shipment outside/inside loops and city/metal elements are decoded from mp_shipment.sabs with audio CRC checks. Their playback and spatial placement are adapted to the imported WZM ship, not the native MW2019 mixer/trigger graph.
+
+Four tall physical arena clip volumes prevent normal jumps off the playable ship area; bot navigation stays inside them. The original reticle texture is rendered with a thinner core, retaining weapon spread, stance/FOV projection and the previously requested moving dot/pistol styles. Native per-weapon engine spread definitions and exact original HUD widget code have not been ported.
+
+Validated through the actual frontend and Shipment match, including one enemy bot, four capsule boundary checks, Tab press/release, scoreboard stat persistence, native ambience playback, team damage filtering, shooting, scoring and respawn.
+
 Health regeneration and airborne warm-up distribution
 
 Health recovers after 5 seconds without damage at 120 HP per second, matching the documented classic Warzone baseline. Further bullet, armor, fall or gas damage restarts the delay. Armor does not regenerate, and dead players cannot be revived by regeneration. Original MW2019 blood masks and damage/pain samples are retained; blood fades with recovered health. The timing/overlay logic is reconstructed in Godot rather than copied native engine code.
