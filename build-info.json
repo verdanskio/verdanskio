@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-08",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1765642396,
-  "pack_sha256": "ef94673c7dfde16ea925a2d0c98ea163c8a71de39375f9c8f994f99bba18348a",
+  "download_bytes": 1775935708,
+  "pack_sha256": "ced2eaaf98e309cd1e560f77a87f4095389969af7c1b71663cb75d23573c20f8",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Pickup raise without reload, restored walking and normal sprint, fairer bot perception and loot pursuit, verified WZM suit scalars, native loadout crate drop and original MW2019 gas-closing alarm.",
+  "latest_change": "Shipment collision rebuilt at original placement transforms, original WZM sky projection, automatic respawn and loadout input recovery.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -800,7 +800,9 @@
     "health_warmup": "5-second damage-free delay, 120 HP/s recovery, interruptions from bullets/gas/falls, armor independence, death/reset guards, native blood masks and pain samples checked. 64 finite terrain targets and actual 8-bot warm-up spawning/respawning checked.",
     "shipment_frontend_gameplay": "Actual menu start route, original Shipment loading art, single hostile bot, native ambient loops, scoreboard/stat persistence, physical capsule escape checks on four boundaries, combat scoring/respawn, packed resource loading, integrity and privacy verified.",
     "br_gameplay_followup": "Runtime pickup preserves ammunition without reload; all 85 imported weapon movement channels audited, five core rigs and imported Kilo checked; bot line of sight/view cone/reaction/ground-loot paths tested; 30/60/144 FPS air integration checked; scheduled native model loadout landing, selection, two-weapon limit, damage during menu and opened state tested; source and packed resource tests passed. Original br_circle_closing alias and movement event verified from native bank and script.",
-    "br_gameplay_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "br_gameplay_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "shipment_collision_sky_respawn": "GPU instance transforms matched all 2527 native placements. Checked 50771 surface samples, 40 capsule wall sweeps, 676 deck rays and four arena edges. Played three automatic death/respawn cycles with firing and stale menu-lock checks. Original WZM sky pixels decoded from the Shipment archive and rendered with a directional sky shader; source and packed visual/gameplay checks passed.",
+    "shipment_repair_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -815,5 +817,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "Bot decisions, aerodynamic integration and loadout/UI assembly are adapted for Godot. WZM numeric suit values were verified in two independent archives; native movement graph evaluation has not been fully ported. Loadout schedule is a configured three minutes, not a recovered native schedule. Original geometry, UVs, rig influence indices and weights, opening keys and audio are used with adapted material/render handling."
+  "latest_limitations": "Shipment collision uses converted visible source triangles plus explicit safety clips, rather than a complete native physics hull import. RGBM sky exposure and rendering are adapted to Godot. Small decorative triangles are not a guarantee of native per-surface collision parity."
 }

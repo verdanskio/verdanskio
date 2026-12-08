@@ -1,3 +1,17 @@
+Shipment collision, original sky and respawn repair
+
+The complete Shipment material/texture dependency set is now included in the download pack. Native packed play can fetch a missing team operator through the same verified asset loader.
+
+Shipment physical geometry has been rebuilt from the current visible meshes using all 2527 original placement transforms. The precise collider has 293242 triangles in 75 spatial cells; the bot collider has 163425 triangles with a 2.5 cm simplification threshold. A safety floor under the playable deck and four tall arena clips prevent falling through gaps or leaving the playable ship. Open container entrances remain open. This is converted visible geometry and Godot safety clipping, not a full native physics hull port.
+
+The repeated blue backdrop was an opaque imported sky-helper cube. It is now hidden. The original Shipment sky image 53b5594d880887a3 was decoded from mp_mgl_shipment_iw9.ff and its local texture stream, preserving the original pixels. A directional octahedral sky shader displays those clouds. RGBM exposure and rendering are adapted to Godot.
+
+Player respawn is queued before attacker scoring, and attacker references are weak and reset on deployment. Death without a valid attacker therefore remains recoverable. The loadout menu cannot open while dead and closing it derives control locks from the current match phase, rather than restoring a stale lock. Window focus is refreshed on deployment and menu close.
+
+Validation: GPU transforms matched all 2527 placements; 50771 sampled surfaces checked, with 90 small decorative samples not intersected; 40 physical capsule sweeps against ground-level closed container walls, 676 floor rays and four arena escape checks passed. Three automatic death/respawn cycles restored firing, and stale menu locks were checked. Source and packed visual/gameplay tests passed, including original sky rendering.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Verdansk gameplay, loadout drop and original gas alarm
 
 Ground weapon pickups now play the normal raise/equip action without forcing a reload or changing the saved magazine. Walking and normal sprint select the correct locomotion loops at the configured movement speeds, retaining smooth transitions and tactical sprint. Movement channel coverage was checked across all 85 imported weapons, with actual core weapon and Kilo rigs also exercised.
