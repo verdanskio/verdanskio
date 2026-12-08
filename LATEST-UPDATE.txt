@@ -1,3 +1,17 @@
+Verdansk gameplay, loadout drop and original gas alarm
+
+Ground weapon pickups now play the normal raise/equip action without forcing a reload or changing the saved magazine. Walking and normal sprint select the correct locomotion loops at the configured movement speeds, retaining smooth transitions and tactical sprint. Movement channel coverage was checked across all 85 imported weapons, with actual core weapon and Kilo rigs also exercised.
+
+Offline bots require a clear line of sight, a viewing cone, time to acquire targets and body alignment. Aim follows moving targets with delay and angular error. Short bursts, pauses and simulated magazine breaks replace continuous perfect fire. Bots pursue useful nearby ground loot before moving on to another crate. Shipment combat regression passed. These are Godot AI changes, not a complete native AI port.
+
+Air movement now uses 125 WZM suit scalar values verified against two independent original zones, including mass, gravity, drag, throttle response and canopy horizontal speed. Integration is stable at 30, 60 and 144 FPS. Native force/curve evaluation has not been ported instruction for instruction, so exact movement parity is not claimed.
+
+A loadout drops three minutes after the live Verdansk match starts. It uses the original MW2019 crate and cargo parachute geometry, textures, rig weights and straps opening animation, an original UK announcer line, source fonts/gradient and the native equipment-bag map icon. Select a primary with a Glock secondary, with at most two weapons. Health, armor and cash are preserved, and the menu does not prevent damage. The crate opens after selection. Timing, HUD assembly, landing and material handling are adapted for this game.
+
+The synthetic gas timer beeps were removed. The original br_circle_closing alias was traced to mp_defcon_one_1 and its original continuous alarm now plays once when gas movement begins, following the original br_circle.gsc event. The gas-proximity loop is not substituted for this alarm.
+
+Validated through actual world and model rendering, loot/loadout interactions, physics perception checks, Shipment combat, packed resource loading, integrity and privacy checks. Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Shipment loading, teams, scoreboard, audio and boundaries
 
 The Shipment start card now uses the original MW2019 loading_mp_shipment_bg artwork and routes through a dedicated Shipment loading screen, rather than Verdansk. The original high-resolution artwork, fonts and gradient are used; screen assembly and loading flow are reconstructed in Godot.
