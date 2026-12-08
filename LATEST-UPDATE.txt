@@ -1,3 +1,11 @@
+Shipment rendering, AI and aiming settings
+
+Corrected imported face winding and material handling for the Shipment deck and container walls. Deck surfaces use local world-space texture projection to reduce stretching. Bots use obstacle routes, line-of-sight acquisition, reaction delays, limited turn speed, angular inaccuracy and short bursts.
+
+Added ADS Field of View (Independent/Affected) and ADS Mouse Sensitivity (0.10x to 2.00x) in frontend and pause settings. Settings save locally and the controller retains its separate ADS sensitivity.
+
+Local render, combat, navigation, aim-spread and settings persistence/callback tests passed.
+
 Gameplay and frontend update
 
 Queued and held armor insertion, Gulag input and FOV fixes, synchronized gas countdown cues, locally synthesized feedback, gradual dive recovery, bounded killcam and live spectating, persistent lobby background and matching flow fixes, and foliage material corrections.

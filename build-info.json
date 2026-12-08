@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-07",
+  "build_date": "2026-12-08",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1747982168,
-  "pack_sha256": "ba46c7f50886a463d424cacd914cf639a4a1c5f63f7bf2d3e7aeafec66be8dd8",
+  "download_bytes": 1748150048,
+  "pack_sha256": "d85d8ac6b8d2a025ad6b2b637d6fa7d04a36dc4c26a94cceacede3206f7d5676",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Update movement, armor controls, local audio, gas countdown, lobby and defeat replay.",
+  "latest_change": "Fix Shipment deck and container rendering, improve bot navigation and aim, add ADS FOV and mouse sensitivity settings.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -794,7 +794,8 @@
     "native_ground_vegetation": "GPU shader and compression checks, original source dimensions and placement preservation, mud/grass/snow/gravel closeups, actual Verdansk world streaming, frontend regression, complete payload integrity and privacy checks passed. Full-match browser FPS not measured.",
     "native_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "foliage_low_settings": "161 original grass and bush models and 576 native LOD meshes checked; 154 shadow helper surfaces excluded from visible passes; original visible vertices and UVs preserved. White neutral grass checked at render scales 1.0 and 0.5. Actual source placement streaming passed at 45m object distance with shadows off, plus frontend regression. Tested on RTX 2070 SUPER with low settings; physical ThinkPad hardware not tested.",
-    "foliage_hotfix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "foliage_hotfix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "shipment_ads": "Local render, combat, AI reaction/navigation/spread, ADS settings callbacks and persistence tests passed."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
