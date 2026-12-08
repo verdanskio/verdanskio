@@ -1,3 +1,11 @@
+Health regeneration and airborne warm-up distribution
+
+Health recovers after 5 seconds without damage at 120 HP per second, matching the documented classic Warzone baseline. Further bullet, armor, fall or gas damage restarts the delay. Armor does not regenerate, and dead players cannot be revived by regeneration. Original MW2019 blood masks and damage/pain samples are retained; blood fades with recovered health. The timing/overlay logic is reconstructed in Godot rather than copied native engine code.
+
+Warm-up player and bot drops, including respawns, are distributed across Verdansk's landmark regions using original terrain height samples. Distant targets do not require local streamed colliders before bots can be created. Eight actual bot drops, player redeployment and 64 terrain targets were checked locally.
+
+Timing reference: https://www.callofduty.com/blog/2022/03/call-of-duty-warzone-season-two-rebirth-island-iron-trials-tips
+
 Final-death presentation correction
 
 Replaced the unintended Final Result / Match lost panel with the red WARZONE DEFEAT presentation. Restored the original MW2019 defeat stinger and menu hover/confirm audio. Play Again and Return to Menu remain on the right, with killcam followed by live spectating.

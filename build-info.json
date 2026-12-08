@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-08",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1748344160,
-  "pack_sha256": "16b730e45de45b91b1aca2d6779bad4368c7813c8befd0452030e8bd25e9e8e0",
+  "download_bytes": 1748447700,
+  "pack_sha256": "e1edb64423209cedb0261c08311862f1fa610a3c0644fe736eded74c35e506c2",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Restore the red WARZONE DEFEAT presentation and original defeat stinger, with killcam and live spectating.",
+  "latest_change": "Classic Warzone health regeneration, native blood/damage feedback and map-wide airborne warm-up spawns.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -796,7 +796,8 @@
     "foliage_low_settings": "161 original grass and bush models and 576 native LOD meshes checked; 154 shadow helper surfaces excluded from visible passes; original visible vertices and UVs preserved. White neutral grass checked at render scales 1.0 and 0.5. Actual source placement streaming passed at 45m object distance with shadows off, plus frontend regression. Tested on RTX 2070 SUPER with low settings; physical ThinkPad hardware not tested.",
     "foliage_hotfix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "shipment_ads": "Local render, combat, AI reaction/navigation/spread, ADS settings callbacks and persistence tests passed.",
-    "defeat_restore": "Actual final-death controller and Gulag-loss paths tested, including preserving the Gulag winner for live spectating; native defeat PCM, banner and spectator streaming verified."
+    "defeat_restore": "Actual final-death controller and Gulag-loss paths tested, including preserving the Gulag winner for live spectating; native defeat PCM, banner and spectator streaming verified.",
+    "health_warmup": "5-second damage-free delay, 120 HP/s recovery, interruptions from bullets/gas/falls, armor independence, death/reset guards, native blood masks and pain samples checked. 64 finite terrain targets and actual 8-bot warm-up spawning/respawning checked."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
