@@ -1,3 +1,17 @@
+Private Match lobby and Game Setup
+
+Private Match first opens its own lobby with the local player row, Start Match, Game Setup and selected-map/mode preview. Game Setup has separate Map, Mode, Game Rules and Bot Setup pages. The existing live 3D forest background continues moving; setup pages soften it and show the selected operator. Original MW2019 fonts, gradients, UI sounds and map preview images are reused in a Godot navigation implementation.
+
+Shipment Team Deathmatch and Verdansk Battle Royale are the currently playable combinations. Selecting a mode selects its supported map. Shipment exposes saved time and score limits; Bot Setup saves the appropriate per-map bot count. The actual Shipment controller reads these rules when it starts. Battle Royale shows its existing last-player-alive rules. No unsupported modes or Codcaster functionality are advertised as playable.
+
+Start Match uses the existing level preparation/countdown path. Cancelling returns to the Private Match lobby. Returning to Play from Weapons/Operators preserves private-lobby context. Escape and Back return one setup level at a time. Setup headers block clicks and shoulder-button tab navigation to obscured tabs; footer text does not overlap.
+
+Validation: source GPU and packed menu tests passed navigation, choices, persistent rules, bot count, start/cancel, nested back and repeated setup rebuilds. Screenshots reviewed. A real packed Shipment match used a two-minute limit, 25-point score limit, an advancing live timer and one hostile bot.
+
+Active-payload and complete physical-pack privacy checks passed for configured personal-path, personal-name, token and private-key patterns. Only explicit game chunks and release metadata are staged.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Original MW2019 location and danger pings
 
 Single ping uses the original yellow star-in-pin image and br_ping_location sound. A quick double ping uses the original red danger border plus center-detail image and br_ping_enemy sound. Clearing a ping uses the original br_ping_cancel recording. HUD, minimap, tactical map and the location-ping legend now share the same source artwork. Pin tips and danger centers use consistent anchors on the map. The original source typo in the star image name is retained for provenance.
