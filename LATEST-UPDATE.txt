@@ -1,3 +1,17 @@
+Verdansk helicopter, audio, plating and traversal update
+
+The pilot now follows the aircraft's original tag_seat_0 transform, including pitch/roll, with hands and feet bound to original IK anchors. Parked helicopters align their skids to loaded local surfaces, including roofs. Their original horizontal spawn positions are retained. The camera follows from farther behind; the HUD uses the reference layout for altitude controls, exit and pilot indication with original MW2019 fonts and aircraft pixels. F exits while E remains supported. Flare and seat-switching mechanics are not added by this update.
+
+Original MW2019 kill confirmation and multikill recordings now play for credited Verdansk, warm-up and Gulag eliminations. Four original MW2019 loot-cache recordings replace WZM chest opening and nearby sound layers; source frame counts and decoded PCM hashes were verified. Chest-open audio is decoded once and shared. The gas countdown plays the original MW2019 countdown tick for each of the final ten waiting seconds, once per second/phase, and retains the original continuous closing alarm.
+
+Holding the plate key generates repeated individual requests. Plates are consumed and add 50 armor only at the original insertion notify in the insert loop, never during the raise animation. Releasing clears the pending held-repeat; explicit two/three presses retain their requested insertions. Inventory assignments and pickups are capped at two frag grenades and two flashbangs.
+
+Gulag start/intro recaptures look input and controller look-only context permits camera movement while movement/fire remain locked. Ladder climbing no longer freezes for a held fire button and can clear small adjacent lips through collision-tested outward paths, without passing through solid ceilings or climbing beyond the ladder endpoint.
+
+Source and packed gameplay tests passed the input, audio, inventory and look checks. Ladder fixtures passed lips/endpoints/ceilings. Packed GPU helicopter tests verified native pilot anchors, tilted-seat alignment, ground placement, flight, HUD and exit restoration. A real packed Verdansk test loaded TV Station detail, all 11 original helicopter locations, actual roof contact and the actual Gulag intro/camera path. Active and full physical-pack privacy checks passed configured personal-path/name/token/key patterns.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Live game menu, combat actions and Shipment endgame update
 
 Escape now opens a full-window blurred view of the running game. Settings have separate Aim Settings and Controller tabs; FOV is in Aim Settings. Change Loadout remains available while dead, applies to the next respawn and holds respawn while selection is open. The in-game menu includes Return to Main Menu. Player death immediately starts ragdoll. Flashbang effects and grenade impacts/explosions confirm hostile hits. Holding a flashbang blocks reload and Kar98k rechamber animation chains while preserving one-handed firing.
