@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1811346780,
-  "pack_sha256": "f931f27b7bfc514e086e2e71d9289ba33f326d06c4550938fed58f7543496141",
+  "download_bytes": 1812318904,
+  "pack_sha256": "b29350490b66a68c4b54f880e8db32fe7451dee5612a290aa9e0a71b345d10c9",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Browser P2P lobby prototype for four players; first-safe-zone +8 second loadout drop; separated armor/gas-mask HUD; staircase sliding; automatic resting-ammo pickup; extraction player name; spatial bush and ladder query optimizations.",
+  "latest_change": "Jump aiming and shooting; retained two-weapon views and staged cold preparation; E/melee doors; single-Shift slide and descending stair support; controller aim-assist checkbox; moving crosshairs; automatic cash; isolated matchmaking tabs; Visible private-match operator; prewarmed continuously moving forest lobby; browser Co-op click coverage and Escape; no place labels during Verdansk aircraft scenes; correct gas-mask HUD icon; guarded plate use and maximum five plates; readable Equip button; original armor damage audio.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -820,7 +820,10 @@
     "verdansk_vehicle_audio": "Source and packed gameplay tests passed one/two/three plate taps, held-repeat/release behaviour, individual +50 insertions, 2+2 inventory clamps, unique gas countdown ticks, Verdansk/Gulag kill callbacks, countdown look, original chest streams and shared open-audio caching. Source and packed ladder tests passed protruding lips, finite endpoints and blocking ceilings. Packed GPU helicopter tests passed native seat tilt, IK anchors, skid alignment, flight, HUD, boarding/exiting and camera restoration. An actual packed Verdansk load verified all 11 helicopter spawns, TV Station detail geometry, surface contact, pilot/HUD/map and the actual Gulag intro look lock.",
     "verdansk_vehicle_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "coop_fps": "Real browser WebRTC tests passed host plus three guests, full-lobby rejection, ready/chat/leave/disconnect. Actual Godot web UI host/ready/chat passed with a separate browser peer. Source and packed gameplay checks passed the real announcer queue, one-shot first-safe-zone +8 second timer, ammo range/settling/full-reserve/wall/UI restrictions, HUD separation at three resolutions, six stair treads and extraction label visibility. Real source and packed Verdansk loaded TV Station and all 11 helicopters; ladder index results match the original full scan. Bush group selection matched at 90 positions/settings; measured CPU query cost fell about fivefold. All configured active and full physical-pack privacy checks passed.",
-    "coop_fps_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "coop_fps_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "menu_plates": "Source and packed menu tests passed hidden-forest movement, early-entry cancellation, visible private-match operator and readable active Equip styling. An actual Godot browser regression test exercised production mode-card buttons and Co-op handler at center, caption edge and far right, plus Escape while editing. Source and packed gameplay tests passed one/two/three plate taps, held input with only one plate missing, full-armor/drop restart guards, inventory and pickup cap five, hidden aircraft place labels, correct gas-mask texture, six native MW2019 armor impact streams and break-only dispatch.",
+    "movement_combat": "Source and packed tests passed single-Shift run slide (walking excluded), full source slide duration, contact grace, five descending treads, a real streamed Verdansk ladder mount/climb, all 29 original hinged door model geometries with E open/close and melee open, moving crosshair gaps for all 90 weapon profiles, settled cash pickup, and actual player jump ADS/shot with skydive/parachute firing still blocked. Controller tests passed the checkbox, controller-only ADS slowdown and bounded input-dependent tracking, friendly and wall exclusion, and mouse/disabled exclusions. One/two/three plate taps now play exactly one insertion per consumed plate, counting the insertion already present in the raise clip. One hundred alternating switches preserve both real imported model instances without animation source reparsing; cancelled preparation and teardown release ownership.",
+    "menu_plates_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -835,5 +838,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The Local Co-op entry is a browser P2P lobby test with join codes, roster, ready status and chat. Match simulation is not network-synchronized. Signaling uses public PeerServer Cloud; cross-network NAT/TURN compatibility has not been tested. Measured speedups concern CPU visibility/ladder queries, not a guarantee of higher whole-game FPS. Helicopter flares/seat switching remain unimplemented; previously documented Godot adapters and two WZM melee family variants remain."
+  "latest_limitations": "The dedicated MW2019 classic armor-break recording has not been verified from the available local banks. Six original MW2019 armor impact recordings are used for damage/last-armor loss feedback; the original WZM classic armor-break recording replaces the previous generated cue for enemy armor breaks. Native event mixing/timing is adapted in Godot. Browser Local Co-op remains a four-player lobby test with ready/chat, not synchronized matches. Previously documented helicopter flare/seat-switching and other adapter limitations remain."
 }
