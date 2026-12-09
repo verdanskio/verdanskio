@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1794862272,
-  "pack_sha256": "6eee1d327fb80640077e55b98372702c52168a1f6cfe8053dfccb2023547b47d",
+  "download_bytes": 1796113016,
+  "pack_sha256": "126eab410e76fbcaf61c9cccadbcc25cbb6a9c64db04e930abee94f74308ac9e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Private Match now opens a separate lobby with Start Match and Game Setup. Map, mode, time/score limits and bot count have their own working setup screens.",
+  "latest_change": "Shipment now plays original MW2019 kill confirmation audio and the three original multikill callout melodies.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -810,7 +810,9 @@
     "mw2019_pings": "Original BC7 image pixels and three original common_mp ping recordings extracted from the official MW2019 patch. Native alias hashes link each exact sample; FLAC CRC, sample counts and PCM hashes verified. Source GPU and packed tests passed single/double Alt and map input, echo guards, map zoom coordinates, original star-pin legend, native audio gain and bounded audio voice. Screenshots reviewed.",
     "mw2019_pings_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "private_match_menu": "Source GPU and packed navigation tests passed: separate lobby, map/mode choices, saved rules, bot count, private context across tabs, Start/Cancel and nested Back. Repeated setup navigation did not grow the live control count. A real packed Shipment match consumed custom time and score limits and spawned one hostile bot. Menu screenshots reviewed.",
-    "private_match_menu_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "private_match_menu_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "shipment_kill_audio": "Five original PCM recordings/layers validated with native alias hashes, sample IDs, original gain, FLAC CRC and exact frame counts. Original splash-table rows map triple/fury/frenzy to level 1, super/mega to level 2, ultra/chain to level 3. Source and packed tests passed local kill credit, duplicate rejection, death reset and bounded audio/history. A real packed Shipment enemy elimination played the original kill and bass streams once at native gain.",
+    "shipment_kill_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -825,5 +827,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The menu follows the MW2019 private-lobby structure using available original fonts, gradients, sounds and map previews with the existing live 3D forest backdrop. Only implemented maps/modes are selectable: Shipment Team Deathmatch and Verdansk Battle Royale. Codcaster remains unavailable."
+  "latest_limitations": "The recordings, alias gains and callout sound-tier mapping are original MW2019. Godot integrates kill credit, a three-second local rapid-kill window and playback; native engine timing is not claimed. Only credited local-player enemy kills in live Shipment trigger the confirmation."
 }

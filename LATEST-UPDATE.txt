@@ -1,3 +1,15 @@
+Original MW2019 Shipment kill confirmation and multikill melodies
+
+Credited local-player enemy kills in live Shipment now play the original mp_kill_alert recording and its original low-frequency layer. Three additional original callout melodies are included. The original mp/splashtable.csv maps triple, fury and frenzy kills to level 1; super and mega kills to level 2; ultra and chain kills to level 3. These are native event variants, rather than a random melody assigned to every kill.
+
+Each original recording was decoded with FLAC CRC and exact frame-count checks. Native alias hashes and sample IDs link the intended file; original alias gain is preserved. Kill credit, a three-second local rapid-kill window and playback are Godot implementations. The original engine's timing is not claimed. The rapid-kill chain resets on player death or a pause between kills.
+
+Three reused audio voices and a capped 64-victim history bound allocations. The existing elimination callback guard prevents a second cue for the same death. Friendly kills, bot-only kills and post-match deaths do not trigger the local confirmation. Tests exercised all three melody tiers, original PCM metadata, duplicate callbacks, combo reset and repeated kills without growing the voice/history count. A real packed Shipment enemy elimination played the original normal and bass streams exactly once at native gain.
+
+Active-payload and complete physical-pack privacy checks passed for configured personal-path, personal-name, token and private-key patterns. Only explicit game chunks and release metadata are staged.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Private Match lobby and Game Setup
 
 Private Match first opens its own lobby with the local player row, Start Match, Game Setup and selected-map/mode preview. Game Setup has separate Map, Mode, Game Rules and Bot Setup pages. The existing live 3D forest background continues moving; setup pages soften it and show the selected operator. Original MW2019 fonts, gradients, UI sounds and map preview images are reused in a Godot navigation implementation.
