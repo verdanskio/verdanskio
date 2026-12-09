@@ -1,3 +1,15 @@
+Browser P2P lobby, Verdansk gameplay and CPU query update
+
+Local Co-op now opens an explicitly labeled P2P LOBBY TEST in the browser. Create a lobby, share its 12-character code and connect up to four players. The roster, ready state, text chat, leave and host-disconnect behavior are synchronized over WebRTC. PeerJS 1.5.5 is bundled with its MIT license and verified npm provenance. The native PC UI explains that this prototype requires the online browser version. Existing matches are not network-synchronized; this update does not enable shared combat simulation. The public PeerServer Cloud is used for signaling; cross-network NAT/TURN behavior has not been tested.
+
+The automatic loadout drop is scheduled once, eight seconds after playback of the first safe-zone announcement starts. Queued announcements do not start the timer early, repeated gas announcements do not reschedule it, and unfinished asset preparation cannot create a partial drop. The gas-mask icon and durability pips have their own position beside the armor-plate HUD. Edge-clamped ping labels avoid the lower-left squad HUD. Sliding uses the existing collision-tested step solver to climb stair treads. Nearby loose ammunition collects automatically after settling, respecting full reserves, range, line of sight and blocked input. The extraction sequence shows the local player's profile name above the visible operator.
+
+Bush visibility queries now use a spatial index over original placement-group bounds. Original group selection was preserved at 90 sampled positions/settings, while measured CPU time for that query fell about fivefold. Ladder/ascender lookup uses dedicated lists instead of inspecting all prop collider records; real TV Station ladder results match the original scan. Collision streaming reuses the same interest positions during each update. This reduces repeated CPU work without deleting map objects or original placement data. These are query timings, not a promise of any particular total FPS.
+
+Source and packed gameplay/UI tests passed. Real source and packed Verdansk integration loaded TV Station and all 11 original helicopter positions. The actual Godot web runtime passed UI-to-WebRTC host/ready/chat with another browser peer; four-peer browser tests passed admission limits and disconnect cleanup. Active payload integrity, source-mirror parity and full physical-pack configured personal-path/token/key scans passed.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Verdansk helicopter, audio, plating and traversal update
 
 The pilot now follows the aircraft's original tag_seat_0 transform, including pitch/roll, with hands and feet bound to original IK anchors. Parked helicopters align their skids to loaded local surfaces, including roofs. Their original horizontal spawn positions are retained. The camera follows from farther behind; the HUD uses the reference layout for altitude controls, exit and pilot indication with original MW2019 fonts and aircraft pixels. F exits while E remains supported. Flare and seat-switching mechanics are not added by this update.

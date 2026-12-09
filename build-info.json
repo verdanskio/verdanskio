@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1811054896,
-  "pack_sha256": "189f6ddfcaf23509df4ab2aba81389880cab289756d069cabeaa4ab18de5aac9",
+  "download_bytes": 1811346780,
+  "pack_sha256": "f931f27b7bfc514e086e2e71d9289ba33f326d06c4550938fed58f7543496141",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Verdansk helicopter native seat/tilt alignment, ground contact and reference-based HUD; original MW2019 elimination and chest audio; sequential held-plate input; gas countdown ticks; Gulag countdown look; ladder lip clearance; maximum two frags and two flashbangs.",
+  "latest_change": "Browser P2P lobby prototype for four players; first-safe-zone +8 second loadout drop; separated armor/gas-mask HUD; staircase sliding; automatic resting-ammo pickup; extraction player name; spatial bush and ladder query optimizations.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -818,7 +818,9 @@
     "live_menu_combat": "All 90 melee rigs passed track and idle-return tests with clean cleanup. A real packed GPU Shipment match passed live-menu clock/damage, Aim and Controller pages, T/V input, Kar98k offhand reload guards, flash/grenade feedback, a bounded 40-effect pool, dead-player loadout/respawn, final-minute music and 15-second scoreboard checks. Main-menu tabs passed source and packed repeated-navigation tests and screenshots were reviewed. Four original MW2019 music cues passed exact frame and PCM checks.",
     "live_menu_combat_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "verdansk_vehicle_audio": "Source and packed gameplay tests passed one/two/three plate taps, held-repeat/release behaviour, individual +50 insertions, 2+2 inventory clamps, unique gas countdown ticks, Verdansk/Gulag kill callbacks, countdown look, original chest streams and shared open-audio caching. Source and packed ladder tests passed protruding lips, finite endpoints and blocking ceilings. Packed GPU helicopter tests passed native seat tilt, IK anchors, skid alignment, flight, HUD, boarding/exiting and camera restoration. An actual packed Verdansk load verified all 11 helicopter spawns, TV Station detail geometry, surface contact, pilot/HUD/map and the actual Gulag intro look lock.",
-    "verdansk_vehicle_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "verdansk_vehicle_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "coop_fps": "Real browser WebRTC tests passed host plus three guests, full-lobby rejection, ready/chat/leave/disconnect. Actual Godot web UI host/ready/chat passed with a separate browser peer. Source and packed gameplay checks passed the real announcer queue, one-shot first-safe-zone +8 second timer, ammo range/settling/full-reserve/wall/UI restrictions, HUD separation at three resolutions, six stair treads and extraction label visibility. Real source and packed Verdansk loaded TV Station and all 11 helicopters; ladder index results match the original full scan. Bush group selection matched at 90 positions/settings; measured CPU query cost fell about fivefold. All configured active and full physical-pack privacy checks passed.",
+    "coop_fps_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -833,5 +835,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The helicopter HUD follows the reference layout for implemented height, exit and pilot indication, using original MW2019 fonts and an aircraft icon. Flare and seat-switching mechanics are not implemented. Helicopter physics/camera, surface settling, repeat-input and gas countdown scheduling are Godot adapters. Two previously documented weapon melee bindings still use original WZM family variants. Exact native-engine or full HUD pixel parity is not claimed."
+  "latest_limitations": "The Local Co-op entry is a browser P2P lobby test with join codes, roster, ready status and chat. Match simulation is not network-synchronized. Signaling uses public PeerServer Cloud; cross-network NAT/TURN compatibility has not been tested. Measured speedups concern CPU visibility/ladder queries, not a guarantee of higher whole-game FPS. Helicopter flares/seat switching remain unimplemented; previously documented Godot adapters and two WZM melee family variants remain."
 }
