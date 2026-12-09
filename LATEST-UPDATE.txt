@@ -1,3 +1,17 @@
+Shipment match-end themes, final killcam and automatic lobby return
+
+Time and score limits now finish Shipment through a single guarded sequence: result and original faction music; the last recorded kill; final scoreboard for six seconds; then an MW2019 loading image and Local Multiplayer. Combat, respawns and pending bot spawning stop at the result. Tab and loss of window focus cannot close the final scoreboard. The loading overlay stays until the forest lobby and selected operator have loaded, with a bounded fallback for preview failures.
+
+Six original stereo MW2019 winlosedraw_finals recordings are included: Coalition and Allegiance win, lose and draw. Audio was decoded from the local original common_mp sound bank with CRC checks and exact source-frame validation. Team identity selects its own faction's result theme; returning to the lobby fades the result music out.
+
+A bounded history records actual actor transforms, source animation positions, aim, camera, firing counters and the latest victim's death pose. The last elimination is retained independently of the live actors. At most ten nearby replay actors are instanced, using the original in-game skins and weapons. The killcam replays the actual recorded final event, including when its original actor was already removed. No event is fabricated when no elimination was recorded. This recorder and its interpolation are a Godot reconstruction, not the native MW2019 replay engine.
+
+Validation: full source victory and packed defeat flows passed. Both returned through the visible loading screen into Local Multiplayer after the final killcam and six-second scoreboard. Every original theme decoded and matched its source duration. The previous match was freed. GPU images of the result, killcam, scoreboard, return loader and fully loaded forest lobby were reviewed.
+
+Active-payload and complete physical-pack privacy checks passed for configured personal-path, personal-name, token and private-key patterns. Only explicit game chunks and release metadata are staged.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Shipment deck respawns and original MW2019 surface footsteps
 
 Shipment spawn discovery and navigation exclude the under-deck safety floor. Only the largest connected walkable arena can supply player and bot spawn points. Bot local ledge checks also reject the safety floor. Enemy respawns are queued before scoring, retain their team and slot, and cannot be queued twice.
