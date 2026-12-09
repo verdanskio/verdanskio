@@ -1,3 +1,15 @@
+Original MW2019 location and danger pings
+
+Single ping uses the original yellow star-in-pin image and br_ping_location sound. A quick double ping uses the original red danger border plus center-detail image and br_ping_enemy sound. Clearing a ping uses the original br_ping_cancel recording. HUD, minimap, tactical map and the location-ping legend now share the same source artwork. Pin tips and danger centers use consistent anchors on the map. The original source typo in the star image name is retained for provenance.
+
+The original images were decoded directly from the official patched common_base_mp zone, without redrawing. The original sound samples were decoded from the official patched common_mp bank, verified against native alias hashes and sample IDs, FLAC CRC and exact frame counts. Each retains its native alias gain. One reusable audio voice replaces a location chime on a rapid danger double tap, bounding audio allocation.
+
+Source GPU and packed tests passed: single/double Alt and map clicks, held-key echo rejection, blocked-input guards, zoom coordinate round trips, original map legend image, actual loadout-map drawing and 120 repeated pings without growing the node count. Screenshots of both world and minimap markers and tactical map were reviewed. Input and rendering are rebuilt for Godot; the images and sound recordings are original MW2019.
+
+Active-payload and complete physical-pack privacy checks passed for configured personal-path, personal-name, token and private-key patterns. Only explicit game chunks and release metadata are staged.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Shipment match-end themes, final killcam and automatic lobby return
 
 Time and score limits now finish Shipment through a single guarded sequence: result and original faction music; the last recorded kill; final scoreboard for six seconds; then an MW2019 loading image and Local Multiplayer. Combat, respawns and pending bot spawning stop at the result. Tab and loss of window focus cannot close the final scoreboard. The loading overlay stays until the forest lobby and selected operator have loaded, with a bounded fallback for preview failures.

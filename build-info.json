@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1794472024,
-  "pack_sha256": "56cfd39c5ceee7cfcd1ab8be86ecef287e8598a555d202071f72bc1d8f53d8d8",
+  "download_bytes": 1794732376,
+  "pack_sha256": "099728763a710e25b5072b46c61937d04098aebadf0522deef6244d1aedf831d",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Shipment ends with original Coalition/Allegiance win, lose or draw music, the recorded final kill, a six-second final scoreboard and a loading screen back to Local Multiplayer.",
+  "latest_change": "Original MW2019 yellow star location ping and red danger diamond, with separate original location and enemy chimes for single and quick double pings on the HUD, minimap and tactical map.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -806,7 +806,9 @@
     "surface_respawn": "Five repeated hostile deaths and respawns passed in source and packed play. All 44 retained spawn points are on the connected original deck, with verified deck/tarp footstep dispatch. Real floor raycasts selected original metal, wood and grass samples. All 459 imported samples decoded; first-contact timing passed. Collision triangle order was verified unchanged for all 293242 source triangles.",
     "surface_respawn_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "shipment_endgame": "Six original MW2019 winlosedraw_finals stereo themes decoded with CRC and exact source-frame checks. Source victory and packed defeat completed the actual final-kill replay, protected scoreboard, six-second gate and visible return loading screen. Deleted original actors did not break the replay. The completed match was freed; the 28-model forest lobby was ready before hiding the loading screen. GPU images reviewed for result, replay, scoreboard, loading and returned lobby.",
-    "shipment_endgame_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "shipment_endgame_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "mw2019_pings": "Original BC7 image pixels and three original common_mp ping recordings extracted from the official MW2019 patch. Native alias hashes link each exact sample; FLAC CRC, sample counts and PCM hashes verified. Source GPU and packed tests passed single/double Alt and map input, echo guards, map zoom coordinates, original star-pin legend, native audio gain and bounded audio voice. Screenshots reviewed.",
+    "mw2019_pings_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -821,5 +823,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The music is from the original MW2019 recordings. Killcam recording, interpolation, presentation and scene transitions are rebuilt for Godot rather than using the native replay engine. No final killcam is fabricated when the match has no recorded elimination."
+  "latest_limitations": "The ping images and audio recordings are original MW2019 assets. Their input handling, UI integration and audio playback are implemented in Godot."
 }
