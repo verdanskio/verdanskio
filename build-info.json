@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1796164408,
-  "pack_sha256": "991baca691a092030b8be9896eeca4e6feda027faab4d48d2fe7966e1da190ec",
+  "download_bytes": 1808728192,
+  "pack_sha256": "d66625b2e2bc25e5c4c4536900f1e8f5df56efa9d9d7f9ed96dd044489f50081",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Fixed the oversized equipped emblem in Private Match and extended setup blur to the full window width. Original MW2019 Shipment kill confirmation and three multikill melodies are included.",
+  "latest_change": "Live blurred game menu, separate Aim and Controller tabs, dead-player loadout selection, immediate player ragdoll, throwable hitmarkers and offhand reload guards. Surface impact smoke, T third person, V weapon melee, original final-minute Shipment music and a 15-second final scoreboard.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -814,7 +814,9 @@
     "shipment_kill_audio": "Five original PCM recordings/layers validated with native alias hashes, sample IDs, original gain, FLAC CRC and exact frame counts. Original splash-table rows map triple/fury/frenzy to level 1, super/mega to level 2, ultra/chain to level 3. Source and packed tests passed local kill credit, duplicate rejection, death reset and bounded audio/history. A real packed Shipment enemy elimination played the original kill and bass streams once at native gain.",
     "shipment_kill_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "private_ui_fix": "The exact gold Season 2 emblem was tested in the roster with a fixed clipped 32-pixel control. Source GPU and packed tests checked 16:9, the reported 1919x931 window and ultrawide resizing, full-width blur/footer, the partial-header right edge and bounded cleanup across repeated pages. Original Shipment kill-audio tests and a real elimination test passed.",
-    "private_ui_fix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "private_ui_fix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "live_menu_combat": "All 90 melee rigs passed track and idle-return tests with clean cleanup. A real packed GPU Shipment match passed live-menu clock/damage, Aim and Controller pages, T/V input, Kar98k offhand reload guards, flash/grenade feedback, a bounded 40-effect pool, dead-player loadout/respawn, final-minute music and 15-second scoreboard checks. Main-menu tabs passed source and packed repeated-navigation tests and screenshots were reviewed. Four original MW2019 music cues passed exact frame and PCM checks.",
+    "live_menu_combat_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -829,5 +831,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The original MW2019 recordings, alias gains and sound tiers are reused with Godot kill-credit and a three-second local rapid-kill window. Game data remains in the same repository via immutable raw-CDN links; duplicate pack files are excluded only from the Pages website artifact."
+  "latest_limitations": "88 weapons have recovered weapon-local original WZM melee clips. SCAR (p05_ar_scharlie) and Striker 9 (p43_sm_acharlie9) temporarily use explicitly recorded original WZM family variants. Melee contact timing, surface particles and UI integration are Godot adapters; exact native game-code parity is not claimed. Privacy scans check configured personal-path, personal-name, token and private-key patterns."
 }

@@ -1,3 +1,15 @@
+Live game menu, combat actions and Shipment endgame update
+
+Escape now opens a full-window blurred view of the running game. Settings have separate Aim Settings and Controller tabs; FOV is in Aim Settings. Change Loadout remains available while dead, applies to the next respawn and holds respawn while selection is open. The in-game menu includes Return to Main Menu. Player death immediately starts ragdoll. Flashbang effects and grenade impacts/explosions confirm hostile hits. Holding a flashbang blocks reload and Kar98k rechamber animation chains while preserving one-handed firing.
+
+Bullets produce surface-aware dust/smoke at world impacts using original MW2019 smoke pixels and a bounded pool of 40 effects. T toggles third person; V performs melee with the held weapon. Original WZM melee clips were imported for 88 weapons. SCAR and Striker 9 currently use explicitly documented original WZM family variants because their own source melee clips are absent from the available archive. All 90 rigs have working melee bindings. Native contact-notify timing and exact engine-code parity are not claimed.
+
+Shipment plays original faction-appropriate winning/losing final-minute music at the sixty-second announcer warning. Four original MW2019 cues were decoded and verified against source frame counts and PCM hashes. The final scoreboard now remains for 15 seconds before returning to the lobby, following the existing result and final-kill replay sequence.
+
+All 90 melee rigs passed animation/idle-return tests with clean cleanup. A real packed GPU Shipment match passed live-menu timing and damage, T/V, offhand reload, throwable feedback, bounded impacts, ragdoll, dead loadout/respawn, original final-minute music and scoreboard-duration checks. Settings passed source/packed repeated navigation and visual checks. Active-payload checks and a complete physical-pack scan passed the configured privacy patterns.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Private Match emblem size and full-width setup blur
 
 The roster emblem now ignores the original image's minimum dimensions before assigning the texture and is contained in a clipped 32-pixel slot. The exact gold Season 2 emblem from the reported issue was tested. Setup blur and footer backgrounds extend to the real viewport edges, including the reported wide 1919x931 window and ultrawide windows. The setup header extends to the left edge while retaining space for the profile on the right. Repeated page changes release their background registrations.
