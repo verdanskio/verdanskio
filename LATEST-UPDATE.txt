@@ -1,3 +1,19 @@
+Victory, interaction, flashbang and session cheat update
+
+Warzone victory leaves the player and current camera live, without gameplay HUD, until the helicopter cinematic starts. The victory cue begins immediately. Extraction resources and animation construction prepare across frames; controls are locked and the cinematic camera takes over only on the first shot. The five-second lead-in can extend if preparation needs longer. Gunfire remains active during this won-match interval; fall damage cannot turn the victory into a death. All five existing extraction shots and result buttons were verified.
+
+The legacy orange sphere used for debug melee impacts is removed. Normal source projectile impact effects remain. The upper-right loadout summary is explicitly enabled only by plane deployment or Gulag return, then expires; ground contact clears its origin so ordinary rooftop jumps do not replay it. Nearby player door bumps require a single held Shift and movement, rather than tactical-sprint speed. E and melee opening remain available; all 29 original hinged door model geometries passed these cases.
+
+The flashbang source triangles had the opposite front-face winding, causing the white loot highlight to draw over the diffuse texture. Both world and held models now convert that winding correctly while retaining source positions, UVs and normals. Original albedo and normal textures use mip filtering/tangents; the highlight shell is sized for a small grenade. A rendered native screenshot was checked. The local source textures are only 64x64; no higher-resolution source is claimed.
+
+The console registers sv_cheats with default 0. sv_cheats 1 enables T third person and K noclip; sv_cheats 0 switches those modes off again. Disabled K/T input displays exactly: Enable sv_cheats 1 in console! This is session state and is never saved as a graphics/profile preference. Cinematic cameras and ordinary parachute movement remain independent of these cheat controls.
+
+The static page description and Open Graph/Twitter metadata contain: Enjoy Verdansk and much more in your browser. Pure 2020 nostalgia. Already shared links may remain cached by the sharing service.
+
+Source and packed regressions, original model/front-face checks, static metadata checks, source-mirror parity and full active/physical build privacy scans passed.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Movement, weapon switching, interaction and lobby update
 
 The selected armed operator is visible in the Private Match lobby. The original 3D forest begins preparing from the main menu and advances while hidden, without continuous hidden rendering. Main-menu video keeps playing during early entry until the forest is ready; another selection cancels that pending transition. Entering multiplayer fades the foreground controls rather than freezing/fading the whole background. Equip has an explicit active style, and tab content now renders above the background vignette. Locked/loading states retain their disabled appearance.
