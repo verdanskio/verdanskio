@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1796113016,
-  "pack_sha256": "126eab410e76fbcaf61c9cccadbcc25cbb6a9c64db04e930abee94f74308ac9e",
+  "download_bytes": 1796164408,
+  "pack_sha256": "991baca691a092030b8be9896eeca4e6feda027faab4d48d2fe7966e1da190ec",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Shipment now plays original MW2019 kill confirmation audio and the three original multikill callout melodies.",
+  "latest_change": "Fixed the oversized equipped emblem in Private Match and extended setup blur to the full window width. Original MW2019 Shipment kill confirmation and three multikill melodies are included.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -812,7 +812,9 @@
     "private_match_menu": "Source GPU and packed navigation tests passed: separate lobby, map/mode choices, saved rules, bot count, private context across tabs, Start/Cancel and nested Back. Repeated setup navigation did not grow the live control count. A real packed Shipment match consumed custom time and score limits and spawned one hostile bot. Menu screenshots reviewed.",
     "private_match_menu_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "shipment_kill_audio": "Five original PCM recordings/layers validated with native alias hashes, sample IDs, original gain, FLAC CRC and exact frame counts. Original splash-table rows map triple/fury/frenzy to level 1, super/mega to level 2, ultra/chain to level 3. Source and packed tests passed local kill credit, duplicate rejection, death reset and bounded audio/history. A real packed Shipment enemy elimination played the original kill and bass streams once at native gain.",
-    "shipment_kill_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "shipment_kill_audio_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "private_ui_fix": "The exact gold Season 2 emblem was tested in the roster with a fixed clipped 32-pixel control. Source GPU and packed tests checked 16:9, the reported 1919x931 window and ultrawide resizing, full-width blur/footer, the partial-header right edge and bounded cleanup across repeated pages. Original Shipment kill-audio tests and a real elimination test passed.",
+    "private_ui_fix_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -827,5 +829,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The recordings, alias gains and callout sound-tier mapping are original MW2019. Godot integrates kill credit, a three-second local rapid-kill window and playback; native engine timing is not claimed. Only credited local-player enemy kills in live Shipment trigger the confirmation."
+  "latest_limitations": "The original MW2019 recordings, alias gains and sound tiers are reused with Godot kill-credit and a three-second local rapid-kill window. Game data remains in the same repository via immutable raw-CDN links; duplicate pack files are excluded only from the Pages website artifact."
 }

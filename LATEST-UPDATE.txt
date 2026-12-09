@@ -1,3 +1,15 @@
+Private Match emblem size and full-width setup blur
+
+The roster emblem now ignores the original image's minimum dimensions before assigning the texture and is contained in a clipped 32-pixel slot. The exact gold Season 2 emblem from the reported issue was tested. Setup blur and footer backgrounds extend to the real viewport edges, including the reported wide 1919x931 window and ultrawide windows. The setup header extends to the left edge while retaining space for the profile on the right. Repeated page changes release their background registrations.
+
+Source GPU and packed tests passed emblem bounds, screen-edge coverage, live resizing and repeated navigation cleanup. Screenshots were reviewed at the reported window proportions. The original MW2019 Shipment kill confirmation, bass layer and three multikill melodies are also included; their original sample data, alias gains and splash-table sound tiers were verified. A real packed Shipment elimination played the normal and bass cues once. The rapid-kill window and playback integration are Godot implementations.
+
+Every game-data part already loads through immutable raw-CDN links from this same repository. Duplicate root pack chunks, totaling 810 MB, are excluded from the Pages website artifact. No game files are deleted and the loader/data locations are unchanged. This reduces the website deployment payload while retaining the complete game download.
+
+Active-payload and complete physical-pack privacy checks passed for configured personal-path, personal-name, token and private-key patterns. Only explicit game chunks, release metadata and the Pages exclusion list are staged.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Original MW2019 Shipment kill confirmation and multikill melodies
 
 Credited local-player enemy kills in live Shipment now play the original mp_kill_alert recording and its original low-frequency layer. Three additional original callout melodies are included. The original mp/splashtable.csv maps triple, fury and frenzy kills to level 1; super and mega kills to level 2; ultra and chain kills to level 3. These are native event variants, rather than a random melody assigned to every kill.
