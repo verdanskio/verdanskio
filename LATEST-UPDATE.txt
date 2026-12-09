@@ -1,3 +1,17 @@
+Shipment deck respawns and original MW2019 surface footsteps
+
+Shipment spawn discovery and navigation exclude the under-deck safety floor. Only the largest connected walkable arena can supply player and bot spawn points. Bot local ledge checks also reject the safety floor. Enemy respawns are queued before scoring, retain their team and slot, and cannot be queued twice.
+
+Footstep contacts now trace the actual floor material. Original MW2019 material surface IDs and SndAlias masks select the original metal, wood, grass, concrete, snow and other surface samples. The source bank yielded 459 validated samples across 53 surface dispatches. Native ground paint IDs also select terrain footsteps. The runtime keeps a bounded 72-stream cache, eight voices and one shared compact terrain map.
+
+Source and packed validation: five repeated hostile deaths and respawns remained grounded on the connected deck; 43 metal deck contacts and the original hazmat tarp contact were verified. Real contact tests selected original metal, wood and grass recordings. Every imported sample decoded, and the first footfall remained immediate. Surface tagging preserved the order and coordinates of all 293242 Shipment collision triangles.
+
+Material matches use native surface IDs; unmatched materials use named model-family fallbacks. Crouch and prone contacts reuse quieter walk samples. Contact timing and movement integration are adapted to Godot.
+
+Privacy checks passed on every active build payload and the complete physical pack for local user paths, the configured personal-name pattern, credential patterns and private-key markers. Only the explicit game chunks and release metadata are staged for publication.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Shipment collision, original sky and respawn repair
 
 The complete Shipment material/texture dependency set is now included in the download pack. Native packed play can fetch a missing team operator through the same verified asset loader.

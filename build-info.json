@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-08",
+  "build_date": "2026-12-09",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1775935708,
-  "pack_sha256": "ced2eaaf98e309cd1e560f77a87f4095389969af7c1b71663cb75d23573c20f8",
+  "download_bytes": 1787907864,
+  "pack_sha256": "4254f5eca661c88872d2429f57991d492940e89c3a6123cf440191c74ee0c4f8",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Shipment collision rebuilt at original placement transforms, original WZM sky projection, automatic respawn and loadout input recovery.",
+  "latest_change": "Shipment enemies respawn on the connected ship deck; original MW2019 footsteps now follow the contacted material.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -802,7 +802,9 @@
     "br_gameplay_followup": "Runtime pickup preserves ammunition without reload; all 85 imported weapon movement channels audited, five core rigs and imported Kilo checked; bot line of sight/view cone/reaction/ground-loot paths tested; 30/60/144 FPS air integration checked; scheduled native model loadout landing, selection, two-weapon limit, damage during menu and opened state tested; source and packed resource tests passed. Original br_circle_closing alias and movement event verified from native bank and script.",
     "br_gameplay_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "shipment_collision_sky_respawn": "GPU instance transforms matched all 2527 native placements. Checked 50771 surface samples, 40 capsule wall sweeps, 676 deck rays and four arena edges. Played three automatic death/respawn cycles with firing and stale menu-lock checks. Original WZM sky pixels decoded from the Shipment archive and rendered with a directional sky shader; source and packed visual/gameplay checks passed.",
-    "shipment_repair_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "shipment_repair_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "surface_respawn": "Five repeated hostile deaths and respawns passed in source and packed play. All 44 retained spawn points are on the connected original deck, with verified deck/tarp footstep dispatch. Real floor raycasts selected original metal, wood and grass samples. All 459 imported samples decoded; first-contact timing passed. Collision triangle order was verified unchanged for all 293242 source triangles.",
+    "surface_respawn_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -817,5 +819,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "Shipment collision uses converted visible source triangles plus explicit safety clips, rather than a complete native physics hull import. RGBM sky exposure and rendering are adapted to Godot. Small decorative triangles are not a guarantee of native per-surface collision parity."
+  "latest_limitations": "The native MW2019 material surface IDs and SndAlias masks drive matched material sounds. Unmatched materials use named model-family fallbacks, and crouch/prone contacts reuse quieter walking samples. Contact timing, raycasts and Shipment arena navigation are adapted to Godot."
 }
