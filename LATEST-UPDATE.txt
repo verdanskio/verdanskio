@@ -1,3 +1,9 @@
+Weapon equip delay hotfix
+
+Original raise/drop animations use a short 280ms/140ms timing adapter. This removes the former full clip waits, which could exceed 1.5 seconds for a normal switch. Playback speed returns to normal for idle, firing, reloading and other actions. Nearby imported weapons start preparing at 16m without requiring the player to look directly at them; reserved crate weapons prepare before opening, with one extra preview retained and closer loot able to take priority. Windows builds construct detached Animation resources on a worker; scene nodes remain on the main thread. The browser retains frame-sliced construction.
+
+Source and packed real Shipment tests measured regular switches around 0.3-0.45 seconds, automatic preparation from a real reserved Kilo loot model at 12m behind the player, input-frame selection on pickup, short raise readiness and maximum two carried weapons after collection. Every original idle/raise track path, key time and value matched the synchronous builder. An uncached optional weapon still requires its first network download. The aircraft-freefall hotfix remains included.
+
 Aircraft freefall animation hotfix
 
 Deployment clears stale stair support, and that support is accepted only in grounded movement. The previous regression could turn the second frame of a plane drop into a rooftop fall, replacing the original skydive hands with a weapon. The aircraft jump now begins directly in FREEFALL and preserves the original pullout/base animations without a weapon flash. Actual Verdansk plane jump, parachute open/cut and warmup redeploy passed in source and packed builds. The stair ascent/descent matrix still passes.
