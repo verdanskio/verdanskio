@@ -1,3 +1,25 @@
+Weapon pickup, vault, stairs and HUD update
+
+Nearby imported weapon views are prepared before pickup with one bounded extra preview. Picking up an available weapon equips it immediately without waiting for the old weapon holster. Reload is cancelled during switching. Manual weapon pickup no longer waits for the generic loot settling delay. First-time optional asset downloads can still take time.
+
+Vaulting plays the native first-person clip once for its original 0.8667-second duration; the camera follows the animated head, and the old manual-animation tail is stopped before locomotion resumes. Ground support on actual stair treads prevents single-frame airborne glitches on rounded capsule edges; four stair geometries were tested going up and down at multiple movement speeds.
+
+Firing a fully exhausted weapon switches to a loaded alternate weapon. Low ammunition shows an uppercase R RELOAD prompt. Victory/defeat action buttons share main-menu fonts, styles and original UI sounds. The equipped calling card is a faded, softly blurred background behind the name/rank/XP. The compass retains directions, degrees and ticks while hiding the map title. Crates can provide rocket and sniper ammunition independently of held weapons; reserve limits and pickup retention were checked across 1000 crate rolls.
+
+Gameplay polish, native restocks, calling cards and gulag release
+
+Stair camera motion is smoothed and the vault view follows the source avatar warp. Sniper ADS has small natural drift; holding SHIFT suppresses both scope sway and the idle additive until the four-second breath reserve is exhausted. Plate input cancels reload immediately without committing ammunition. Original MW2019 skull and centered weapon-name HUD elements were added. Draw/drop clips restart at zero instead of flashing their old tail.
+
+The original military_ammo_restock_location model, all ten native color surfaces, four render LODs, 17 authored placements, source use radius, ammo icon and iw8_support_box_use sample were recovered. Stations fill held and stashed magazines and reserves, reject use through walls, display an anchored prompt and have a per-station cooldown. The native brloot_plate_pouch definition identifies lm_armor_vest_01; its three original materials and icon were recovered. Satchels have a rare supply-box chance, grant eight plates and raise capacity to eight. Normal capacity remains five. Caps, cooldown and rarity are Godot tuning.
+
+Helicopters retain the world look direction on exit while restoring an upright player/camera. Original vehicle audio is boosted 12 dB. Bots have positional original footsteps, bounded turning and target retention; two real bots exchanged imperfect shots and damage in regression tests. Automatic parachute lead accounts for fast aircraft falls. Map-open keyboard/controller movement remains available without firing. The distant stadium roof stays loaded, floating bushes resolve support, radio towers no longer use a source mask as cyan vertex color, and the red gas ground boundary is hidden during freefall/parachuting. Grenades use recovered original flame/smoke atlases and scorch masks, damage falloff and wall occlusion; textures are prewarmed.
+
+Barracks has 995 original calling cards, including 310 native animation atlases, with preview, equip and local profile persistence. Images are fetched on demand and cached encrypted on disk; RAM previews are bounded. All 995 cipher/plaintext hashes were verified with WebCrypto. Fourteen original catalogue slots have no available image payload. Localized titles and the original playback rate were not recovered; numbered labels and a 20 FPS adapter are used.
+
+A player waiting unpaired in the gulag is released after one minute. Victory/release shows RELEASED / No More Second Chances for three seconds with a blue lower-screen wash, the original ui_iw8_gulag_victory_slam sample, fade to black, redeployment and fade back. The original startup.bik movie plays at each fresh launch and can be skipped immediately by keyboard, mouse or controller. The GitHub repository description is now Pure nostalgia!
+
+Source and packed regression checks, original media rendering, complete active-payload checksums, source parity and configured full physical-build personal-path/token/private-key scans passed. Native runtime behavior and effect graphs remain Godot adaptations. Browser decryption and live deployment are checked before completion.
+
 Shipment flow, original blood and safe-zone AI
 
 Starting a local multiplayer match now fades the entire viewport to black over 0.45 seconds and submits a fully black frame before changing to the map loading screen. Transition input is blocked to prevent accidental navigation during the fade. This does not add a fade to the in-game aircraft scene.
