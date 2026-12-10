@@ -1,3 +1,21 @@
+Shipment flow, original blood and safe-zone AI
+
+Starting a local multiplayer match now fades the entire viewport to black over 0.45 seconds and submits a fully black frame before changing to the map loading screen. Transition input is blocked to prevent accidental navigation during the fade. This does not add a fade to the in-game aircraft scene.
+
+Shipment allows mouse/controller look with the held weapon visible during the starting countdown; movement and firing remain locked until LIVE. The armor-plate inventory icon and count are hidden only for Shipment. The match-end screen offers RETURN TO MAIN MENU immediately, including while the final replay or scoreboard is shown. The final scoreboard timeout is 25 seconds; automatic and manual return use the loading screen and land at the main mode menu.
+
+Two original MW2019 blood masks were recovered at their highest available 512x512 mip from common.ff / pak_launch.xpak, with native stream keys and decoded payload hashes recorded. Flesh hits animate the source impact atlas and lethal hits can leave a source blood splat on the floor. Blood is limited to 24 active hit effects and 16 ground marks, with expiry and distance culling. Textures are prewarmed and retained during the match. Show blood is available in both main-menu and in-game settings, saves locally and removes active effects when disabled. Warmup bot resets permit a fresh blood mark after a later death. Color, timing and floor placement are Godot adapters, not the native effect graph.
+
+Verdansk bots now prioritize leaving gas and reaching the next white circle over enemies, patrol and loot. They begin moving before closure when travel time requires it. Distant bots can use recovered terrain heights outside the streamed collision region instead of stopping indefinitely. Local navigation and obstacle/ledge checks remain active. This is reconstructed offline AI rather than native global WZM routing.
+
+The disabled sv_cheats K/T message is now a subdued gray native developer-font message at the left middle of the viewport. Location names are restored during the interactive aircraft route where the player chooses a drop; intro/preparation cinematics remain free of those labels.
+
+The gas boundary now draws a thin red line and soft red glow on the visible ground. It follows the active circle center and radius as the circle moves, conforms to slopes, excludes sky and steep walls, and adds no per-frame terrain raycasts or ring meshes. Native source and packed graphics regressions passed flat/sloped terrain, moving/shrinking circles and inactive-gas hiding.
+
+Source and packed regressions passed real Shipment bullet blood, death splats, settings, countdown look/gun visibility, plate HUD filtering, return button/loading flow, exact 25-second timer and real-menu fade handoff. A real Verdansk bot evacuated toward the circle, and a physics fixture traveled more than 100m while prioritizing survival over combat/loot. Native blood rendering was checked. Complete build integrity, source-mirror parity and configured full physical-pack personal-path/token/key scans passed.
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Loadout weapon-category tabs
 
 The main Weapons menu, Shipment loadout picker and Verdansk loadout-drop picker share nine weapon-category tabs: Assault Rifles, Battle Rifles, Submachine Guns, Shotguns, Light Machine Guns, Marksman Rifles, Sniper Rifles, Handguns and Launchers. Every one of the 90 available weapons appears exactly once. Battle Rifle source families with internal AR prefixes are grouped into their WZM UI class; existing combat/balance categories are preserved.

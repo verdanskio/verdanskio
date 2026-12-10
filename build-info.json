@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-10",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1812619900,
-  "pack_sha256": "97cb069605f24660a8515a4cd75f193e7b3242d24f8cb28cbe1e3ea723a2800e",
+  "download_bytes": 1813053968,
+  "pack_sha256": "31791900f31df5f7777ef30fd2e739dff3cfc7c0c4c178412a123085139d69bb",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Shared WZM weapon-category tabs in the main Weapons menu, Shipment loadout picker and Verdansk loadout drops. All 90 existing weapons remain selectable; category browsing preserves the selected weapon and 3D preview.",
+  "latest_change": "Fade to black before map loading; Shipment countdown mouse/controller look with held weapon; Shipment-only plate-icon hiding; original MW2019 blood hit/death masks with Show blood controls; immediate end-match return button and 25-second final scoreboard; Verdansk bot gas evacuation priority; subtle left-middle sv_cheats hint; restored interactive-plane location names; red gas boundary projected onto terrain and following the moving circle.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -827,7 +827,9 @@
     "victory_cheats": "Source and packed regressions passed real Verdansk victory movement/camera continuity, HUD hiding, shooting, fall-death protection, camera lock only at cinematic start, all five extraction shots and result buttons. All 29 source door geometries passed single-Shift bump, E and melee tests. Console tests passed default-zero, enable/disable, K/T denial text and no settings persistence. Deployment-card origin tests passed plane/Gulag-only behavior. Both flashbang models now have outward triangle winding, source albedo/normal mipmaps and size-correct loot outlines; a native rendered screenshot was checked. Static description/Open Graph/Twitter text matched exactly. Previous plate, movement and retained-weapon regressions passed again.",
     "victory_cheats_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
     "loadout_tabs": "Source and packed tests passed all nine category buttons, every weapon appearing exactly once, correct base-weapon classes and four Battle Rifle UI overrides without changing combat categories. Both in-game pickers passed filtering, unchanged selection/preview while browsing, choosing/equipping and restoring the selected class on reopen. The real main menu passed the same class filters, preview retention, weapon selection and return-to-tab behavior, along with existing matchmaking isolation tests. Native screenshots were inspected for all three menus. Full build integrity, source-mirror parity and privacy scans passed.",
-    "loadout_tabs_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
+    "loadout_tabs_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript.",
+    "shipment_gas_blood": "Source and packed regressions passed the real start-fade method, intermediate alpha and loading-scene handoff; real Shipment countdown mouse look with visible weapon while firing stays locked; Shipment-only plate icon/count hiding; original 512px blood on real bullet hits and death plus working persisted in-game/main-menu controls; bounded effects and disabling clears effects; immediate end-match return through loading to the main mode menu; 25-second timeout fires once. A real far-away Verdansk bot moved toward the safe zone with terrain support; a capsule fixture traversed over 100m while gas evacuation overrode combat and loot. Interactive-plane names show while intro cinematics stay clear. Native blood rendering was inspected. The red ground gas boundary passed native source and packed rendering tests on flat and sloped terrain, moving centers and shrinking radii; it hides with inactive gas and excludes the sky/terrain silhouette. Full build integrity, source-mirror parity and privacy scans passed.",
+    "shipment_gas_blood_webcrypto": "All encrypted parts, full plaintext SHA256 and tamper rejection verified with the actual browser decryption JavaScript."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
@@ -842,5 +844,5 @@
     "source_building_triangles": 3279556,
     "full_map_FPS_guaranteed": false
   },
-  "latest_limitations": "The highest locally available original flashbang albedo and normal are 64x64; the fix repairs rendering/material binding and does not invent higher-resolution source data. The dedicated MW2019 classic armor-break recording remains unverified, with the original WZM classic cue used for enemy armor breaks. Browser Local Co-op remains a lobby prototype, not synchronized matches. Previously documented adapter limitations remain."
+  "latest_limitations": "The highest locally available original flashbang albedo and normal are 64x64; the fix repairs rendering/material binding and does not invent higher-resolution source data. The dedicated MW2019 classic armor-break recording remains unverified, with the original WZM classic cue used for enemy armor breaks. Browser Local Co-op remains a lobby prototype, not synchronized matches. Previously documented adapter limitations remain. Blood tint, animation timing, floor placement and bot gas routing are Godot adapters over the original MW2019 masks and recovered navigation/terrain, not ports of the native effect graph or global AI scripts."
 }
