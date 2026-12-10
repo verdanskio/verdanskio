@@ -1,3 +1,7 @@
+Aircraft freefall animation hotfix
+
+Deployment clears stale stair support, and that support is accepted only in grounded movement. The previous regression could turn the second frame of a plane drop into a rooftop fall, replacing the original skydive hands with a weapon. The aircraft jump now begins directly in FREEFALL and preserves the original pullout/base animations without a weapon flash. Actual Verdansk plane jump, parachute open/cut and warmup redeploy passed in source and packed builds. The stair ascent/descent matrix still passes.
+
 Weapon pickup, vault, stairs and HUD update
 
 Nearby imported weapon views are prepared before pickup with one bounded extra preview. Picking up an available weapon equips it immediately without waiting for the old weapon holster. Reload is cancelled during switching. Manual weapon pickup no longer waits for the generic loot settling delay. First-time optional asset downloads can still take time.
