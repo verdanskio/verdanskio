@@ -1,3 +1,15 @@
+Loadout weapon-category tabs
+
+The main Weapons menu, Shipment loadout picker and Verdansk loadout-drop picker share nine weapon-category tabs: Assault Rifles, Battle Rifles, Submachine Guns, Shotguns, Light Machine Guns, Marksman Rifles, Sniper Rifles, Handguns and Launchers. Every one of the 90 available weapons appears exactly once. Battle Rifle source families with internal AR prefixes are grouped into their WZM UI class; existing combat/balance categories are preserved.
+
+Selecting a category filters the weapon rows without changing the chosen loadout or rebuilding its 3D preview. Choosing a weapon still updates the preview and existing equip flow. Opening a picker restores the category of the currently chosen weapon. The main menu remembers its browsing category across section changes. The active category remains visible if the category row needs horizontal scrolling; focus, hover and selection use the existing menu sounds/fonts and keyboard/controller focus behavior.
+
+Source and packed regressions passed all category buttons and all weapon memberships, selection and preview retention, both in-game equip flows and reopen behavior, main-menu selection/tab return and matchmaking screen isolation. Native screenshots were checked for all three screens. Complete build integrity, source-mirror parity and full physical-pack configured personal-path/token/key scans passed.
+
+Category reference: https://www.gamesatlas.com/cod-warzone-mobile/weapons/
+
+Browser WebCrypto verification passed for every encrypted part, the complete plaintext checksum and tamper rejection.
+
 Victory, interaction, flashbang and session cheat update
 
 Warzone victory leaves the player and current camera live, without gameplay HUD, until the helicopter cinematic starts. The victory cue begins immediately. Extraction resources and animation construction prepare across frames; controls are locked and the cinematic camera takes over only on the first shot. The five-second lead-in can extend if preparation needs longer. Gunfire remains active during this won-match interval; fall damage cannot turn the victory into a death. All five existing extraction shots and result buttons were verified.
