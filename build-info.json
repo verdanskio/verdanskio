@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-11",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1928370016,
-  "pack_sha256": "457f9646a51a398205b05e55802f26a37e8fac6d3637cfebb4f8d6eb58a601a7",
+  "download_bytes": 1928444108,
+  "pack_sha256": "01b6fb43fdfd7b2c5f6b2b30f639e310ce00394d0c3c6872e317e3b513f6935c",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Cluster Strike with original MW2019 source laser, missile, clips and audio; native BR vehicles at 172 source ground locations; original legendary crate textures; WZM weapon names, pickup sight correction, normal weapon-switch timing, foliage corrections and one-plate segment completion.",
+  "latest_change": "Fast startup-intro handoff: the lightweight frontend is prepared before the first visible intro frame, menu media load asynchronously, hidden operator/lobby construction no longer runs at boot, and the original intro remains immediately skippable with keyboard, mouse or controller. Fixed deferred Campaign focus after quick close.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -834,7 +834,8 @@
     "gameplay_webcrypto": "All encrypted PCK parts, full plaintext checksum and tamper rejection passed with the shipping browser JavaScript. Optional calling-card assets are unchanged from the prior verified release.",
     "plane_freefall": "Reproduced the previous second-frame aircraft drop becoming a rooftop fall with stale stair support. The actual Verdansk aircraft jump now retains FREEFALL, original pullout then base animation, no weapon flash, parachute opening/cut and warmup redeployment. Source and packed checks passed, together with the existing stair matrix. Full active-payload checksum, source parity, physical privacy and browser WebCrypto checks passed.",
     "equip_delay": "Regular switches play original raise/drop durations. Ground pickup skips the previous weapon drop; hidden source sight preparation fixes initial ADS/fire offsets. Six pickup weapon profiles passed the actual equip/ADS/fire test. Uncached optional browser weapons still require their first download.",
-    "cluster_vehicles_legendary": "Source and packed checks passed for Cluster Strike targeting, charge consumption, damage radius and wall occlusion; four original ground vehicle models with suspension, driving, native driver clips and exit controls; original source icons and 172 map positions; original 443-frame Gulag movie and clean handoff; Alt Enter; plate segment fill; source/mirror equality, payload MD5 and full physical privacy scan. Exact native Havok physics, vehicle material graphs, procedural REV engine and complete Cluster Strike particle/timing graph are adapted in Godot rather than executed from the native engine. Some unavailable source vehicle material variants use documented original-family fallbacks."
+    "cluster_vehicles_legendary": "Source and packed checks passed for Cluster Strike targeting, charge consumption, damage radius and wall occlusion; four original ground vehicle models with suspension, driving, native driver clips and exit controls; original source icons and 172 map positions; original 443-frame Gulag movie and clean handoff; Alt Enter; plate segment fill; source/mirror equality, payload MD5 and full physical privacy scan. Exact native Havok physics, vehicle material graphs, procedural REV engine and complete Cluster Strike particle/timing graph are adapted in Godot rather than executed from the native engine. Some unavailable source vehicle material variants use documented original-family fallbacks.",
+    "intro_handoff": "Actual packaged Windows/RTX2070Super/Compatibility1280x720 tests: visible-intro mouse/controller/key skip around17-19ms; natural completion around28ms; five-second menu samples worst frame about17ms. Verified silent prewarm, no accidental click-through, lazy settings/co-op/Campaign, real pointer closing modal, multiplayer tabs/private match/music and parked-intro cleanup. This is a local measurement, not a universal hardware guarantee. Full payload MD5, source parity, physical privacy and shipping browser WebCrypto checked."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

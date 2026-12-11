@@ -1,3 +1,11 @@
+Startup intro and menu handoff fix — 11 December 2026
+
+The lightweight frontend is ready before the first visible intro frame. Skipping or finishing the original intro activates that existing menu instead of synchronously constructing the whole frontend. Menu images, video and music load asynchronously. The forest/operator preview is constructed on entering multiplayer, and hidden operator animation/IK work stops. The intro decoder stays paused behind the menu and is released when the frontend closes, avoiding a first-frame destruction stall. Original intro imagery/audio and keyboard, mouse and controller skip remain.
+
+Actual packaged Windows tests (RTX2070Super, Compatibility,1280x720) measured about17-19ms for mouse/controller/key skip after a visible intro frame, about28ms at natural completion, and about17ms worst frames during the following five seconds. The former cold-process test blocked about7.1seconds. Cold disk/cache conditions and other hardware can differ. This is a local result, not a universal FPS guarantee.
+
+Checked silent prewarm, accidental click-through prevention, lazy settings/co-op/Campaign screens, actual pointer closing the modal Back button, multiplayer tabs, private match, music and parked-intro cleanup. Fixed an existing deferred Campaign focus callback after rapid close. Native Linux candidate updated locally; Steam Deck hardware remains untested. Earlier native material/physics/FX adaptation limits remain documented; this patch does not claim that every earlier request has full native-engine parity.
+
 Cluster Strike, original vehicles and loot fixes — 11 December 2026
 
 Added rare Cluster Strike loot with the original MW2019 laser and missile models, native laser animation clips, original request/announcer and impact recordings, map icon, wall-aware explosion damage and one-charge targeting. Added orange legendary crates using recovered original textures, legendary rewards and original pickup sound. All authored crate locations can now open.
