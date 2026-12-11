@@ -1,3 +1,13 @@
+Cluster Strike, original vehicles and loot fixes — 11 December 2026
+
+Added rare Cluster Strike loot with the original MW2019 laser and missile models, native laser animation clips, original request/announcer and impact recordings, map icon, wall-aware explosion damage and one-charge targeting. Added orange legendary crates using recovered original textures, legendary rewards and original pickup sound. All authored crate locations can now open.
+
+Added the four original MW2019 BR ground vehicle families at all 172 ground vehicle source positions, with source map icons and look/map pings. Original available vehicle color textures and 43 verified native vehicle clips are included. Original engine fallback recordings use a local speed/pitch adapter. Vehicles load nearby gradually; original speed limits, wheel radius and steering values feed Godot suspension. The complete native Havok/material/REV graphs and some passenger pose details are not ported. Missing exact paint/material variants use documented source-family fallbacks.
+
+Weapon labels use their WZM names. Regular weapon changes use original draw/drop durations; faster ground pickup skips the previous weapon's drop. A hidden sight-calibration preparation fixes the first aim/fire pose on six tested pickup profiles. Local multiplayer uses Hitmarker for the Warzone title. Added Alt+Enter, corrected stone grip, original-source foliage season blending, grey source-family support materials, aircraft continuation after dropoff, earlier manual cliff parachute deployment and one plate completing the next armor segment.
+
+Source and packaged functional checks passed for the new features, including the complete original Gulag intro. Physics and graphics adapters are identified above; this update does not claim complete native-engine parity. A separate native Linux Steam Deck candidate is prepared locally; Steam Deck hardware execution has not been verified.
+
 Weapon equip delay hotfix
 
 Original raise/drop animations use a short 280ms/140ms timing adapter. This removes the former full clip waits, which could exceed 1.5 seconds for a normal switch. Playback speed returns to normal for idle, firing, reloading and other actions. Nearby imported weapons start preparing at 16m without requiring the player to look directly at them; reserved crate weapons prepare before opening, with one extra preview retained and closer loot able to take priority. Windows builds construct detached Animation resources on a worker; scene nodes remain on the main thread. The browser retains frame-sliced construction.
