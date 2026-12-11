@@ -1,3 +1,13 @@
+Browser lobby, crate interaction and original intro fixes — 11 December 2026
+
+The actual browser release now loads the original animated lobby ground and builds imported weapon models. These operations previously lived inside debug-only assertions, which release exports skip. Related image/model/texture-array loading, original terrain headers and source parachute bindings now execute normally as well. The lobby operator appears before optional selected-weapon transfers finish, keeping a bundled weapon visible during the transfer. Removed lobby preview loading/retry labels.
+
+Startup intro layering now covers all menu descendants and is paused/hidden at handoff. Pixel comparisons found zero menu pixels leaking through the intro and zero intro pixels leaking through the menu. Reconverted all443 original Gulag frames with the stable converter after reproducing corrupt Theora packets; the full converted stream and packaged playback were checked.
+
+Supply-box interaction ignores the box's own collider, checks reachable lid/side targets, rejects walls and opens the visible crate card's intended target. All2976 source records remain eligible. The regression checks actual opening animation, one-time XP/rewards and blocked versus reachable selection; it does not claim that every location has been manually visited.
+
+Validated the actual Godot Web/WebGL2 lobby with its ground, operator, selected GOLF36 and no loading text or runtime errors. Additional packaged Windows tests covered affected source assets, terrain parsing, crate interaction, original Gulag playback, intro isolation and menu navigation. Full payload integrity, source parity, physical privacy and shipping browser WebCrypto are checked before publication. Native Linux candidate updated; Steam Deck hardware remains untested. Earlier native material/physics/FX adaptation limits remain documented.
+
 Startup intro and menu handoff fix — 11 December 2026
 
 The lightweight frontend is ready before the first visible intro frame. Skipping or finishing the original intro activates that existing menu instead of synchronously constructing the whole frontend. Menu images, video and music load asynchronously. The forest/operator preview is constructed on entering multiplayer, and hidden operator animation/IK work stops. The intro decoder stays paused behind the menu and is released when the frontend closes, avoiding a first-frame destruction stall. Original intro imagery/audio and keyboard, mouse and controller skip remain.

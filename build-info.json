@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-11",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1928444108,
-  "pack_sha256": "01b6fb43fdfd7b2c5f6b2b30f639e310ce00394d0c3c6872e317e3b513f6935c",
+  "download_bytes": 1933447436,
+  "pack_sha256": "7225b698d46c92d7715878687e40734d1a0d7e359d1a2284a99e301fb4d40e36",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Fast startup-intro handoff: the lightweight frontend is prepared before the first visible intro frame, menu media load asynchronously, hidden operator/lobby construction no longer runs at boot, and the original intro remains immediately skippable with keyboard, mouse or controller. Fixed deferred Campaign focus after quick close.",
+  "latest_change": "Fixed browser lobby ground and operator visibility, optional weapon construction and loading-label removal; isolated startup intro layering; rebuilt corrupted original Gulag intro; corrected crate self-collision and visible interaction target. Removed asset-loading side effects from debug-only assertions across affected runtime loaders.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -835,7 +835,8 @@
     "plane_freefall": "Reproduced the previous second-frame aircraft drop becoming a rooftop fall with stale stair support. The actual Verdansk aircraft jump now retains FREEFALL, original pullout then base animation, no weapon flash, parachute opening/cut and warmup redeployment. Source and packed checks passed, together with the existing stair matrix. Full active-payload checksum, source parity, physical privacy and browser WebCrypto checks passed.",
     "equip_delay": "Regular switches play original raise/drop durations. Ground pickup skips the previous weapon drop; hidden source sight preparation fixes initial ADS/fire offsets. Six pickup weapon profiles passed the actual equip/ADS/fire test. Uncached optional browser weapons still require their first download.",
     "cluster_vehicles_legendary": "Source and packed checks passed for Cluster Strike targeting, charge consumption, damage radius and wall occlusion; four original ground vehicle models with suspension, driving, native driver clips and exit controls; original source icons and 172 map positions; original 443-frame Gulag movie and clean handoff; Alt Enter; plate segment fill; source/mirror equality, payload MD5 and full physical privacy scan. Exact native Havok physics, vehicle material graphs, procedural REV engine and complete Cluster Strike particle/timing graph are adapted in Godot rather than executed from the native engine. Some unavailable source vehicle material variants use documented original-family fallbacks.",
-    "intro_handoff": "Actual packaged Windows/RTX2070Super/Compatibility1280x720 tests: visible-intro mouse/controller/key skip around17-19ms; natural completion around28ms; five-second menu samples worst frame about17ms. Verified silent prewarm, no accidental click-through, lazy settings/co-op/Campaign, real pointer closing modal, multiplayer tabs/private match/music and parked-intro cleanup. This is a local measurement, not a universal hardware guarantee. Full payload MD5, source parity, physical privacy and shipping browser WebCrypto checked."
+    "intro_handoff": "Actual packaged Windows/RTX2070Super/Compatibility1280x720 tests: visible-intro mouse/controller/key skip around17-19ms; natural completion around28ms; five-second menu samples worst frame about17ms. Verified silent prewarm, no accidental click-through, lazy settings/co-op/Campaign, real pointer closing modal, multiplayer tabs/private match/music and parked-intro cleanup. This is a local measurement, not a universal hardware guarantee. Full payload MD5, source parity, physical privacy and shipping browser WebCrypto checked.",
+    "browser_lobby_and_intros": "Actual shipping Godot Web runtime in Edge/WebGL2 rendered all three road meshes, animated source operator, bundled fallback before optional GOLF36 download, selected GOLF36 and no loading label with zero runtime errors. Packaged Windows checks covered menu navigation and pixel-identical intro isolation, full original443-frame Gulag playback, 2976 source-crate availability plus opening/occlusion/reward regression, 22 changed scripts, original model/image loaders and terrain headers. This does not claim an in-world traversal of all2976 locations or Steam Deck hardware execution."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
