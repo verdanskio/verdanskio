@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2014021032,
-  "pack_sha256": "f4e3d79ccbc9ddccddd59e4f527bd239116a9a17e03fbfa2f75bbcaaf269c272",
+  "download_bytes": 2015174316,
+  "pack_sha256": "6644c11929c867f3cb18101a639c3141b6a1a922543e94a5f68b2033e642ff21",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Improved vehicle handling/engine levels, Hospital entrance, Cat head binding, RPG ammo visibility, weapon assemblies/recoil, bounded prop collision building, explicit TDM teams, wall mounting, held-C landing slides, fixed aerial labels, AO, shared menu sliders and prewarmed multiplayer. Added memory-safe browser pack ownership and a portable lower-memory mobile terrain profile. Editable source is maintained in a separate private repository while the public build URL stays available.",
+  "latest_change": "MW2019-style TDM score HUD and results, hidden TDM armor, correct Mos Eisley return artwork, visible complete gasmask pickup gestures, seated extraction name at the right, and bounded finite physics/loot cleanup repairs for the Windows Verdansk error storm.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -857,7 +857,8 @@
     "contact_stutter_bot_variety": "Actual player stairs preserve uninterrupted progress; repeated wall-contact microbenchmark improved. All 459 original footstep clips/53 surfaces are prepared without contact-time decoding. Actual 100-bot test uses 88 unique supported guns, at most two of each. Shipment spawn/respawn, matching original model/audio, same-class upgrades, streamed replay view fallback and actual WebGL loading checks passed. This does not claim elimination of every possible frame-time spike.",
     "passenger_pause_crosshair": "Actual player/SUV and helicopter seat, fire, reload and exit tests passed; the four ground-vehicle types recovered both left and right in physical tests with no midair assist. Actual WebGL controller seat switching, crosshair recentering and audible original pause UI aliases passed. The first Shipment reload animation plays once without spending ammo; a stale respawn/death attacker property was repaired. Vehicle integration remains adapted to Godot, not the native WZM controller.",
     "tatooine_bot_motion": "Native full TDM tests passed: 33 connected clear spawns, moving/combat bots, kill scoring, enemy and player respawns, final replay and scoreboard. The original city renders in actual browser WebGL with connected navigation. Near/far motion interpolation and path progress passed native/browser checks; original actor freefall, parachute and landing passed native checks. Gameplay/navigation/lighting are adapted to Godot, not the original Battlefront engine.",
-    "handling_models_mobile": "All 90 supported weapon source assemblies/joint bindings/fire poses and single-shot horizontal recoil checked. Four actual vehicle physics tests passed. Hospital doorway/wall, Cat attachment, RPG loaded-empty-loaded, explicit teams/combat/respawns, landing slide, mount, fixed labels, menu and native/browser AO tests passed. Browser verified PCK memory ownership without full copies, mobile preset, portable 512px terrain layers, 2048px atlas and audible boosted engines. Physical Snapdragon 680 / Steam Deck hardware not tested. WZM solver/procedural recoil tables and two restored stock variant materials are not fully verified."
+    "handling_models_mobile": "All 90 supported weapon source assemblies/joint bindings/fire poses and single-shot horizontal recoil checked. Four actual vehicle physics tests passed. Hospital doorway/wall, Cat attachment, RPG loaded-empty-loaded, explicit teams/combat/respawns, landing slide, mount, fixed labels, menu and native/browser AO tests passed. Browser verified PCK memory ownership without full copies, mobile preset, portable 512px terrain layers, 2048px atlas and audible boosted engines. Physical Snapdragon 680 / Steam Deck hardware not tested. WZM solver/procedural recoil tables and two restored stock variant materials are not fully verified.",
+    "tdm_mask_stability": "Native packaged Mos Eisley HUD/mask/actual return tests and seated extraction name checks passed. Actual WebGL HUD, victory/defeat/draw and original texture loading passed. Windows Verdansk ran 100 bots for 120 simulation seconds with 11,064 finite-state samples, flight drops/landings and repeated eliminations without warnings or errors. Four vehicle handling and 12-ragdoll/900-frame tests passed. The exact user freeze trigger was not reproduced; finite-state guards and the observed freed-loot/vehicle-teardown faults were repaired. Native LUI layout/animation timing remains reconstructed; Allegiance image came from a public original-image mirror."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

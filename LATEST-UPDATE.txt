@@ -1,3 +1,13 @@
+TDM interface, gasmask and Windows stability update - 12 December 2026
+
+Team Deathmatch now shows a bottom-left faction emblem, two colored score bars, score numbers and match time. The three armor slots/player BR panel are hidden in both Shipment and Mos Eisley. Victory/defeat/draw use the reference-style result banner, original faction imagery, original packaged fonts, score reveal and existing original faction music. The Allegiance image is from a public original-image mirror; native LUI layout/animation timing is reconstructed.
+
+Returning after Mos Eisley uses its own selected loading artwork. Gasmask pickup no longer loses the on gesture to the safe-zone check; on finishes before safe-zone removal, and the original rigid mask is visibly bound to the animated hands. Exposure/armor behavior is unchanged. The winner name appears only for the two aboard-helicopter shots, at the right of the operator.
+
+The observed Windows log contained about 2.4 GB of repeated non-finite motion warnings. Physics integration now rejects invalid poses/velocities and bounds body speeds for cars, ragdolls and throwables. Degenerate ragdoll/IK inputs, freed prewarmed loot assignment, circular material retirement and vehicle teardown are guarded. Native Windows stress ran 100 bots, flight/drop/landings and repeated eliminations for 120 simulation seconds with 11,064 finite samples and no warnings/errors. Four physical vehicle handling tests and 12 ragdolls over 900 frames passed. The exact user freeze trigger was not reproduced, so elimination of every possible freeze is not claimed.
+
+Packaged native UI/mask/return/extraction checks and actual WebGL HUD/victory/defeat/draw checks passed. The private source repository and existing free public play URL remain in place.
+
 Gameplay, models and mobile memory update - 12 December 2026
 
 Editable Godot source is maintained in a separate private repository. This repository continues to distribute the playable browser build at the existing free URL. Browsers necessarily download client data, so repository privacy does not prevent extraction of playable client data.
