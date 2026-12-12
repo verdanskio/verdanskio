@@ -1,3 +1,11 @@
+Critical health feedback - 12 December 2026
+
+Critical flesh health now shows the original MW2019 blood-density mask with red screen edges and a heartbeat-linked pulse, alongside original lossless pain inhalations/exhalations and a heartbeat recording. Two bounded audio voices prevent stacking; pitch and sample speed stay unchanged, with conservative headroom. Male/female and worn-gasmask breathing variants are supported. The Show blood setting controls the visual. Armor depletion alone does not start critical feedback. Recovery fades it out, and death, reset, disabled player or end-of-match state cancels it. Existing health regeneration timing is unchanged.
+
+The blood mask and all 13 PCM samples are original local MW2019 data with verified source entry hashes, decoded frame counts and FLAC CRC checks. The native low-health mix graph was not recovered: health thresholds, pulse and breathing schedule are reconstructed in Godot. The heartbeat sample is mrk_heartbeat_01, also referenced by the native sniper-heartbeat alias; exact native low-health sound selection is not claimed.
+
+Packaged Windows player damage/armor/regeneration checks passed. Actual WebGL rendered the original red blood edges and played audible audio while critical; healthy, healed and dead states were silent, and recovered pixels matched the healthy frame. The private source and Steam Deck package are updated, with the same free play URL. No physical phone or Steam Deck test was performed.
+
 TDM interface, gasmask and Windows stability update - 12 December 2026
 
 Team Deathmatch now shows a bottom-left faction emblem, two colored score bars, score numbers and match time. The three armor slots/player BR panel are hidden in both Shipment and Mos Eisley. Victory/defeat/draw use the reference-style result banner, original faction imagery, original packaged fonts, score reveal and existing original faction music. The Allegiance image is from a public original-image mirror; native LUI layout/animation timing is reconstructed.
