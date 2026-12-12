@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1933872388,
-  "pack_sha256": "3c133a6d3943fe3b2f885465a4c7655148548ebead8af8ca51807d28c92e7da0",
+  "download_bytes": 1933923428,
+  "pack_sha256": "1fbdf3c6adac36f05e45d6a62175c30d831fd2b4cff0b2fc7e7884a61ae0f5b7",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Fixed Steam Deck Desktop pointer lock and Menu/Escape pause mapping; preserved short trigger clicks and Automatic input source movement. Restored browser main-menu icons and sound after Shipment by keeping its resource queue alive; Shipment result music continues through the return loading screen.",
+  "latest_change": "Shipment movement and vault limits now follow the original outer ship rails; invisible character clips leave bullet traces unchanged. Equipped calling cards appear in left private/match-start roster rows and prewarm for the left pause-menu profile. Fixed Steam Deck Desktop pointer lock and Menu/Escape pause mapping; preserved short trigger clicks and Automatic input source movement. Restored browser main-menu icons and sound after Shipment by keeping its resource queue alive; Shipment result music continues through the return loading screen.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -843,7 +843,9 @@
     "weapon_motion": "Packaged 90-weapon ADS breathing, lateral recoil, recovery/bounds, mounted recoil and steady-scope checks passed. Original first-person animations retained. Camera recoil and breathing amplitudes remain Godot presentation adapters; exact WZM procedural weapon tables were not recovered.",
     "supply_textures": "Reproduced white standard crates in Edge/WebGL2 using the exact export layout with the loose PNG absent. Loading through the original .ctex import restores the source texture. Three orientations and the original legendary texture checked without runtime errors.",
     "prepared_frontend_final": "Current encrypted frontend package rendered the actual menu and animated forest/operator/weapon lobby in Edge/WebGL2 without runtime errors; intro skipped through actual keyboard input and profile input remained usable. UI test used a small mount package; full-size core mount and pre-download preparation flow were validated separately. No physical Steam Deck test.",
-    "shipment_return": "Actual inherited Shipment endgame and return-loading flow tested twice in Edge/WebGL2. All seven main-menu image widgets, 17 UI sound samples and two menu tracks present after both returns; audio output measured nonzero. Result theme continues after reparent, then normal menu music resumes. No runtime errors."
+    "shipment_return": "Actual inherited Shipment endgame and return-loading flow tested twice in Edge/WebGL2. All seven main-menu image widgets, 17 UI sound samples and two menu tracks present after both returns; audio output measured nonzero. Result theme continues after reparent, then normal menu music resumes. No runtime errors.",
+    "shipment_rails": "All four sides tested with 16 ground/jump/container capsule sweeps; no mantle across perimeter; no invisible bullet wall. Original collision/navigation retain 39 connected in-bounds respawn points. Normal vault and ladder regression passed.",
+    "left_callsign": "Original calling-card image loaded and visible in the actual private lobby, match-start roster and pause menu in Edge/WebGL2. Hidden pause card prewarms; transient fetch failures retry."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

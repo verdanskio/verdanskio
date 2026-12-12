@@ -1,3 +1,19 @@
+Shipment ship railing and left calling cards - 12 December 2026
+
+The old Shipment arena limits extended several metres beyond the visible WZM ship rails. The perimeter now follows their original inner faces. Character-only clip volumes prevent running, jumping or mantling across the perimeter while leaving bullet traces unchanged. All four sides passed 16 ground/jump/container-height sweeps; original collision and navigation retain 39 connected respawn points inside the rails. Normal low-obstacle vaulting and ladder traversal still pass.
+
+The equipped original calling card now appears on the left in both the Private Match player row and the match-start lobby roster. The left pause-menu profile preloads its selected card while hidden, and temporary image download failures can retry. Browser rendering was checked in all three places with the original card asset.
+
+Steam Deck capture and Shipment browser return - 12 December 2026
+
+The Steam Deck Desktop scheme now requests actual browser pointer lock from a physical click/key before remapping it. The capture click does not shoot. Subsequent short trigger taps are delivered immediately. Automatic source detection uses physical Gamepad state, so simulated Desktop movement no longer disables itself or loses key releases.
+
+Menu/Escape pauses; View/Tab opens the map. Standard Steam Desktop maps both B and Menu to Escape, so bind B to C in Steam Input for independent crouch. The settings explain this and keep per-action rebinding available. Gamepad B remains crouch. Actual pointer lock, Escape pause without duplicate toggles, Enter recapture and held/released movement passed in Edge/WebGL2; no physical Deck hardware test is claimed.
+
+The Shipment return screen now creates the menu at its final parent. Previously moving the menu cancelled its asynchronous icon and sound queue, leaving the browser silent with missing icons. Two actual return-flow tests retained all seven main-menu image widgets, 17 UI sound samples and two music tracks; audible output was measured after both returns. The result theme resumes at its existing playback position after moving between scenes, and normal menu music fades back after the theme ends.
+
+Packaged input regression, matching source/frontend/core script payloads, full payload integrity, privacy and shipping browser decryption are checked before publication. Earlier native material, procedural recoil, physics and FX adaptation limits remain documented below.
+
 Steam Deck capture and Shipment browser return - 12 December 2026
 
 The Steam Deck Desktop scheme now requests actual browser pointer lock from a physical click/key before remapping it. The capture click does not shoot. Subsequent short trigger taps are delivered immediately. Automatic source detection uses physical Gamepad state, so simulated Desktop movement no longer disables itself or loses key releases.
