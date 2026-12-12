@@ -1,3 +1,11 @@
+Steam Deck aiming and tactical sprint - 12 December 2026
+
+The Steam Deck profile now suppresses duplicate emulated mouse motion/clicks while using a Gamepad aiming stream in gameplay. Menus retain mouse input. Controller look deltas are restored after viewport scaling so screen/DPI/canvas size cannot amplify them, and loading hitches cannot create one large stick turn. Synthetic trigger clicks preserve the current pointer position.
+
+Two L3 presses within 450ms directly request tactical sprint without toggling normal sprint off. The player's existing movement, stamina and action restrictions remain active. Desktop input includes Shift as the sprint binding: the physical button must reach the browser as Shift or be learned through the profile's binding controls. Steam-intercepted keyboard shortcuts cannot be recovered by browser code.
+
+Native and actual Edge browser Gamepad API checks cover trigger-only aim, duplicate mouse input, double L3, Desktop Shift, long-frame look limiting and consistent aiming at two canvas sizes. No physical Steam Deck hardware was available. Shipping integrity/privacy, JavaScript decryption and the native Steam Deck package are verified before release.
+
 Airborne place names and descent fade - 12 December 2026
 
 Place names now appear as bold pale lettering in the ground perspective, like the supplied reference, instead of upright HUD labels. They remain readable as the camera turns, recede naturally with distance, and fade smoothly during descent from 450m to 75m above the ground. Promenade names use two lines. Grounded gameplay and the original intro videos hide these labels.
