@@ -1,3 +1,17 @@
+Vehicle passengers, pause feedback and Shipment start - 12 December 2026
+
+Pause menu buttons now play the original menu hover, confirmation and back aliases. Automatic focus changes during an action do not add a second hover cue. Audio voices survive a return-to-menu click and use the Effects volume bus.
+
+Changing out of the driver seat now gives a first-person passenger view at the original vehicle seat/operator head anchor, with weapon aim, shooting, reload and ammunition display. The driver retains the external vehicle camera. Seat changes and exits clear leftover firing/reload state. Bullets and rockets ignore the occupied vehicle hull. Controller Y/Triangle changes seats; passengers use the normal aim/fire triggers, X/Square to reload and hold X/Square to exit. Ground vehicles accept steering-stick and throttle-trigger input.
+
+Slow overturned ground vehicles can roll back onto their wheels by steering left or right while near the ground. Both directions were physically tested for ATV, SUV, tactical rover and cargo truck. This uses Godot forces and does not activate high in the air; it is not a port of native WZM vehicle physics.
+
+The crosshair follows camera turns by at most 2.5 reference pixels at 1080p and smoothly returns to the centre. This is a visual offset; the aiming ray is unchanged.
+
+The first chosen Shipment deployment plays one original weapon reload animation without consuming ammunition or repeating it on respawns or ground pickups. Its visual timer advances during the starting countdown. Shipment spawn/death tracking also now uses the player's actual attacker fields.
+
+Native full-player gameplay tests, original vehicle seat rendering, actual WebGL controller/UI checks, audible hover/click/back recordings, packaged source parity and integrity/privacy checks passed. No physical Steam Deck hardware was available.
+
 Contact stutters and bot weapon variety - 12 December 2026
 
 Repeated blocked movement no longer retries all six capsule step heights every physics tick against a confirmed tall wall. Contact objects are reused. Actual player stair ascent/descent and narrow-tread progress were checked after this change.

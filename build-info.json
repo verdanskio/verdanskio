@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1997902876,
-  "pack_sha256": "5ed7a3d24d8653ce9749d3e48b87230d98b91bc3617c126a681cb76b5f9a4380",
+  "download_bytes": 1998327212,
+  "pack_sha256": "9aa2d8bdc82a9ada51a2c9b24b4ced6d222350b5f341e979e2c7c7a0358a0c05",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Reduce repeated wall-contact collision work, prepare original footstep sounds before contacts, and distribute 88 supported original weapon models and matching firing sounds across Verdansk and Shipment bots.",
+  "latest_change": "Pause menu hover/click audio, armed first-person vehicle passenger seats, steering-assisted ground-vehicle roll recovery, subtle camera-following crosshair motion and a single opening reload animation on the first Shipment deployment.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -854,7 +854,8 @@
     "airborne_location_labels": "Native rendering and real Edge/WebGL2 checks at seven descending heights; projected world lettering, original packaged font, monotonic smooth opacity and grounded hiding. Existing landmark anchors retained; original native POI table/timing not recovered.",
     "steam_deck_aim_sprint": "Native source and shipping package checks plus real Edge standard Gamepad API input: neutral trigger aim, duplicate mouse suppression, double L3/Shift tactical sprint and identical look step at two canvas sizes. Physical Steam Deck hardware was not available.",
     "operator_voices": "13,446 original takes decoded with original sample-rate/frame-count checks, 68 source voice profiles and 133/149 imported skins mapped to available voices. Actual gameplay action tests and audible Edge Web Audio checks passed, including HTTP profile streaming, mute, bounded preparation, cache reuse, damaged-payload rejection and no unrelated voice fallback. Missing voices remain silent; native conversation/context logic is adapted.",
-    "contact_stutter_bot_variety": "Actual player stairs preserve uninterrupted progress; repeated wall-contact microbenchmark improved. All 459 original footstep clips/53 surfaces are prepared without contact-time decoding. Actual 100-bot test uses 88 unique supported guns, at most two of each. Shipment spawn/respawn, matching original model/audio, same-class upgrades, streamed replay view fallback and actual WebGL loading checks passed. This does not claim elimination of every possible frame-time spike."
+    "contact_stutter_bot_variety": "Actual player stairs preserve uninterrupted progress; repeated wall-contact microbenchmark improved. All 459 original footstep clips/53 surfaces are prepared without contact-time decoding. Actual 100-bot test uses 88 unique supported guns, at most two of each. Shipment spawn/respawn, matching original model/audio, same-class upgrades, streamed replay view fallback and actual WebGL loading checks passed. This does not claim elimination of every possible frame-time spike.",
+    "passenger_pause_crosshair": "Actual player/SUV and helicopter seat, fire, reload and exit tests passed; the four ground-vehicle types recovered both left and right in physical tests with no midair assist. Actual WebGL controller seat switching, crosshair recentering and audible original pause UI aliases passed. The first Shipment reload animation plays once without spending ammo; a stale respawn/death attacker property was repaired. Vehicle integration remains adapted to Godot, not the native WZM controller."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
