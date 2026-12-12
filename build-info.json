@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1933817188,
-  "pack_sha256": "23eb043e2258e10d36c45552afaf895b49d19ea456d16582319d5713b27d80dd",
+  "download_bytes": 1933872388,
+  "pack_sha256": "3c133a6d3943fe3b2f885465a4c7655148548ebead8af8ca51807d28c92e7da0",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Restored exported supply-crate textures; added breathing motion for all ADS weapons and stronger correlated lateral recoil; verified all 90 weapon fire aliases and 791 source recordings. Added separate Steam Deck gamepad and Desktop keyboard/mouse schemes with input rebinding; L1/R1 menu and weapon-category navigation; equipped callsign in the pause menu; browser frontend package prepares the actual menu, forest, operator, weapon, shaders and menu audio while the core game downloads, reusing them after the original intro.",
+  "latest_change": "Fixed Steam Deck Desktop pointer lock and Menu/Escape pause mapping; preserved short trigger clicks and Automatic input source movement. Restored browser main-menu icons and sound after Shipment by keeping its resource queue alive; Shipment result music continues through the return loading screen.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -837,12 +837,13 @@
     "cluster_vehicles_legendary": "Source and packed checks passed for Cluster Strike targeting, charge consumption, damage radius and wall occlusion; four original ground vehicle models with suspension, driving, native driver clips and exit controls; original source icons and 172 map positions; original 443-frame Gulag movie and clean handoff; Alt Enter; plate segment fill; source/mirror equality, payload MD5 and full physical privacy scan. Exact native Havok physics, vehicle material graphs, procedural REV engine and complete Cluster Strike particle/timing graph are adapted in Godot rather than executed from the native engine. Some unavailable source vehicle material variants use documented original-family fallbacks.",
     "intro_handoff": "Actual packaged Windows/RTX2070Super/Compatibility1280x720 tests: visible-intro mouse/controller/key skip around17-19ms; natural completion around28ms; five-second menu samples worst frame about17ms. Verified silent prewarm, no accidental click-through, lazy settings/co-op/Campaign, real pointer closing modal, multiplayer tabs/private match/music and parked-intro cleanup. This is a local measurement, not a universal hardware guarantee. Full payload MD5, source parity, physical privacy and shipping browser WebCrypto checked.",
     "browser_lobby_and_intros": "Actual shipping Godot Web runtime in Edge/WebGL2 rendered all three road meshes, animated source operator, bundled fallback before optional GOLF36 download, selected GOLF36 and no loading label with zero runtime errors. Packaged Windows checks covered menu navigation and pixel-identical intro isolation, full original443-frame Gulag playback, 2976 source-crate availability plus opening/occlusion/reward regression, 22 changed scripts, original model/image loaders and terrain headers. This does not claim an in-world traversal of all2976 locations or Steam Deck hardware execution.",
-    "steam_deck_scheme": "Native packaged controller mapping, rebinding, gameplay/menu context, focus loss and tab navigation regressions passed. Actual browser keyboard events and a simulated standard Gamepad API passed; original pause calling card rendered. No physical Steam Deck hardware execution.",
+    "steam_deck_scheme": "Packaged Windows input and real Edge/WebGL2 keyboard/mouse checks passed: actual pointer lock, safe capture click, short fire tap, Escape pause without double toggle, Enter recapture, held/released Desktop movement and Tab map. Standard Gamepad API simulated; physical Steam Deck hardware not tested. Standard Desktop B and Menu both send Escape; bind B to C in Steam Input for separate crouch.",
     "download_frontend": "Standalone frontend package warmed actual forest, operator and weapon, then mounted the full core package and reused the same menu/lobby through the original intro. Browser validation recorded separately. No universal FPS improvement is claimed.",
     "weapon_audio": "All 90 weapon fire bindings, 791 original recordings, source FNV64 alias identifiers, 88-byte native audio-header SHA256, stream keys and decoded PCM hashes verified. All 90 aliases played in the packaged runtime; 772 imported recordings decoded. Native alias gain/attenuation/mixing graphs remain adapted.",
     "weapon_motion": "Packaged 90-weapon ADS breathing, lateral recoil, recovery/bounds, mounted recoil and steady-scope checks passed. Original first-person animations retained. Camera recoil and breathing amplitudes remain Godot presentation adapters; exact WZM procedural weapon tables were not recovered.",
     "supply_textures": "Reproduced white standard crates in Edge/WebGL2 using the exact export layout with the loose PNG absent. Loading through the original .ctex import restores the source texture. Three orientations and the original legendary texture checked without runtime errors.",
-    "prepared_frontend_final": "Current encrypted frontend package rendered the actual menu and animated forest/operator/weapon lobby in Edge/WebGL2 without runtime errors; intro skipped through actual keyboard input and profile input remained usable. UI test used a small mount package; full-size core mount and pre-download preparation flow were validated separately. No physical Steam Deck test."
+    "prepared_frontend_final": "Current encrypted frontend package rendered the actual menu and animated forest/operator/weapon lobby in Edge/WebGL2 without runtime errors; intro skipped through actual keyboard input and profile input remained usable. UI test used a small mount package; full-size core mount and pre-download preparation flow were validated separately. No physical Steam Deck test.",
+    "shipment_return": "Actual inherited Shipment endgame and return-loading flow tested twice in Edge/WebGL2. All seven main-menu image widgets, 17 UI sound samples and two menu tracks present after both returns; audio output measured nonzero. Result theme continues after reparent, then normal menu music resumes. No runtime errors."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
