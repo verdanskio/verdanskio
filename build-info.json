@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1934536796,
-  "pack_sha256": "c2dcbd8846a58d098dd57dbdda39aa690c2119d706bb15ce25c73a5efc1035cd",
+  "download_bytes": 1934544028,
+  "pack_sha256": "c19463a0b12c65bbea06e98fd275526d1ac9c437f1fa1ce2ec5890d595959875",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "The calling card now fills the entire player roster panel during the match countdown, behind the name, emblem and rank. Aspect-cover scaling and clipping remove the small centered image while preserving original animation frames.",
+  "latest_change": "Airborne place names use bold pale world-space lettering in ground perspective, with a continuous altitude fade during freefall/parachuting and camera-aligned readable direction.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -850,7 +850,8 @@
     "aar_effects": "Recovered original aar_lightning, aar_progress_fill and hud_glow image pixels from the official patched MW2019 ui zone; source/image checksums recorded. Godot timeline/layout is reconstructed: native LUI animation graph and frame-exact timing parity were not recovered.",
     "vehicle_idle": "All four current types (ATV, SUV, Tactical Rover, Cargo Truck) passed packaged runtime and actual browser 3D-audio checks at 2, 20, 30 and 39 metres, after reentry and after destruction. Source PCM matched losslessly. Native alias fields and nine identical source curve copies verified; automatic manager/camera-listener culling checked. Godot distance attenuation/filtering is disabled to prevent a second falloff.",
     "vehicle_audio_limits": "Original native fallback recordings are used. Native REV procedural engine synthesis, channel mix, reverb, occlusion and native speaker routing are not ported. Distance normalization, piecewise-linear interpolation, source gains/ranges and sinusoidal knots were recovered; Godot supplies 3D panning.",
-    "countdown_callsign_fill": "Actual Edge/WebGL2 countdown UI rendered with an original 14-frame calling card. Image bounds matched the full 570x134 roster panel across animated frame changes; aspect-cover and clipping verified. Screenshot inspected; no runtime errors."
+    "countdown_callsign_fill": "Actual Edge/WebGL2 countdown UI rendered with an original 14-frame calling card. Image bounds matched the full 570x134 roster panel across animated frame changes; aspect-cover and clipping verified. Screenshot inspected; no runtime errors.",
+    "airborne_location_labels": "Native rendering and real Edge/WebGL2 checks at seven descending heights; projected world lettering, original packaged font, monotonic smooth opacity and grounded hiding. Existing landmark anchors retained; original native POI table/timing not recovered."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

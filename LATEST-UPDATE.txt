@@ -1,3 +1,11 @@
+Airborne place names and descent fade - 12 December 2026
+
+Place names now appear as bold pale lettering in the ground perspective, like the supplied reference, instead of upright HUD labels. They remain readable as the camera turns, recede naturally with distance, and fade smoothly during descent from 450m to 75m above the ground. Promenade names use two lines. Grounded gameplay and the original intro videos hide these labels.
+
+The existing landmark anchors remain unchanged. The native MW2019 POI table and original fade timings have not been recovered; this is a Godot presentation based on the reference. Altitude queries are limited to ten per second and opacity updates every frame.
+
+Native rendering and real Edge/WebGL2 descending-height checks passed. Original font resources are packaged. Shipping integrity/privacy, JavaScript decryption and native Steam Deck package checks run before release.
+
 Full-size calling card in the match countdown - 12 December 2026
 
 The equipped calling card now covers the entire player roster panel during the match countdown, behind the player name, emblem and rank. It uses aspect-cover scaling and clips to the roster panel. The former small centered image and empty surrounding area are removed; original animation frames remain active.
