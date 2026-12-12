@@ -1,3 +1,11 @@
+Verdansk XP completion and original AAR effects - 12 December 2026
+
+Play Again and Main Menu remain hidden through the entire Combat XP count, Total XP reveal, final light animation and end-audio tail, on both defeat and victory. The buttons appear and receive focus only after a single completion event. Early F5 and controller confirmation cannot bypass the sequence. The complete original XP-rise sample plays before the Total XP reveal; the final cue plays once there.
+
+The original MW2019 iw8_aarbr_xp_end recording is now stored losslessly: decoded WAV PCM matches the recovered source PCM SHA256 exactly. Original aar_lightning, aar_progress_fill and hud_glow texture pixels were recovered from the official patched MW2019 UI zone, with source and output checksums recorded. Layout and effect timing remain a Godot reconstruction; native LUI animation graphs and frame-exact timing parity are not claimed.
+
+Both result flows passed in the packaged Windows runtime and actual Edge/WebGL2 browser. Tests verified hidden buttons during counting/reveal/audio, one completion, restored focus, early F5/standard Gamepad gating and nonzero ending-sound output. Full payload integrity, privacy and shipping browser decryption are checked before publication. Native Steam Deck content is updated; physical Deck hardware remains untested.
+
 Shipment ship railing and left calling cards - 12 December 2026
 
 The old Shipment arena limits extended several metres beyond the visible WZM ship rails. The perimeter now follows their original inner faces. Character-only clip volumes prevent running, jumping or mantling across the perimeter while leaving bullet traces unchanged. All four sides passed 16 ground/jump/container-height sweeps; original collision and navigation retain 39 connected respawn points inside the rails. Normal low-obstacle vaulting and ladder traversal still pass.

@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1933923428,
-  "pack_sha256": "1fbdf3c6adac36f05e45d6a62175c30d831fd2b4cff0b2fc7e7884a61ae0f5b7",
+  "download_bytes": 1934061716,
+  "pack_sha256": "13a4c0f839ea1dba04382f2222799442477ef68ed0bd8fe8ab399036b5f3791e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Shipment movement and vault limits now follow the original outer ship rails; invisible character clips leave bullet traces unchanged. Equipped calling cards appear in left private/match-start roster rows and prewarm for the left pause-menu profile. Fixed Steam Deck Desktop pointer lock and Menu/Escape pause mapping; preserved short trigger clicks and Automatic input source movement. Restored browser main-menu icons and sound after Shipment by keeping its resource queue alive; Shipment result music continues through the return loading screen.",
+  "latest_change": "Verdansk Play Again and Main Menu buttons unlock only after the complete Combat XP count, Total XP reveal, light sweep and ending audio tail, on both defeat and victory. Controller/F5 shortcuts cannot bypass the XP sequence. Original MW2019 AAR textures recovered; original XP-end PCM preserved losslessly.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -845,7 +845,9 @@
     "prepared_frontend_final": "Current encrypted frontend package rendered the actual menu and animated forest/operator/weapon lobby in Edge/WebGL2 without runtime errors; intro skipped through actual keyboard input and profile input remained usable. UI test used a small mount package; full-size core mount and pre-download preparation flow were validated separately. No physical Steam Deck test.",
     "shipment_return": "Actual inherited Shipment endgame and return-loading flow tested twice in Edge/WebGL2. All seven main-menu image widgets, 17 UI sound samples and two menu tracks present after both returns; audio output measured nonzero. Result theme continues after reparent, then normal menu music resumes. No runtime errors.",
     "shipment_rails": "All four sides tested with 16 ground/jump/container capsule sweeps; no mantle across perimeter; no invisible bullet wall. Original collision/navigation retain 39 connected in-bounds respawn points. Normal vault and ladder regression passed.",
-    "left_callsign": "Original calling-card image loaded and visible in the actual private lobby, match-start roster and pause menu in Edge/WebGL2. Hidden pause card prewarms; transient fetch failures retry."
+    "left_callsign": "Original calling-card image loaded and visible in the actual private lobby, match-start roster and pause menu in Edge/WebGL2. Hidden pause card prewarms; transient fetch failures retry.",
+    "verdansk_after_action": "Packaged Windows and actual Edge/WebGL2 checks passed for both victory and defeat: buttons hidden throughout the XP count and final effects/audio, shown/focused once after completion; early F5 and standard Gamepad input blocked. End audio output measured nonzero in the browser. Original iw8_aarbr_xp_end source PCM hash matches the shipped WAV exactly.",
+    "aar_effects": "Recovered original aar_lightning, aar_progress_fill and hud_glow image pixels from the official patched MW2019 ui zone; source/image checksums recorded. Godot timeline/layout is reconstructed: native LUI animation graph and frame-exact timing parity were not recovered."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",
