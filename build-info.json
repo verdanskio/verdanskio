@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1934674332,
-  "pack_sha256": "40273ed7c13c93a760373ced97b2e6629817b819015539ef04e4aa765c86ab51",
+  "download_bytes": 1944342652,
+  "pack_sha256": "da26724fbe5357e6e3198391cc44f166a37cffcd6cf3c8912f793a1ef024ddcd",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Steam Deck gamepad look ignores duplicate emulated mouse input during gameplay; controller deltas no longer amplify under viewport scaling and are bounded across loading hitches. Double L3 requests tactical sprint directly with a 450ms click window; Desktop Shift can be used as its binding.",
+  "latest_change": "Original WZM operator action voices now follow the selected skin: confirmed kills, frag/flash releases, reloads, combat damage, object pings and Cluster Strike requests. Verified native voice dictionary and skin/identity tables; selected voice streams ahead of gameplay.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -852,7 +852,8 @@
     "vehicle_audio_limits": "Original native fallback recordings are used. Native REV procedural engine synthesis, channel mix, reverb, occlusion and native speaker routing are not ported. Distance normalization, piecewise-linear interpolation, source gains/ranges and sinusoidal knots were recovered; Godot supplies 3D panning.",
     "countdown_callsign_fill": "Actual Edge/WebGL2 countdown UI rendered with an original 14-frame calling card. Image bounds matched the full 570x134 roster panel across animated frame changes; aspect-cover and clipping verified. Screenshot inspected; no runtime errors.",
     "airborne_location_labels": "Native rendering and real Edge/WebGL2 checks at seven descending heights; projected world lettering, original packaged font, monotonic smooth opacity and grounded hiding. Existing landmark anchors retained; original native POI table/timing not recovered.",
-    "steam_deck_aim_sprint": "Native source and shipping package checks plus real Edge standard Gamepad API input: neutral trigger aim, duplicate mouse suppression, double L3/Shift tactical sprint and identical look step at two canvas sizes. Physical Steam Deck hardware was not available."
+    "steam_deck_aim_sprint": "Native source and shipping package checks plus real Edge standard Gamepad API input: neutral trigger aim, duplicate mouse suppression, double L3/Shift tactical sprint and identical look step at two canvas sizes. Physical Steam Deck hardware was not available.",
+    "operator_voices": "13,446 original takes decoded with original sample-rate/frame-count checks, 68 source voice profiles and 133/149 imported skins mapped to available voices. Actual gameplay action tests and audible Edge Web Audio checks passed, including HTTP profile streaming, mute, bounded preparation, cache reuse, damaged-payload rejection and no unrelated voice fallback. Missing voices remain silent; native conversation/context logic is adapted."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

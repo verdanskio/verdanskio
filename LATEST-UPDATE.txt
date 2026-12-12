@@ -1,3 +1,13 @@
+Original operator action voices - 12 December 2026
+
+The selected operator now uses original WZM action recordings for confirmed kills, frag and flashbang throws, reloads, enemy damage/critical health, typed world/map pings and Cluster Strike requests when that operator has the corresponding source alias. Empty/cancelled actions do not speak. One player line plays at a time, with cooldowns and alternating original takes.
+
+Native voice-event hashes and original skin/operator tables were recovered and checked. 13,446 original takes form 68 source voice profiles; matching action voices are available for 133 of the 149 imported skins. Matching English action voices were not recovered for the remaining 16 skins (Thirst, Blueprint, Warden, Oni variants, Corso, Raptor, Swagger, Black Noir, Jabber and Sardaukar). They remain silent rather than borrowing a different character's voice. Some source profiles have fewer action cues than others.
+
+Only the selected voice is prepared. Other profiles stream individually, and rapid menu selections keep one preparation job plus the latest choice. Voice playback uses the existing Voice volume setting. Original takes retain pitch, speed and sample duration; they are converted from source Opus to Vorbis quality 5. Native conversation/context rules are adapted to the game's actual actions.
+
+Native action tests and audible Edge Web Audio checks cover Ghost/Aksel/Price, streaming/cache, volume, damaged-bundle rejection, original identity, failed/duplicate actions and stopping on death. No physical Steam Deck hardware was available.
+
 Steam Deck aiming and tactical sprint - 12 December 2026
 
 The Steam Deck profile now suppresses duplicate emulated mouse motion/clicks while using a Gamepad aiming stream in gameplay. Menus retain mouse input. Controller look deltas are restored after viewport scaling so screen/DPI/canvas size cannot amplify them, and loading hitches cannot create one large stick turn. Synthetic trigger clicks preserve the current pointer position.
