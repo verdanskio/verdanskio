@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1934531132,
-  "pack_sha256": "1bcab69d62f74588d0c4da0d88deb128d1497496bbbf2982a57a2cc28820d532",
+  "download_bytes": 1934536796,
+  "pack_sha256": "c2dcbd8846a58d098dd57dbdda39aa690c2119d706bb15ce25c73a5efc1035cd",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Unoccupied ground vehicles now idle audibly without first boarding. Original MW2019 fallback motor PCM, native alias gains, distances and sinusoidal falloff knots restored; recovered native distance normalization/interpolation replaces generic Godot distance loss. Voices stop outside range or on destruction, resume their loop phase on return, and share three decoded recordings.",
+  "latest_change": "The calling card now fills the entire player roster panel during the match countdown, behind the name, emblem and rank. Aspect-cover scaling and clipping remove the small centered image while preserving original animation frames.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -849,7 +849,8 @@
     "verdansk_after_action": "Packaged Windows and actual Edge/WebGL2 checks passed for both victory and defeat: buttons hidden throughout the XP count and final effects/audio, shown/focused once after completion; early F5 and standard Gamepad input blocked. End audio output measured nonzero in the browser. Original iw8_aarbr_xp_end source PCM hash matches the shipped WAV exactly.",
     "aar_effects": "Recovered original aar_lightning, aar_progress_fill and hud_glow image pixels from the official patched MW2019 ui zone; source/image checksums recorded. Godot timeline/layout is reconstructed: native LUI animation graph and frame-exact timing parity were not recovered.",
     "vehicle_idle": "All four current types (ATV, SUV, Tactical Rover, Cargo Truck) passed packaged runtime and actual browser 3D-audio checks at 2, 20, 30 and 39 metres, after reentry and after destruction. Source PCM matched losslessly. Native alias fields and nine identical source curve copies verified; automatic manager/camera-listener culling checked. Godot distance attenuation/filtering is disabled to prevent a second falloff.",
-    "vehicle_audio_limits": "Original native fallback recordings are used. Native REV procedural engine synthesis, channel mix, reverb, occlusion and native speaker routing are not ported. Distance normalization, piecewise-linear interpolation, source gains/ranges and sinusoidal knots were recovered; Godot supplies 3D panning."
+    "vehicle_audio_limits": "Original native fallback recordings are used. Native REV procedural engine synthesis, channel mix, reverb, occlusion and native speaker routing are not ported. Distance normalization, piecewise-linear interpolation, source gains/ranges and sinusoidal knots were recovered; Godot supplies 3D panning.",
+    "countdown_callsign_fill": "Actual Edge/WebGL2 countdown UI rendered with an original 14-frame calling card. Image bounds matched the full 570x134 roster panel across animated frame changes; aspect-cover and clipping verified. Screenshot inspected; no runtime errors."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

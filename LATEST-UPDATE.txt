@@ -1,3 +1,9 @@
+Full-size calling card in the match countdown - 12 December 2026
+
+The equipped calling card now covers the entire player roster panel during the match countdown, behind the player name, emblem and rank. It uses aspect-cover scaling and clips to the roster panel. The former small centered image and empty surrounding area are removed; original animation frames remain active.
+
+The actual countdown UI was checked in Edge/WebGL2 with an original 14-frame calling card. Its image rectangle matched the full 570x134 roster panel before and after a frame change, with cover scaling and clipping enabled. Screenshot inspected with no runtime errors. Full shipping integrity/privacy and browser decryption are checked before publication; native Steam Deck package updated.
+
 Original vehicle idle loops and source distance curve - 12 December 2026
 
 ATVs, SUVs, Tactical Rovers and Cargo Trucks now make an idle engine sound while parked, without first boarding. The loop no longer stops simply because the unoccupied vehicle has stopped moving. Sound starts near the listener independently of mesh upload; destroyed vehicles are silent. Distant vehicles allocate no audio voice, while decoded source recordings are shared.
