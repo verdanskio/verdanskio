@@ -7,15 +7,15 @@ window.startVerdanskFrontend=function(ui){
  function fail(error){preloadError=error;abort.abort();bootSplash.style.display="none";intro.classList.remove("hidden");status.textContent="Could not load: "+error.message;document.getElementById("retry").style.display="block";console.error(error);}
  async function waitFor(test,timeout=180000){const end=performance.now()+timeout;while(!test()){if(window.__verdanskBootError)throw Error(window.__verdanskBootError);if(performance.now()>end)throw Error("Menu preparation timed out");await new Promise(r=>setTimeout(r,30));}}
  async function readPack(manifest,base,total,title){
-  const output=new Uint8Array(manifest.size);let offset=0;
+  const output=[];let offset=0;
   for(const part of manifest.parts){
    const response=await fetch(part.file+"?v="+part.sha256,{signal:abort.signal});if(!response.ok)throw Error("Game data HTTP "+response.status);
    const reader=response.body.getReader(),encrypted=!!manifest.encryption,buffer=encrypted?new Uint8Array(part.size):null;let received=0;
-   for(;;){const {done,value}=await reader.read();if(done)break;if(received+value.byteLength>part.size)throw Error("Invalid game data size");if(encrypted)buffer.set(value,received);else output.set(value,offset+received);received+=value.byteLength;
+   for(;;){const {done,value}=await reader.read();if(done)break;if(received+value.byteLength>part.size)throw Error("Invalid game data size");if(encrypted)buffer.set(value,received);else output.push(value);received+=value.byteLength;
     const completed=base+offset+received*(encrypted?part.plain_size/part.size:1),pct=Math.min(100,Math.round(100*completed/total));progress.value=completed/total;status.textContent=title+" "+pct+"%";preloadLabel.textContent="PREPARING VERDANSK "+pct+"%";
    }
    if(received!==part.size)throw Error("Incomplete game data");
-   if(encrypted){const plain=await window.decryptVerdanskPckPart(buffer,part,manifest);output.set(plain,offset);offset+=plain.byteLength;}else offset+=received;
+   if(encrypted){const plain=await window.decryptVerdanskPckPart(buffer,part,manifest);output.push(plain);offset+=plain.byteLength;}else offset+=received;
   }
   if(offset!==manifest.size)throw Error("Invalid manifest size");return output;
  }

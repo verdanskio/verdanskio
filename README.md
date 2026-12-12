@@ -2,6 +2,8 @@
 
 Unofficial Godot prototype using the existing reconstructed gameplay and recovered local assets. This is not the original Android engine and is not affiliated with Activision.
 
+This public repository distributes playable browser builds. Editable project source is maintained separately in a private repository. Browsers necessarily download the client data needed to play.
+
 Open the GitHub Pages website and choose a username and click **Enter Verdansk**. The complete asset download is large; use a recent desktop Chromium/Firefox browser with WebGL 2 and hardware acceleration. First loading can take several minutes. Keep the tab open while loading.
 
 ## Controls
@@ -12,7 +14,7 @@ Open the GitHub Pages website and choose a username and click **Enter Verdansk**
 - Space: jump/vault, leave plane, deploy/cut parachute.
 - Hold C: crouch/slide; Z: prone.
 - M / AZERTY comma: full map; backtick/tilde: console; type `help`.
-- Escape: pause/settings; V: third person; K: noclip.
+- Escape: pause/settings; V: weapon melee; T: third person and K: noclip require `sv_cheats 1`.
 
 The browser may release pointer lock on Escape or tab changes. Click inside the game to recapture it. Browser-reserved shortcuts remain controlled by your browser.
 
