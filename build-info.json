@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-12",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 1944342652,
-  "pack_sha256": "da26724fbe5357e6e3198391cc44f166a37cffcd6cf3c8912f793a1ef024ddcd",
+  "download_bytes": 1997902876,
+  "pack_sha256": "5ed7a3d24d8653ce9749d3e48b87230d98b91bc3617c126a681cb76b5f9a4380",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Original WZM operator action voices now follow the selected skin: confirmed kills, frag/flash releases, reloads, combat damage, object pings and Cluster Strike requests. Verified native voice dictionary and skin/identity tables; selected voice streams ahead of gameplay.",
+  "latest_change": "Reduce repeated wall-contact collision work, prepare original footstep sounds before contacts, and distribute 88 supported original weapon models and matching firing sounds across Verdansk and Shipment bots.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -853,7 +853,8 @@
     "countdown_callsign_fill": "Actual Edge/WebGL2 countdown UI rendered with an original 14-frame calling card. Image bounds matched the full 570x134 roster panel across animated frame changes; aspect-cover and clipping verified. Screenshot inspected; no runtime errors.",
     "airborne_location_labels": "Native rendering and real Edge/WebGL2 checks at seven descending heights; projected world lettering, original packaged font, monotonic smooth opacity and grounded hiding. Existing landmark anchors retained; original native POI table/timing not recovered.",
     "steam_deck_aim_sprint": "Native source and shipping package checks plus real Edge standard Gamepad API input: neutral trigger aim, duplicate mouse suppression, double L3/Shift tactical sprint and identical look step at two canvas sizes. Physical Steam Deck hardware was not available.",
-    "operator_voices": "13,446 original takes decoded with original sample-rate/frame-count checks, 68 source voice profiles and 133/149 imported skins mapped to available voices. Actual gameplay action tests and audible Edge Web Audio checks passed, including HTTP profile streaming, mute, bounded preparation, cache reuse, damaged-payload rejection and no unrelated voice fallback. Missing voices remain silent; native conversation/context logic is adapted."
+    "operator_voices": "13,446 original takes decoded with original sample-rate/frame-count checks, 68 source voice profiles and 133/149 imported skins mapped to available voices. Actual gameplay action tests and audible Edge Web Audio checks passed, including HTTP profile streaming, mute, bounded preparation, cache reuse, damaged-payload rejection and no unrelated voice fallback. Missing voices remain silent; native conversation/context logic is adapted.",
+    "contact_stutter_bot_variety": "Actual player stairs preserve uninterrupted progress; repeated wall-contact microbenchmark improved. All 459 original footstep clips/53 surfaces are prepared without contact-time decoding. Actual 100-bot test uses 88 unique supported guns, at most two of each. Shipment spawn/respawn, matching original model/audio, same-class upgrades, streamed replay view fallback and actual WebGL loading checks passed. This does not claim elimination of every possible frame-time spike."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

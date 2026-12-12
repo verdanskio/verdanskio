@@ -1,3 +1,13 @@
+Contact stutters and bot weapon variety - 12 December 2026
+
+Repeated blocked movement no longer retries all six capsule step heights every physics tick against a confirmed tall wall. Contact objects are reused. Actual player stair ascent/descent and narrow-tread progress were checked after this change.
+
+All 459 original footstep clips and the terrain surface table are prepared ahead of contact, replacing synchronous decoding and the small rotating audio cache. Contact checks retain the native material/surface choices.
+
+Verdansk and Shipment bots rotate through 88 supported original guns across seven classes, with the corresponding lightweight assembled original model and original firing alias. The 100-bot validation produced 88 unique starting weapons with at most two bots on each gun. Same-class loot upgrades preserve variety instead of converging on common M4 pickups. Shipment respawns also rotate weapons. Launchers remain excluded from NPC use. First-person player assets retain their separate full-detail loading path.
+
+Native tests, actual WebGL resource checks, footstep surface tests, replay-view loading fallback and packaged checks passed. All 88 world models were rendered for inspection. This targets identified contact stalls; it is not a measured whole-game FPS percentage or a promise that every stutter is eliminated. No physical Steam Deck hardware was available.
+
 Original operator action voices - 12 December 2026
 
 The selected operator now uses original WZM action recordings for confirmed kills, frag and flashbang throws, reloads, enemy damage/critical health, typed world/map pings and Cluster Strike requests when that operator has the corresponding source alias. Empty/cancelled actions do not speak. One player line plays at a time, with cooldowns and alternating original takes.
