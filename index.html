@@ -37,7 +37,7 @@
   }
 })();
 
-</script><script src="index.js?v=899f4487dca0f4e9"></script><script src="pck-crypto.js?v=1"></script>
+</script><script src="index.js?v=899f4487dca0f4e9"></script><script src="pck-crypto.js?v=1"></script><script src="frontend-loader.js?v=1"></script>
 <script>
 'use strict';
 const introVideo=document.getElementById('intro-video');
@@ -92,7 +92,7 @@ if(PreviousContext){window.AudioContext=class extends PreviousContext{constructo
  window.__verdanskAudioContexts.push(this);
 }};}
 function resumeVerdanskAudio(){for(const c of window.__verdanskAudioContexts)if(c.state==='suspended')c.resume().catch(()=>{});}window.addEventListener('pointerdown',resumeVerdanskAudio,true);window.addEventListener('keydown',resumeVerdanskAudio,true);
-const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1933458620,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
+const config={"args":["--main-pack","index.pck"],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":1933816500,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};const canvas=document.getElementById('canvas'),status=document.getElementById('status'),progress=document.getElementById('progress'),play=document.getElementById('play'),username=document.getElementById('username');
 try{username.value=localStorage.getItem('verdanskio.username')||'';}catch{}
 const bootSplash=document.getElementById('engine-splash');let bootShownAt=0;
 let bootRemovalPending=false;
@@ -109,11 +109,8 @@ window.addEventListener('verdansk-main-menu-ready',finishBootSplash);
 // verdansk-boot-completion-v2: the log marker is optional, not a blocking gate.
 
 config.canvas=canvas;config.canvasResizePolicy=2;config.focusCanvas=true;config.onPrint=(...a)=>{console.log(...a);if(a.join(' ').includes('WEB_MAIN_MENU_READY'))finishBootSplash();};config.onPrintError=(...a)=>console.error(...a);config.onExit=code=>{bootSplash.style.display='none';document.getElementById('intro').classList.remove('hidden');status.textContent='Game closed ('+code+').';document.getElementById('retry').style.display='block';};
-const engine=new Engine(config);let entered=false,packed=null,preloadError=null;
-function fail(e){bootSplash.style.display='none';document.getElementById('intro').classList.remove('hidden');preloadError=e;status.textContent='Could not load: '+e.message;document.getElementById('retry').style.display='block';console.error(e);}
-const preloaded=(async()=>{if(!Engine.isWebGLAvailable(2))throw Error('WebGL 2 is unavailable.');const init=engine.init('index');const response=await fetch('assets.json',{cache:'no-store'});if(!response.ok)throw Error('Asset manifest HTTP '+response.status);const manifest=await response.json();packed=new Uint8Array(manifest.size);let offset=0;
-for(const part of manifest.parts){const data=await fetch(part.file+'?v='+part.sha256);if(!data.ok)throw Error('Game data HTTP '+data.status);const reader=data.body.getReader();const encrypted=!!manifest.encryption;const buffer=encrypted?new Uint8Array(part.size):null;let received=0;for(;;){const {done,value}=await reader.read();if(done)break;if(received+value.byteLength>part.size)throw Error('Invalid game data size');if(encrypted)buffer.set(value,received);else packed.set(value,offset+received);received+=value.byteLength;const completed=offset+received*(encrypted?part.plain_size/part.size:1);const pct=Math.round(100*completed/manifest.size);progress.value=completed/manifest.size;status.textContent='Preparing game files... '+pct+'%';document.getElementById('preload-state').textContent='PREPARING VERDANSK '+pct+'%';}if(received!==part.size)throw Error('Incomplete game data');if(encrypted){const plain=await window.decryptVerdanskPckPart(buffer,part,manifest);packed.set(plain,offset);offset+=plain.byteLength;}else offset+=received;}
-if(offset!==manifest.size)throw Error('Invalid manifest size');await init;status.textContent=entered?'Opening game...':'Ready. Enter your username to play.';document.getElementById('preload-state').textContent='VERDANSK READY';console.log('WEB_ASSETS_PRELOADED');})();preloaded.catch(fail);
-document.getElementById('profile-form').addEventListener('submit',async event=>{event.preventDefault();const name=username.value.trim().replace(/[\u0000-\u001f\u007f]/g,'').slice(0,24);if(!name){document.getElementById('error').textContent='Choose a username.';username.focus();return;}if(preloadError)return;entered=true;play.disabled=true;username.disabled=true;window.VerdanskProfile={username:name};try{localStorage.setItem('verdanskio.username',name);}catch{}resumeVerdanskAudio();try{await preloaded;status.textContent='Opening game...';await bootSplash.querySelector('img').decode().catch(()=>{});bootShownAt=performance.now();bootSplash.style.display='flex';document.getElementById('intro').classList.add('hidden');await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));engine.copyToFS('index.pck',packed);packed=null;await engine.start();finishBootSplash();resumeVerdanskAudio();document.getElementById('intro').classList.add('hidden');canvas.focus();console.log('WEB_ENGINE_STARTED profile='+name);}catch(e){fail(e);play.disabled=false;username.disabled=false;}});
+config.focusCanvas=false;
+const engine=new Engine(config);
+window.startVerdanskFrontend({engine,canvas,status,progress,play,username,bootSplash,finishBootSplash,resumeVerdanskAudio,setBootTime:()=>{bootShownAt=performance.now();}});
 function fitCanvas(){canvas.style.width=window.innerWidth+'px';canvas.style.height=window.innerHeight+'px';}window.addEventListener('resize',fitCanvas);fitCanvas();
 </script></body></html>

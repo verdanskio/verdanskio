@@ -1,3 +1,19 @@
+Weapon motion, supply textures and prepared browser frontend - 12 December 2026
+
+Standard supply crates were white because their loose PNG does not exist in the browser export, which stores an imported texture instead. The material now resolves the imported texture first and retains raw-PNG loading for uncooked assets. The white failure was reproduced and the corrected standard/legendary textures rendered in the actual browser runtime.
+
+All ADS weapons now have a subtle breathing drift; native idle hand animations have a slightly larger ADS contribution. Lateral recoil is stronger and correlated between shots, with bounded recovery, burst reset and mount/crouch reduction. Scoped Shift steadiness and breath exhaustion remain functional. These camera values are Godot presentation adapters: the exact WZM procedural recoil/sway tables were not recovered and exact native parity is not claimed.
+
+Verified all 90 fire bindings against 791 original WZM recordings: native FNV64 alias IDs, audio-header hashes, stream keys and decoded PCM hashes match. All 90 weapon fire aliases also played in the packaged runtime, which decoded all 772 imported samples. No mismatched shot recording was found. Native alias mixing/attenuation graphs remain adapted.
+
+Settings > Controller > Button Layout now includes Steam Deck. Its input source can be Automatic, Gamepad or Desktop keys/mouse; each action can be rebound to the actual input the browser receives. Desktop A/Enter jumps, Y/Space swaps weapons and B/Escape crouches. Steam-intercepted shortcuts, including the default Desktop X onscreen-keyboard shortcut, must be changed in Steam Input if they never reach the browser. Physical Deck hardware has not been tested.
+
+L1/R1 move between menu/settings tabs and weapon categories in menu, Shipment and Verdansk loadout selection, without duplicate input. The pause menu shows the selected original calling card, player name and rank on the left.
+
+The browser first loads a smaller frontend package and prepares the real menu, forest lobby, operator, starter weapon, shader draws and silent menu audio registration while the full game package downloads. The original startup intro reuses that prepared menu and lobby instead of building them again. The frontend forest no longer loads the world-ground tint atlas. Full core data still downloads before gameplay, and matching manifests retain the previous fallback path when needed. This targets startup and lobby stalls; it is not a measured universal gameplay FPS gain.
+
+Native packaged input, tab navigation and frontend reuse were checked, alongside actual Edge/WebGL2 keyboard input, simulated standard Gamepad API and rendered calling-card checks. Full payload integrity, privacy and shipping browser decryption are checked before publication. Native Steam Deck candidate updated; physical Deck/Linux execution remains unverified. Earlier native material/physics/FX adaptation limits remain documented.
+
 Browser lobby, crate interaction and original intro fixes — 11 December 2026
 
 The actual browser release now loads the original animated lobby ground and builds imported weapon models. These operations previously lived inside debug-only assertions, which release exports skip. Related image/model/texture-array loading, original terrain headers and source parachute bindings now execute normally as well. The lobby operator appears before optional selected-weapon transfers finish, keeping a bundled weapon visible during the transfer. Removed lobby preview loading/retry labels. Streamed body/head albedos are available to the operator preview cache, covered by a cache-only regression.
