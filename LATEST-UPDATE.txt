@@ -1,3 +1,13 @@
+Original vehicle idle loops and source distance curve - 12 December 2026
+
+ATVs, SUVs, Tactical Rovers and Cargo Trucks now make an idle engine sound while parked, without first boarding. The loop no longer stops simply because the unoccupied vehicle has stopped moving. Sound starts near the listener independently of mesh upload; destroyed vehicles are silent. Distant vehicles allocate no audio voice, while decoded source recordings are shared.
+
+Three original MW2019 fallback motor recordings are stored losslessly and match recovered source PCM SHA256. Native SndAlias gain/range fields were read from the matching original records. Their source sinusoidal curve was found nine times with identical 12-point data. The recovered native distance normalization and piecewise-linear knot interpolation were implemented directly: full-volume ranges are 2.54 metres for ATV/Rover, 3.81 metres for SUV and 7.62 metres for Cargo; all fade to zero at 38.1 metres. Generic Godot attenuation and its extra distance filter are disabled, avoiding double attenuation.
+
+Native REV procedural engine synthesis, channel mix, reverb, occlusion and native speaker routing remain unported; these are the original fallback recordings with recovered distance behavior and Godot 3D panning. Engine-speed pitch while driving remains an adapter. Loop phase is retained virtually across distance culling.
+
+All four types passed packaged checks for parked audio, lossless runtime PCM, source gain/ranges, curve behavior, no second attenuation, reentry and destroyed-engine silence. Actual Edge/WebGL2 audio output was measured at 2, 20, 30 and 39 metres, on return and after destruction. Automatic manager updates and use of the current camera listener were also checked. Full payload integrity, privacy and shipping browser decryption are checked before publication; native Steam Deck content updated, physical hardware untested.
+
 Verdansk XP completion and original AAR effects - 12 December 2026
 
 Play Again and Main Menu remain hidden through the entire Combat XP count, Total XP reveal, final light animation and end-audio tail, on both defeat and victory. The buttons appear and receive focus only after a single completion event. Early F5 and controller confirmation cannot bypass the sequence. The complete original XP-rise sample plays before the Total XP reveal; the final cue plays once there.
