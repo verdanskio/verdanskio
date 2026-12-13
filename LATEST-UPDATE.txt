@@ -1,3 +1,9 @@
+Original WZM melee attacks and contacts - 13 December 2026
+
+Original WZM melee attacks now play on accepted swings, including misses, with separate original character and world contact audio across all 90 supported guns. Faster melee and smooth source draw animations retained.
+
+All 90 weapon IDs resolve to prepared original WZM attack, character and world samples. Source ingame.ff root links, stream keys, frame counts, channel counts and decoded PCM hashes are recorded. Native accepted melee dispatch and misses tested; actual WebGL audibility checked for all six families in each of three roles. The real source attack aliases use the equipment clothing/impact table, separate from the empty generic melee_swing fallback aliases. Weapon size/material and actor cloth selection, spatial gain and contact timing remain Godot adapters; exact native per-weapon and operator classification and Opus preskip parity remain unverified. No physical Steam Deck hardware test.
+
 Original WZM melee contact audio - 13 December 2026
 
 Original WZM melee contact sounds wired to all 90 supported guns, prepared before combat and played only on actual object, door or character contacts. Existing faster melee and smooth source draw animations retained.
