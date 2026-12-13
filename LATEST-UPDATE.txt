@@ -1,3 +1,9 @@
+Rebirth Island Battle Royale - 13 December 2026
+
+Rebirth Island Battle Royale is available from its own Local Multiplayer playlist. Forty bots, source WZM world/model placements, reconstructed ground, prebuilt navigation, island-sized gas, aircraft deployment, loot and the existing BR victory/defeat flow.
+
+Native GPU full match with 40 bots passed: original intro to flight, jump to LIVE, finite live actors, gas progression, a navigation path and victory. Local Multiplayer button, correct loading scene, default 40 bots and cancellation passed. Actual full-pack WebGL rendering and a two-bot BR session were tested separately. 6,142 original world surfaces, 933 of 1,122 original prop models and source placements were converted; missing source model payloads remain unrendered. Ground is reconstructed from original geometry elevation anchors with an original WZM grass albedo; the original compressed heightfield codec and native terrain layer blending remain unported. Recast navigation and BR rules are Godot adaptations. No physical Steam Deck or mobile hardware test.
+
 Original WZM melee attacks and contacts - 13 December 2026
 
 Original WZM melee attacks now play on accepted swings, including misses, with separate original character and world contact audio across all 90 supported guns. Faster melee and smooth source draw animations retained.
