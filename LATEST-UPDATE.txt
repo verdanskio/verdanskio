@@ -1,3 +1,9 @@
+Weapons, Options and Mos Eisley - 13 December 2026
+
+All 90 weapons checked for horizontal camera recoil, retired-animation callback isolation and stable frame-zero attachments; original draw speed preserved and melee shortened. Prepared-lobby intro caption removed; Options restyled; original Mos Eisley start/middle/end music and Coalition default; BR counters hidden for TDM.
+
+All 90 original models/clips passed native GPU checks for nonzero horizontal recoil, one draw after stale drop callbacks, stable attachments and melee <=0.58s. Six Options tabs passed native and actual WebGL checks. Native Mos match verified Coalition player, both bot teams, hidden BR counters and Coalition result. Original tat2g_con music aliases and 1/.8/.2 ticket thresholds recovered; 14 original segments decoded and phase transitions tested. Existing intro ready gate and caption-free preparation passed. Options is reconstructed using original fonts/audio with Godot widgets; native recoil and melee timing remain adapters. Exact WZM melee swing audio is not yet resolved; no replacement was installed. No physical Steam Deck test.
+
 Pause menu and Verdansk gameplay fixes - 13 December 2026
 
 MW2019-style live pause menu; scoped Kar98k eye relief; scoreboard-only TDM return button; faster Verdansk preparation; legendary-crate rarity isolation; local vehicle warnings; gulag gas isolation and reveal fade; cheaper chest collision and reserved-loot preparation; original terrain cutouts and all seven metro entrances.
