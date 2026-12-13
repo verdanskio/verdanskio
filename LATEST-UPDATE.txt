@@ -1,3 +1,9 @@
+Original WZM melee contact audio - 13 December 2026
+
+Original WZM melee contact sounds wired to all 90 supported guns, prepared before combat and played only on actual object, door or character contacts. Existing faster melee and smooth source draw animations retained.
+
+All 90 weapon IDs resolve to prepared original WZM impact samples. Native player melee dispatched one original sample on contact; a miss did not play impact audio. Actual WebGL audio was measured for all six sound families. Twelve source alias takes retain native sample rates, channel counts, frame counts, stream keys and PCM hashes. The native SndAsset reference loader was traced and exercised: melee_swing_small and melee_swing_large both resolve to the same name-only asset with zero stream keys and zero frames in supplied 3.8 and 3.10 banks. Those empty swing assets were not replaced with invented sound. Weapon weight/material family selection and spatial gain are Godot adapters; exact native WeaponDef melee classification and Opus preskip parity remain unverified. No physical Steam Deck hardware test.
+
 Weapons, Options and Mos Eisley - 13 December 2026
 
 All 90 weapons checked for horizontal camera recoil, retired-animation callback isolation and stable frame-zero attachments; original draw speed preserved and melee shortened. Prepared-lobby intro caption removed; Options restyled; original Mos Eisley start/middle/end music and Coalition default; BR counters hidden for TDM.
