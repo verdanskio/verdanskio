@@ -1,3 +1,6 @@
+Startup intro caption - 14 December 2026
+
+Removed the left-hand Press Any Button to Continue caption from the startup video. Existing menu preparation and skip gate retained.
 Rebirth presentation and Steam Deck cursor - 14 December 2026
 
 Rebirth now has the same artwork playlist card layout as Verdansk, its original WZM loading image, corrected ASTC material sources and linked normal maps, daylight/ocean presentation, coastal ambience and Steam Deck browser cursor recovery. Desktop/gamepad input is separated during aim/fire, and initial TDM bots are prepared before countdown.
