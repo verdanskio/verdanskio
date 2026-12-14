@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-14",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2466262068,
-  "pack_sha256": "7204ef3e1ac040e6b2f86e0299cdda3f389ab6d3313f43d7bfc810ff4b97292f",
+  "download_bytes": 2472763516,
+  "pack_sha256": "1d14388a3ff6e3df2908340f70398446563712a3fc9e6de689306b95b4cdb033",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Corrected original WZM Verdansk terrain cutouts and collisions, restored 99 source models and 782 placements, fixed bot landing and movement, unified Rebirth minimap style, improved combat HUD, Coalition TDM and orange crate rewards, and added mouse acceleration controls.",
+  "latest_change": "Repaired shared crate data corruption and stable aircraft drops that stopped bots, corrected Shipment spawn clearance, restored distant Verdansk coverage with 562 original prop placements, corrected 345 Rebirth material opacity decisions, and repaired hidden material rendering in WebGL.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -952,6 +952,27 @@
       "optional_operator_download_never_blocks_match": true,
       "default_ghost_voice_clips_verified_offline": 259,
       "standalone_damage_overlay_and_default_golf36_family_included": true
+    },
+    "normal_match_bots_and_distant_geometry": {
+      "normal_loading_scene_tested": true,
+      "verdansk_initial_bots": 100,
+      "rebirth_initial_bots": 40,
+      "shipment_proxy_spawn_clearance": true,
+      "teammate_spawn_spacing": true,
+      "br_investigation_roaming": true,
+      "finite_solid_landing_targets": true,
+      "shared_loot_record_corruption_fixed": true,
+      "stable_airdrop_roster": true,
+      "progress_based_video_watchdog": true,
+      "distant_cutout_bot_recovery": true,
+      "verdansk_distant_original_structural_models": 52,
+      "verdansk_distant_original_structural_placements": 562,
+      "rebirth_material_opacity_corrections": 345,
+      "rebirth_native_blend_state_port_incomplete": true,
+      "distant_ground_coverage_before_replacement": true,
+      "full_original_terrain_pbr_not_ported": true,
+      "physical_steam_deck_or_phone_tested": false,
+      "webgl_hidden_material_fragment_output_fixed": true
     }
   },
   "pck_download_encryption": {
