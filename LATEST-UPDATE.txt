@@ -1,3 +1,7 @@
+Rebirth original model and texture recovery - 14 December 2026
+
+Recovered all 189 previously missing Rebirth model definitions at 1711 original placements from WZM caches and inline map data. All 1122 source prop models are now available. Restored the final four missing material definitions, bringing recovered albedo bindings to 154 with 72 original images. Original native terrain and collisions retained; bot navigation and minimap rebuilt. Windows packed match and actual browser build verified. Fixed browser Shipment and Mos Eisley loading: default opposing-team assets are now packaged locally and retained through actor warmup. Both TDM maps tested with eight prepared bots.
+
 Rebirth terrain and asset repair - 14 December 2026
 
 Replaced the approximate terrain with the original 85-tile WZM heightfield. Regenerated ground collision, navigation, spawn points, loot points and minimap. Restored 74 original model definitions (716 placements) and 150 missing albedo bindings. Some original model payloads remain unavailable in the supplied source files.

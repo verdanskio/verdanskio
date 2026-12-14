@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-14",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2334471716,
-  "pack_sha256": "35969abbcb926572e2622446b689b84900b24fa55de0afb3607c6f2071ba2afc",
+  "download_bytes": 2371259912,
+  "pack_sha256": "3673502a8d1982d201cfb7ec8d28c26dc66806062141d90ca6f72c4b8c03b445",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Replaced reconstructed Rebirth terrain with its original native 513x513 heightfield; recovered 74 model definitions at 716 placements and 150 albedo material bindings.",
+  "latest_change": "Recovered all remaining Rebirth prop models from original WZM caches and inline map data, restored the final four missing materials, and fixed browser Shipment/Mos Eisley loading by packaging and retaining the default opponent assets.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -864,21 +864,32 @@
     "pause_verdansk": "Native and actual WebGL pause tabs and original UI audio passed. Three Kar98k firing cycles retained at least 7.5 cm lens distance. Ten thousand seeded chest rolls preserved normal/legendary separation. Five thousand contact queries per shape verified both collision responses and substantially cheaper box contacts; this is a physics microbenchmark, not a game FPS claim. Original gulag video decode, held black cover and 0.65 s reveal passed natively and in browser. Gas damage, audio, HUD, grade and wall are suppressed in gulag while the global circle advances. Original MW2019 cut bits and original WZM floor/ceiling geometry restore all seven metro openings; rendered terrain collision is clipped offline to matching mask cells. Forty rays in the reported metro stairwell found original floors with no terrain collision. Browser GPU/CPU cut mask agreed at 256 points. Pause presentation is rebuilt in Godot with original fonts, gradient and UI audio; exact native LUI animations/mixer are not ported. Physical Steam Deck hardware was not tested.",
     "weapon_options_mos": "All 90 original models/clips passed native GPU checks for nonzero horizontal recoil, one draw after stale drop callbacks, stable attachments and melee <=0.58s. Six Options tabs passed native and actual WebGL checks. Native Mos match verified Coalition player, both bot teams, hidden BR counters and Coalition result. Original tat2g_con music aliases and 1/.8/.2 ticket thresholds recovered; 14 original segments decoded and phase transitions tested. Existing intro ready gate and caption-free preparation passed. Options is reconstructed using original fonts/audio with Godot widgets; native recoil and melee timing remain adapters. Exact WZM melee swing audio is not yet resolved; no replacement was installed. No physical Steam Deck test.",
     "wzm_melee_audio": "All 90 weapon IDs resolve to prepared original WZM attack, character and world samples. Source ingame.ff root links, stream keys, frame counts, channel counts and decoded PCM hashes are recorded. Native accepted melee dispatch and misses tested; actual WebGL audibility checked for all six families in each of three roles. The real source attack aliases use the equipment clothing/impact table, separate from the empty generic melee_swing fallback aliases. Weapon size/material and actor cloth selection, spatial gain and contact timing remain Godot adapters; exact native per-weapon and operator classification and Opus preskip parity remain unverified. No physical Steam Deck hardware test.",
-    "rebirth_island": "Original 513x513 WZM terrain recovered losslessly from 85 native quadtree tiles. Replaced the approximate geometry reconstruction and its collision. Regenerated Recast navigation, 247 collision-safe spawn positions, 83 loot positions and a square orthographic minimap. Original world surfaces retained; 74 original missing model definitions recovered at 716 source placements, bringing available prop models to 1007 of 1122. Restored 150 albedo bindings using 68 original images. Native 40-bot intro, flight, landing, navigation, gas and victory passed; actual final-pack WebGL rendering and two-bot BR tested separately. 115 original model payloads and four unresolved material definitions remain unavailable. Native terrain layer blending and full original rendering are not ported. Recast navigation and BR rules remain Godot adaptations. No physical Steam Deck or mobile hardware test.",
-    "rebirth_presentation_and_deck_cursor": "Packaged Windows gameplay with 40 bots, matching Rebirth/Verdansk playlist card sizes, original 960x540 WZM image, loading fade and actual WebGL BR/audio checks passed. Trusted Desktop pointer capture, hidden gamepad cursor, repeated pause/resume, shoulder tabs and text-field focus were checked in a real browser. 791 used materials receive original normal textures; three used albedo materials have corrected source ASTC decoding. The original WZM loading image pixels are preserved, while the existing loading UI is a Godot/MW layout adapter. Sky atmosphere/projection, daylight, water waves/reflections and normal-slot/TBN mapping are Godot adaptations; exact native rendering is not ported. Audio uses the original MW2019 coast bed with indoor attenuation, not a recovered WZM Rebirth ambience bank. Terrain has now been replaced with the original native heightfield, with 74 additional original models recovered; 115 prop payloads remain unavailable. Mixed Desktop/Gamepad aim-fire input passed actual browser checks; packaged Shipment and Mos Eisley both passed the full four-second countdown with eight bots prepared beforehand. The reported physical Deck freeze was not reproduced on hardware. No physical Steam Deck or mobile hardware test.",
+    "rebirth_island": "Original 513x513 WZM terrain recovered losslessly from 85 native quadtree tiles. Rebuilt ground collision, navigation, spawn points, loot points and square orthographic minimap. All 1122 source prop models are now available: 189 previously missing models restored at 1711 original placements, using 109 streamed meshes and 80 inline original Rebirth meshes. Restored 154 albedo bindings using 72 original images; final four material definitions recovered from the original worldwide regional bundle. Native packed 40-bot intro, flight, landing, navigation, gas and victory and actual final-pack WebGL rendering and two-bot BR tested. Native terrain layer blending and full original rendering are not ported. Recast navigation and BR rules remain Godot adaptations. No physical Steam Deck or mobile hardware test.",
+    "rebirth_presentation_and_deck_cursor": "Original terrain and all source prop models recovered. Browser and native match validation passed; previous Steam Deck cursor ownership fixes retained. No physical Steam Deck test.",
     "startup_intro_caption": "Removed the caption label; existing menu preparation and input skip gate are retained. The changed GDScript was parsed and active core/frontend/Deck entries were checked. Prior Rebirth, TDM countdown and Deck input tests remain unchanged.",
     "rebirth_native_terrain": {
       "original_lossless_tiles": 85,
       "grid": 513,
       "collision_samples_checked": 1024,
       "max_collision_height_error_metres": 3.8e-05,
-      "old_reconstructed_triangles_removed": 6689,
-      "original_models_recovered": 74,
-      "restored_placements": 716,
-      "material_albedo_bindings_restored": 150,
-      "remaining_unavailable_model_payloads": 115,
+      "original_models_recovered": 189,
+      "restored_placements": 1711,
+      "material_albedo_bindings_restored": 154,
+      "original_recovered_images": 72,
+      "available_source_prop_models": 1122,
+      "total_source_prop_models": 1122,
+      "remaining_unavailable_model_payloads": 0,
+      "unresolved_material_definitions": 0,
       "native_40_bot_match_passed": true,
       "actual_browser_match_passed": true
+    },
+    "browser_tdm_loading": {
+      "shipment_and_mos_eisley_start_match": true,
+      "initial_bots_prepared_per_map": 8,
+      "original_default_opponent_packaged": true,
+      "operator_assets_retained_during_warmup": true,
+      "actual_browser_webgl_checked": true,
+      "physical_steam_deck_tested": false
     }
   },
   "pck_download_encryption": {
