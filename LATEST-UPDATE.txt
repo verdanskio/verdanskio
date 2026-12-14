@@ -1,3 +1,9 @@
+Terrain, weapon presentation and menu update - 14 December 2026
+
+Restored original Rebirth ground detail textures, UV configurations and terrain cutouts. Corrected 16 implicit-grid terrain tiles and rebuilt matching ground collisions, navigation, safe spawns and minimap. Camouflage icons now load only when visible. Original WZM inspection keyframes are bound to all 90 weapons. Rebirth loading art draws before world initialization; map previews follow hover and controller focus. Improved flashbang pin-pull shooting, plate count, height indicator, firing crosshair expansion and conditional combat notices. Extraction name appears only in the seated closeup, to the left of the player. Original MW2019 fall sounds and X16 reload sounds added.
+
+The supplied X16 firing banks contain no shot payload; existing X12 firing audio remains. Walking/running camera motion is a Godot adaptation, not a verified exact MW2019 camera port. Native and browser builds checked; no physical Steam Deck or phone test.
+
 Rebirth original model and texture recovery - 14 December 2026
 
 Recovered all 189 previously missing Rebirth model definitions at 1711 original placements from WZM caches and inline map data. All 1122 source prop models are now available. Restored the final four missing material definitions, bringing recovered albedo bindings to 154 with 72 original images. Original native terrain and collisions retained; bot navigation and minimap rebuilt. Windows packed match and actual browser build verified. Fixed browser Shipment and Mos Eisley loading: default opposing-team assets are now packaged locally and retained through actor warmup. Both TDM maps tested with eight prepared bots.
