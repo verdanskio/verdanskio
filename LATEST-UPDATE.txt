@@ -1,3 +1,7 @@
+Rebirth terrain and asset repair - 14 December 2026
+
+Replaced the approximate terrain with the original 85-tile WZM heightfield. Regenerated ground collision, navigation, spawn points, loot points and minimap. Restored 74 original model definitions (716 placements) and 150 missing albedo bindings. Some original model payloads remain unavailable in the supplied source files.
+
 Startup intro caption - 14 December 2026
 
 Removed the left-hand Press Any Button to Continue caption from the startup video. Existing menu preparation and skip gate retained.
