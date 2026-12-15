@@ -1,3 +1,9 @@
+Original MW2019 bot names and weapon echoes - 15 December 2026
+
+Bots now use the 308 names from the original MW2019 bot name table, uniquely assigned per match and retained when respawning. Imported 198 original MW2019 weapon reflection recordings. Echo selection follows weapon class, suppressor, indoor/outdoor geometry, reflector distance and direction; a quiet reflection of the actual firing stream preserves each weapon signature. Probe, queue, voice and cache budgets are bounded. All 90 weapon primary sounds and reflection bindings verified in Windows and Chromium, including isolated real Web Audio echo output. A normal Verdansk match verified 100 unique named bots, normal landing, movement and firing. Previous world and reload audio fixes are preserved.
+
+Recordings and names are original; the geometry probing, gains and WZM weapon bindings are adapters, not a fully ported native audio mixing graph. No physical Steam Deck or mobile hardware test.
+
 Weapon reload audio repair - 15 December 2026
 
 Checked all 90 playable weapons and 298 reload clips. Recovered 90 omitted shared native notify tables across 54 weapon families, including aiming, empty reloads and individual shell steps. Imported 144 original WZM samples for 142 missing sound aliases; preserved original event timing and weapon-specific sounds. Windows and browser both dispatched all 2498 expected audible events. The browser test measured real Web Audio output through the shipping sample backend. All 1538 referenced PCM files are verified against original WZM alias, sound header, stream and PCM checksums. The intentional MW2019 X16 reload override for X12 is preserved. Optional web assets and offline Weapons.pck are updated. Previous Verdansk model restoration remains unchanged.

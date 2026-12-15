@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-15",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2560630892,
-  "pack_sha256": "fc66edf8d85fdb8ea3f3417bdc7b75b64a1e6ce56d2ed6153b42a174cd28e871",
+  "download_bytes": 2593896780,
+  "pack_sha256": "173dd134be50bf3e72192b379eb3bc26ccf2e504afd7fefa2a4872a7f141bf9f",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Restored original WZM reload audio for all 90 weapons: recovered 90 omitted shared notify tables across 54 weapon families, including ADS and per-shell reloads. Imported 144 original samples for 142 missing aliases. All 298 reload clips tested with real audio output in Windows and browser.",
+  "latest_change": "Added 308 original MW2019 bot names, unique per match and stable through respawns. Imported 198 original MW2019 weapon reflection recordings, selected by weapon class, suppressor, indoor/outdoor geometry, distance and direction. Tested all 90 weapons in Windows and browser; normal Verdansk match verified with 100 named bots.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -1004,6 +1004,19 @@
       "x12_mw2019_x16_override_preserved": true,
       "native_mix_graph_parity_claimed": false,
       "physical_steam_deck_not_tested": true
+    },
+    "bot_names_weapon_echoes": {
+      "original_bot_names": 308,
+      "unique_names_checked": 125,
+      "respawn_names_stable": true,
+      "original_reflection_samples": 198,
+      "weapon_bindings_checked": 90,
+      "normal_verdansk_initial_bots": 100,
+      "browser_isolated_echo_only_events": 16,
+      "browser_real_web_audio_peak": 0.034552108496427536,
+      "native_mix_graph_parity_claimed": false,
+      "physical_steam_deck_not_tested": true,
+      "previous_reload_audio_preserved": true
     }
   },
   "pck_download_encryption": {
