@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-14",
+  "build_date": "2026-12-15",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2472763516,
-  "pack_sha256": "1d14388a3ff6e3df2908340f70398446563712a3fc9e6de689306b95b4cdb033",
+  "download_bytes": 2556800460,
+  "pack_sha256": "8efd322bddaa2d47a02018a3db85991dfa0fe1da71f6f225869d9897cf4f1721",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Repaired shared crate data corruption and stable aircraft drops that stopped bots, corrected Shipment spawn clearance, restored distant Verdansk coverage with 562 original prop placements, corrected 345 Rebirth material opacity decisions, and repaired hidden material rendering in WebGL.",
+  "latest_change": "Restored all 189 missing individual Verdansk prop models at 2334 original placements, preserving every existing model and placement. Verified mesh surfaces, UVs and original materials; repaired helicopter rotor opacity using the original mask.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -973,6 +973,20 @@
       "full_original_terrain_pbr_not_ported": true,
       "physical_steam_deck_or_phone_tested": false,
       "webgl_hidden_material_fragment_output_fixed": true
+    },
+    "verdansk_individual_prop_restoration": {
+      "missing_individual_models_restored": 189,
+      "original_placements_restored": 2334,
+      "native_wzm_models": 45,
+      "mw2019_source_counterparts": 144,
+      "geometry_uv_materials_validated": true,
+      "all_preexisting_models_and_placement_chunks_preserved": true,
+      "remaining_missing_individual_props": 0,
+      "unresolved_native_composite_render_proxies": 533,
+      "normal_native_match_bots": 100,
+      "actual_webgl_normal_match_verified": true,
+      "full_original_composite_blending_not_ported": true,
+      "physical_steam_deck_not_tested": true
     }
   },
   "pck_download_encryption": {
