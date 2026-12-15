@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-15",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2707389316,
-  "pack_sha256": "54cbc7150e9869e30c01acc7963b4fac9014c5ac65a647bf2b924f24925ec6cb",
+  "download_bytes": 2707484216,
+  "pack_sha256": "a9392867dea51f338fdc3102e49ee7a3762235ffa20289f50fe010a89f8d054d",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Windows update: corrected live bot asset-cache lifetime, staggered AI/collision work, disabled hidden parachute simulation and optimized nearby loot queries. Nearby source building detail now matches collision geometry. Added vehicle idle camera recenter, usable seat caps, swept pedestrian impacts, original contact audio, armor-break feedback, visible Tab viewmodels, bot display names and restart-only change_username.",
+  "latest_change": "Windows official release runtime update: corrected live bot asset-cache lifetime, staggered AI/collision work, disabled hidden parachute simulation and optimized nearby loot queries. Nearby source building detail now matches collision geometry. Added vehicle idle camera recenter, usable seat caps, swept pedestrian impacts, original contact audio, armor-break feedback, visible Tab viewmodels, bot display names and restart-only change_username.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -1046,12 +1046,18 @@
       "license_notices_retained": true
     },
     "windows_buildings_vehicles_and_frame_pacing": {
-      "shipping_core_sha256": "54cbc7150e9869e30c01acc7963b4fac9014c5ac65a647bf2b924f24925ec6cb",
+      "shipping_core_sha256": "a9392867dea51f338fdc3102e49ee7a3762235ffa20289f50fe010a89f8d054d",
       "ordinary_windows_graphics_match": true,
+      "normal_physics_landing_without_player_teleport": true,
+      "native_camera_visibility_checks": 2000,
+      "exact_bot_target_queries_compared": 600,
       "bots": 100,
-      "moving_bots": 100,
-      "shots": 1722,
-      "peak_memory_mb": 872.3034,
+      "moving_bots": 99,
+      "shots": 3281,
+      "external_peak_working_set_bytes": 1889230848,
+      "external_peak_private_bytes": 4244369408,
+      "release_runtime": true,
+      "dense_areas_still_demanding": true,
       "live_reparent_preserves_shared_assets": true,
       "hidden_canopy_simulation_disabled": true,
       "original_actor_bone_poses_compared": 1371,
@@ -1090,5 +1096,13 @@
     "first_run_fps_limit": 30,
     "physical_phone_tested": false
   },
-  "source_visibility": "Separate private source repository; public playable client build retained."
+  "source_visibility": "Separate private source repository; public playable client build retained.",
+  "windows_runtime": {
+    "file": "https://raw.githubusercontent.com/verdanskio/verdanskio/8e5a0b7985195059616452aefbc1d09f5764b682/windows-runtime/Verdanskio-runtime-update.zip",
+    "sha256": "a6e0e457473de9d07772b3d3b8bb21b8fb739b2425d804999d53f851fd1b6c16",
+    "bytes": 38061760,
+    "runtime_sha256": "3c47410ec49f730819f4b97b3fbe552014205c039a66b8d3798d08613960e857",
+    "complete_game": false,
+    "official_release_code_sections_verified": true
+  }
 }

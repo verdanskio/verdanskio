@@ -159,3 +159,7 @@ A profile identified synchronous SCISSOR_TEST queries as a browser-driver bottle
 All 2577 exported prop models retain source-matching primary UVs. Missing original vertex-color and secondary-UV streams were restored to 1267 models; imported mesh attributes were verified. A world audit matched 230 exported tiles, 40261 surfaces and 5288142 vertices to original source UV data. A limited two-layer material reconstruction is enabled only for the verified source technique family; the full native material and terrain micro-blend shaders remain unresolved. This is not a claim that all garage, rooftop or terrain surfaces now match the original game.
 
 Original pistol animation keyframes and recovered audio samples are retained. Movement constants, weapon damage/spread, native IK masks and some shader operations remain reconstructed rather than fully recovered native code. The final pack contains 12257 payloads verified against original or corrected file hashes.
+
+## Windows runtime update
+
+[Download the Windows runtime update](windows-runtime/Verdanskio-runtime-update.zip). Extract into an existing Windows installation and keep its current gameplay pack, Weapons.pck and addons. This is an executable update, not the complete game. The Windows runtime now uses a verified release build. Dense areas remain demanding; no fixed FPS is guaranteed.

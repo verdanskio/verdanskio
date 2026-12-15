@@ -1,3 +1,15 @@
+Windows official release runtime and frame pacing - 15 December 2026
+
+Added exact nearest-first line-of-sight target selection, verified against 600 original-world target queries. Original target score, FOV, visibility and tie order are preserved. Offscreen bot animation uses a shared native camera frustum, checked against 2000 native camera queries; visible/nearby actors retain their normal animation cadence. Hidden-from-camera cloth drivers pause; deployment materials stop sending identical values after the reveal finishes. All 100 bots retain collisions and independent AI.
+
+Fixed shared bot assets being released when live actors were reparented for movement smoothing. Reuse now survives reparenting and cleanup occurs on actual destruction. Hidden parachutes stop simulation; bot updates are staggered and distance-budgeted with continuous visual interpolation. Nearby loot queries preserve exact results. A normal rendered Windows match retained 100 bots, movement and firing, with three shared animation libraries. The native release memory monitor is unavailable; external Windows process memory is recorded separately. Dense downtown areas remain demanding. This test is not a guaranteed FPS benchmark.
+
+Nearby original building and prop detail is retained through the collision region, with per-model proxy handoff. Vehicle cameras recenter after three seconds without look input. Usable seats are capped per type; swept vehicle impacts damage bots and use six original MW2019 vehicle/flesh recordings. Armor break uses the original vignette with reconstructed pulse and small shake. Tab/inventory retain hands and weapon, dropped loot has no loading text, killcam names use bot metadata. Console change_username saves a name for the next restart.
+
+Exact native vehicle interaction, mix and HUD camera graphs are not claimed. Windows is the tested target for this update; browser playability and the separate Steam Deck package were not retested or updated.
+
+Windows executable: now based on the verified official release template instead of the editor/debug runtime. Original non-resource engine code is preserved; Verdanskio product/icon resources and engine attribution are retained. The runtime-update ZIP is an executable/launcher update for an existing Windows install, not a complete game archive. A matched dense-area test showed a modest improvement; no fixed FPS or complete elimination of stutters is promised.
+
 Windows nearby buildings, vehicles and frame pacing - 15 December 2026
 
 Fixed shared bot assets being released when live actors were reparented for movement smoothing. Reuse now survives reparenting and cleanup occurs on actual destruction. Hidden parachutes stop simulation; bot updates are staggered and distance-budgeted with continuous visual interpolation. Nearby loot queries preserve exact results. A normal rendered Windows match retained 100 bots, movement and firing, with three shared animation libraries and about 872 MB peak measured memory. This background test is not a guaranteed FPS benchmark.
