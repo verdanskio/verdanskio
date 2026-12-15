@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-15",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2556800460,
-  "pack_sha256": "8efd322bddaa2d47a02018a3db85991dfa0fe1da71f6f225869d9897cf4f1721",
+  "download_bytes": 2560630892,
+  "pack_sha256": "fc66edf8d85fdb8ea3f3417bdc7b75b64a1e6ce56d2ed6153b42a174cd28e871",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Restored all 189 missing individual Verdansk prop models at 2334 original placements, preserving every existing model and placement. Verified mesh surfaces, UVs and original materials; repaired helicopter rotor opacity using the original mask.",
+  "latest_change": "Restored original WZM reload audio for all 90 weapons: recovered 90 omitted shared notify tables across 54 weapon families, including ADS and per-shell reloads. Imported 144 original samples for 142 missing aliases. All 298 reload clips tested with real audio output in Windows and browser.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -986,6 +986,23 @@
       "normal_native_match_bots": 100,
       "actual_webgl_normal_match_verified": true,
       "full_original_composite_blending_not_ported": true,
+      "physical_steam_deck_not_tested": true
+    },
+    "weapon_reload_audio": {
+      "weapons_audited": 90,
+      "reload_clips_tested": 298,
+      "repaired_weapon_families": 54,
+      "recovered_notify_tables": 90,
+      "recovered_sound_aliases": 702,
+      "new_original_wzm_aliases": 142,
+      "new_original_wzm_samples": 144,
+      "verified_pcm_files": 1538,
+      "native_dispatched_events": 2498,
+      "browser_dispatched_events": 2498,
+      "browser_real_web_audio_peak": 0.0009868915658444166,
+      "optional_assets_verified_online": 252,
+      "x12_mw2019_x16_override_preserved": true,
+      "native_mix_graph_parity_claimed": false,
       "physical_steam_deck_not_tested": true
     }
   },

@@ -1,3 +1,9 @@
+Weapon reload audio repair - 15 December 2026
+
+Checked all 90 playable weapons and 298 reload clips. Recovered 90 omitted shared native notify tables across 54 weapon families, including aiming, empty reloads and individual shell steps. Imported 144 original WZM samples for 142 missing sound aliases; preserved original event timing and weapon-specific sounds. Windows and browser both dispatched all 2498 expected audible events. The browser test measured real Web Audio output through the shipping sample backend. All 1538 referenced PCM files are verified against original WZM alias, sound header, stream and PCM checksums. The intentional MW2019 X16 reload override for X12 is preserved. Optional web assets and offline Weapons.pck are updated. Previous Verdansk model restoration remains unchanged.
+
+No claim of a fully ported native alias mixing graph. No physical Steam Deck or mobile hardware test.
+
 Verdansk original prop restoration - 15 December 2026
 
 Restored all 189 missing individual prop models at their 2334 original source placements, including stairs, doors, railings, bagage conveyors, building trims and machinery. 45 models use recovered native WZM geometry and 144 use the corresponding original MW2019 source model. Two vending machine albedos use the corresponding original MW2019 atlas. All restored model surfaces, UV arrays, triangle indices, materials and scale were checked. The original rotor opacity mask prevents an opaque rotor disk from covering the static helicopter. All previous models and chunks are preserved. Normal Verdansk gameplay is checked with 100 bots in Windows and separately in actual WebGL.
