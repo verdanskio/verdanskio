@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-15",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2593896780,
-  "pack_sha256": "173dd134be50bf3e72192b379eb3bc26ccf2e504afd7fefa2a4872a7f141bf9f",
+  "download_bytes": 2706386332,
+  "pack_sha256": "b890db3aebd79d508a588809fe25414072852e5018d1c786d032192802b364a5",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Added 308 original MW2019 bot names, unique per match and stable through respawns. Imported 198 original MW2019 weapon reflection recordings, selected by weapon class, suppressor, indoor/outdoor geometry, distance and direction. Tested all 90 weapons in Windows and browser; normal Verdansk match verified with 100 named bots.",
+  "latest_change": "Recovered 259 missing original Verdansk composite model types and 308 placements, including original textures and collision geometry. Fixed prematch vehicle carry-over and operator orientation. Reduced repeated streaming/cache work and spatially grouped collision batches. Added original MW2019 X16 firing and recovery exhales; repaired TDM weapon grips, scoreboard and combat transitions.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -1017,6 +1017,33 @@
       "native_mix_graph_parity_claimed": false,
       "physical_steam_deck_not_tested": true,
       "previous_reload_audio_preserved": true
+    },
+    "tdm_combat_verdansk_repair": {
+      "restored_original_model_types": 259,
+      "placements": 308,
+      "source_collision_triangles": 310446,
+      "original_x16_fire_recordings": 53,
+      "original_recovery_exhales": 8,
+      "npc_weapon_models_checked_in_browser": 88,
+      "normal_verdansk_initial_bots": 100,
+      "vehicle_carry_over_checked_in_normal_match": true,
+      "moving_bots_after_landing": 87,
+      "shots_after_landing": 5320,
+      "tile_query_exact_order_tests": 1200,
+      "browser_tab_and_final_scoreboard": true,
+      "browser_audio_output_verified": true,
+      "native_mix_graph_parity_claimed": false,
+      "native_clip_brushes_ported": false,
+      "physical_steam_deck_tested": false,
+      "full_match_routes_randomized_not_controlled_fps_benchmark": true
+    },
+    "windows_game_branding": {
+      "product_name": "Verdanskio",
+      "all_executable_icon_groups_replaced": true,
+      "native_startup_tested": true,
+      "local_windows_launcher_updated": true,
+      "original_engine_code_sections_preserved": true,
+      "license_notices_retained": true
     }
   },
   "pck_download_encryption": {

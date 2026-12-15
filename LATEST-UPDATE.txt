@@ -1,3 +1,11 @@
+Verdansk models, deployment and combat repair - 15 December 2026
+
+Recovered 259 original composite model types and 308 original placements from the split WZM archives, preserving original triangles, UVs and texture payloads. Verified all 310446 restored collision triangles in Windows and browser. Fixed carrying a prematch vehicle into the aircraft drop and restored the original operator facing. A full normal match verified 100 uniquely named bots, normal landing, movement and firing after landing.
+
+Added 53 original MW2019 X16 firing recordings for the X12 and eight original recovery exhales. TDM scoreboard uses the original faction/row/font assets; bot weapons follow their original operator weapon tags. Repaired grenade pin timing, offhand flash firing, late reload sprint completion, stair ADS and slope slide momentum. Reduced repeated cache/map scans and spatially grouped unchanged collision triangles. Exact tile-query order was verified in 1200 cases.
+
+Native close-detail LOD, clip brushes and audio mix graph remain adapters or unported. Controlled code/physics comparisons are included; randomized full matches are functional tests rather than a fixed-percentage FPS claim. No physical Steam Deck hardware test.
+
 Original MW2019 bot names and weapon echoes - 15 December 2026
 
 Bots now use the 308 names from the original MW2019 bot name table, uniquely assigned per match and retained when respawning. Imported 198 original MW2019 weapon reflection recordings. Echo selection follows weapon class, suppressor, indoor/outdoor geometry, reflector distance and direction; a quiet reflection of the actual firing stream preserves each weapon signature. Probe, queue, voice and cache budgets are bounded. All 90 weapon primary sounds and reflection bindings verified in Windows and Chromium, including isolated real Web Audio echo output. A normal Verdansk match verified 100 unique named bots, normal landing, movement and firing. Previous world and reload audio fixes are preserved.
