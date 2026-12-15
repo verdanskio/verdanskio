@@ -1,3 +1,11 @@
+Windows nearby buildings, vehicles and frame pacing - 15 December 2026
+
+Fixed shared bot assets being released when live actors were reparented for movement smoothing. Reuse now survives reparenting and cleanup occurs on actual destruction. Hidden parachutes stop simulation; bot updates are staggered and distance-budgeted with continuous visual interpolation. Nearby loot queries preserve exact results. A normal rendered Windows match retained 100 bots, movement and firing, with three shared animation libraries and about 872 MB peak measured memory. This background test is not a guaranteed FPS benchmark.
+
+Nearby original building and prop detail is retained through the collision region, with per-model proxy handoff. Vehicle cameras recenter after three seconds without look input. Usable seats are capped per type; swept vehicle impacts damage bots and use six original MW2019 vehicle/flesh recordings. Armor break uses the original vignette with reconstructed pulse and small shake. Tab/inventory retain hands and weapon, dropped loot has no loading text, killcam names use bot metadata. Console change_username saves a name for the next restart.
+
+Exact native vehicle interaction, mix and HUD camera graphs are not claimed. Windows is the tested target for this update; browser playability and the separate Steam Deck package were not retested or updated.
+
 Verdansk models, deployment and combat repair - 15 December 2026
 
 Recovered 259 original composite model types and 308 original placements from the split WZM archives, preserving original triangles, UVs and texture payloads. Verified all 310446 restored collision triangles in Windows and browser. Fixed carrying a prematch vehicle into the aircraft drop and restored the original operator facing. A full normal match verified 100 uniquely named bots, normal landing, movement and firing after landing.

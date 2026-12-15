@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-15",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 2706386332,
-  "pack_sha256": "b890db3aebd79d508a588809fe25414072852e5018d1c786d032192802b364a5",
+  "download_bytes": 2707389316,
+  "pack_sha256": "54cbc7150e9869e30c01acc7963b4fac9014c5ac65a647bf2b924f24925ec6cb",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -141,7 +141,7 @@
     "Terrain/texture/performance issues may remain",
     "Pre-existing Chromium WebGL draw-buffer warnings"
   ],
-  "latest_change": "Recovered 259 missing original Verdansk composite model types and 308 placements, including original textures and collision geometry. Fixed prematch vehicle carry-over and operator orientation. Reduced repeated streaming/cache work and spatially grouped collision batches. Added original MW2019 X16 firing and recovery exhales; repaired TDM weapon grips, scoreboard and combat transitions.",
+  "latest_change": "Windows update: corrected live bot asset-cache lifetime, staggered AI/collision work, disabled hidden parachute simulation and optimized nearby loot queries. Nearby source building detail now matches collision geometry. Added vehicle idle camera recenter, usable seat caps, swept pedestrian impacts, original contact audio, armor-break feedback, visible Tab viewmodels, bot display names and restart-only change_username.",
   "application_icon_in_main_menu": false,
   "menu_icon_placement_check": "PASS",
   "gameplay_validation_base_commit": "0ef1935",
@@ -1044,6 +1044,26 @@
       "local_windows_launcher_updated": true,
       "original_engine_code_sections_preserved": true,
       "license_notices_retained": true
+    },
+    "windows_buildings_vehicles_and_frame_pacing": {
+      "shipping_core_sha256": "54cbc7150e9869e30c01acc7963b4fac9014c5ac65a647bf2b924f24925ec6cb",
+      "ordinary_windows_graphics_match": true,
+      "bots": 100,
+      "moving_bots": 100,
+      "shots": 1722,
+      "peak_memory_mb": 872.3034,
+      "live_reparent_preserves_shared_assets": true,
+      "hidden_canopy_simulation_disabled": true,
+      "original_actor_bone_poses_compared": 1371,
+      "exact_loot_queries_compared": 1200,
+      "near_source_geometry_and_proxy_handoff_checked": true,
+      "swept_runover_and_contact_cooldown_checked": true,
+      "original_mw2019_contact_recordings": 6,
+      "restart_only_username_checked": true,
+      "browser_playability_tested_this_update": false,
+      "steam_deck_updated_this_update": false,
+      "background_graphics_run_is_not_fixed_hardware_fps_guarantee": true,
+      "native_vehicle_and_camera_graph_parity_claimed": false
     }
   },
   "pck_download_encryption": {
