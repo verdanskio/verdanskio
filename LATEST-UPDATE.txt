@@ -1,3 +1,33 @@
+2026-12-16 — Windows full-map building visibility update
+
+
+
+Distant building geometry now remains visible across the entire Verdansk map. Loading a nearby tile no longer removes the rest of that tile's distant buildings. The global layer preserves all 3,307,609 resident source building triangles while using simpler distance materials; the old geometric simplification could erase whole facades, including Stadium. Another 1,046 architectural model types remain represented in 383 distant chunks. The global layer finishes loading before gameplay begins. Exactly 28,086 duplicate model-and-transform placements were collapsed; every unique pose and all dynamic doors remain.
+
+
+
+Terrain distance meshes now have bounded height error (0.5 m midrange / 2 m far range) and original shared border samples. Fine terrain keeps its original geometry. Native portal/bridge cuts are retained. Some native cutout replacement surfaces remain unresolved; this update does not claim that every terrain gap or material difference has been fixed.
+
+
+
+Drivers cannot insert armor plates; passengers still can. Switching into the driver seat cancels an uncommitted plate without spending it. Vehicle view-pings exclude the occupied body and all child collision/interaction objects, including automatic nearby-vehicle tagging. Plate artwork stays hidden during the original parked/grab transition and its top grip follows the animated fingers. Gas incoming/moving/relocated notices now show recovered original MW2019 biohazard/warning artwork instead of a plain centre text label; layout/timing remain a local adapter.
+
+Both Kar98k variants register and finish their full bolt cycle after each shot. Six original bolt notifications and fourteen original reload notifications per variant are routed to their corresponding recovered WZM sounds. Reconstructed cartridges follow the original animated tags and align their rims with the actual native stripper-clip rail. Pings work in the actual movement-locked aircraft phase and can intersect original distant terrain without streaming all collision meshes.
+
+
+
+Windows release test: complete global layer, 100 bots, ordinary aircraft/drop, physics enabled and 120 seconds of walking/sliding. Median of per-second frame medians 31.198 ms; worst per-second median 73.956 ms; largest isolated frame 183.623 ms on that route. RTX 2070 SUPER / 1280x720 / 50% render scale / 150 m detail / 50 m props / low settings. Other routes/hardware can differ; short spikes remain possible. Browser and Steam Deck playability were not tested.
+
+
+
+Source and playable-data privacy/integrity audits passed. Official Windows executable and offline Weapons.pck unchanged. Native material, audio-mixing and animation graphs are not fully ported.
+
+
+
+Earlier release history:
+
+
+
 2026-12-16 — Windows Verdansk visibility and combat update
 
 Fixed the reproduced black-player lighting problem with LIGHT REFLECTIONS enabled: the probe no longer replaces the environment's diffuse ambient light with a black capture.
