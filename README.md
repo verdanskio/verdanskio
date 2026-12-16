@@ -163,3 +163,17 @@ Original pistol animation keyframes and recovered audio samples are retained. Mo
 ## Windows runtime update
 
 [Download the Windows runtime update](windows-runtime/Verdanskio-runtime-update.zip). Extract into an existing Windows installation and keep its current gameplay pack, Weapons.pck and addons. This is an executable update, not the complete game. The Windows runtime now uses a verified release build. Dense areas remain demanding; no fixed FPS is guaranteed.
+
+## Windows update — 2026-12-16
+
+2026-12-16 — Windows Verdansk visibility and combat update
+
+Fixed the reproduced black-player lighting problem with LIGHT REFLECTIONS enabled: the probe no longer replaces the environment's diffuse ambient light with a black capture.
+Original world geometry is partitioned into visibility cells without removing source triangles or collisions. Range checks include each part's extent so long nearby walls do not disappear because their centre is far away. Grounded players keep original building detail. Bot navigation now collects nearby original static geometry instead of repeatedly parsing the entire world.
+Actual TDM and Battle Royale kills show the defeated bot's name and a recovered calling-card texture at the bottom of the screen. Fixed opposing-leader Kingslayer checks, stacked animated yellow feedback, lead-announcer spam, Shipment tactical map/ambience, shell-by-shell shotgun counts, and original shotgun/tactical reticle pixels.
+Weapons: one selectable RPG, bare Kar98k native irons/reload clips and five-round capacity, five reconstructed cartridge surfaces on original animated attachment bones, recovered crossbow arms/wire, and 75 original MW2019 M13 audio recordings for M13B. New MW2019 gasmask geometry uses recovered original lens opacity. Fixed immediate pickup gesture, duplicate removal, ladder mounting through walls, forward ladder jumps, once-only BR inventory drops, gulag countdown capture conditions and yellow ping beam.
+
+Windows release validation: normal loading, 100 bots, aircraft/drop, physics enabled and 120 seconds of controller-driven walking/sliding. Real TDM and BR kill cards verified. During that randomized walking route, median of per-second median frame times was 28.980 ms; worst per-second median 49.791 ms. One isolated 1021.234 ms frame remained. Dense areas and short spikes remain; this is not a fixed-FPS or stutter-free guarantee. GPU: RTX 2070 SUPER, 1280x720, 50% render scale, 150 m world / 50 m props, low settings. Other routes/hardware can differ.
+All active pack checksums, unchanged baseline entries, original project settings, source/mirror/native-test game-payload parity and complete physical-file privacy scans passed. Original release executable and offline Weapons.pck unchanged. Browser and Steam Deck playability were not tested in this Windows-focused update. Recovered assets use Godot integration adapters; full proprietary shader, UI animation and audio mixing graphs are not ported.
+
+
