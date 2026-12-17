@@ -1,3 +1,8 @@
+2026-12-17 - Windows intro and menu readiness fix
+
+Unavailable optional operator downloads no longer prevent a visible native menu. The prepared bundled preview remains available while saved selections are retained. The selected optional operator retries when entering the lobby. Early skip input is remembered until local menu preparation finishes. Full playback also transitions to the menu. Both paths were checked with the official Windows executable and saved optional selections; Hoth remains visible in map selection.
+
+Earlier release history:
 2026-12-17 — Windows Verdansk distance visibility and native doorway repair
 
 Original source textures are now resident across 231 BSP tiles and 756 architectural/door chunks before aircraft gameplay. This retains 60,041 source placements, including all 2,798 supported door placements. The distant source albedo layer uses 128px textures; full local material detail remains streamed. Distant geometry is render-only and never supplies simplified collision meshes.

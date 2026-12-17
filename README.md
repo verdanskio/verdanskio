@@ -237,3 +237,10 @@ Windows bots no longer repeat their collision/AI catch-up steps several times wi
 
 The official Windows release test covers a normal aircraft drop and 120 seconds of grounded movement with 100 bots. Existing Hoth functionality is retained. Original terrain replacement surfaces, complete native engine material/physics graphs and frame spikes remain unresolved. This update does not claim every decorative doorway is enterable or all frame drops are fixed. Browser/Steam Deck gameplay was not tested. Private source and public game-data integrity/privacy checks passed; the executable and Weapons.pck remain unchanged.
 
+
+## Windows startup update - 2026-12-17
+
+2026-12-17 - Windows intro and menu readiness fix
+
+Unavailable optional operator downloads no longer prevent a visible native menu. The prepared bundled preview remains available while saved selections are retained. The selected optional operator retries when entering the lobby. Early skip input is remembered until local menu preparation finishes. Full playback also transitions to the menu. Both paths were checked with the official Windows executable and saved optional selections; Hoth remains visible in map selection.
+
