@@ -220,3 +220,20 @@ The official Windows release test verified map/menu selection, match start, auto
 
 Private source and public playable-data integrity/privacy checks passed. The pinned Windows executable and Weapons.pck are unchanged.
 
+
+## Windows update â€” 2026-12-17
+
+2026-12-17 — Windows Verdansk distance visibility and native doorway repair
+
+Original source textures are now resident across 231 BSP tiles and 756 architectural/door chunks before aircraft gameplay. This retains 60,041 source placements, including all 2,798 supported door placements. The distant source albedo layer uses 128px textures; full local material detail remains streamed. Distant geometry is render-only and never supplies simplified collision meshes.
+
+Restored model bounds now support both original source-unit extents and recovered native metre-space mesh bounds, so restored walls, roofs, stairs and tunnel parts also enter the resident layer. Missing imported LODs are generated for distant rendering only; full local source geometry and its collisions are retained.
+
+The root cause of nearby buildings changing into sealed shells was a second set of 307 merged-map model types (435 source placements) being loaded on top of the original source world. These shells are now excluded from local rendering and physics; proper source buildings remain globally resident. A full-game capsule probe identified model33652 as a remaining obstruction even after the real door opened.
+
+Eleven verified native dynamic door entrances also had static facade planes obstructing opened leaves. Exact source-transform apertures now match between rendering and original collision triangles; capsule passage checks changed from blocked to clear at all eleven. Existing hospital access remains clear. The native dynamic-placement audit covers 1,547 leaves. Broader decorative/static placements are not automatically carved through unrelated walls without verified interiors.
+
+Windows bots no longer repeat their collision/AI catch-up steps several times within a single rendered image during overload. Elapsed movement time is retained and reset phases are staggered; collisions, simulation and rendering remain enabled. A repeated dense100bot diagnostic kept all actors active and moving and measured the effect of only this guard. This diagnostic is not a general gameplay-FPS promise. NPC distance LODs are cached from the same source vertices while preserving the original compressed full-detail vertex, attribute, skinning and full-index buffers. The original source head/body bind and animations are verified in the official executable. Player and lobby full-detail source models are retained. The resident source material also now preserves the existing source-world height discard.
+
+The official Windows release test covers a normal aircraft drop and 120 seconds of grounded movement with 100 bots. Existing Hoth functionality is retained. Original terrain replacement surfaces, complete native engine material/physics graphs and frame spikes remain unresolved. This update does not claim every decorative doorway is enterable or all frame drops are fixed. Browser/Steam Deck gameplay was not tested. Private source and public game-data integrity/privacy checks passed; the executable and Weapons.pck remain unchanged.
+
