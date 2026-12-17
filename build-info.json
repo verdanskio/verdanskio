@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-17",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 3502000512,
-  "pack_sha256": "b9f9a0ae019ef08a4d2b179cd4813dd2638e737722e111c8848c4c4f51f7ba24",
+  "download_bytes": 3502077632,
+  "pack_sha256": "fefec2f0860028714867698c5b42803e4a3b8fbd21593185a8e0afc88da1775a",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -302,50 +302,64 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-17",
-    "focus": "Windows intro skip and menu readiness with optional operator downloads unavailable",
-    "shipping_core_sha256": "b9f9a0ae019ef08a4d2b179cd4813dd2638e737722e111c8848c4c4f51f7ba24",
-    "frontend_sha256": "67209fcd42bae48934cfd2820b43ff9b3a21dc54c946007fc57f92192e298a7c",
-    "startup": {
-      "early-skip": {
-        "cover_hidden": true,
-        "elapsed_ms": 2869,
-        "fallback_actor": "ghost",
-        "fallback_weapon": "X12",
-        "hoth_button_visible": true,
-        "lobby_visible": true,
-        "menu_active": true,
-        "menu_visible": true,
-        "mode": "early-skip",
+    "focus": "Windows match entry with complete player operator resources",
+    "shipping_core_sha256": "fefec2f0860028714867698c5b42803e4a3b8fbd21593185a8e0afc88da1775a",
+    "frontend_sha256": "eb3e69d3aa612c5991456af578b0c90f7a868b1007e7539945f39fa2723bf055",
+    "match_loading": {
+      "shipment": {
+        "actual_operator": "ghost",
+        "elapsed_ms": 24569,
+        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+        "hands_scene_loaded": true,
+        "map": "shipment",
         "passed": true,
-        "prepared": true,
-        "remembered_skip": true,
-        "saved_operator": "mp_chili_iw9_2_1",
-        "selected_weapon": "p23_sn_alpha50",
-        "video_finished": false
+        "phase": "LIVE",
+        "player_valid": true,
+        "selected_operator": "mp_chili_iw9_2_1",
+        "weapon": "p23_sn_alpha50"
       },
-      "complete-video": {
-        "cover_hidden": true,
-        "elapsed_ms": 21564,
-        "fallback_actor": "ghost",
-        "fallback_weapon": "X12",
-        "hoth_button_visible": true,
-        "lobby_visible": true,
-        "menu_active": true,
-        "menu_visible": true,
-        "mode": "complete-video",
+      "hoth": {
+        "actual_operator": "ghost",
+        "elapsed_ms": 29398,
+        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+        "hands_scene_loaded": true,
+        "map": "hoth",
         "passed": true,
-        "prepared": true,
-        "remembered_skip": false,
-        "saved_operator": "mp_chili_iw9_2_1",
-        "selected_weapon": "p23_sn_alpha50",
-        "video_finished": true
+        "phase": "LIVE",
+        "player_valid": true,
+        "selected_operator": "mp_chili_iw9_2_1",
+        "weapon": "p23_sn_alpha50"
+      },
+      "tatooine": {
+        "actual_operator": "ghost",
+        "elapsed_ms": 25380,
+        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+        "hands_scene_loaded": true,
+        "map": "tatooine",
+        "passed": true,
+        "phase": "LIVE",
+        "player_valid": true,
+        "selected_operator": "mp_chili_iw9_2_1",
+        "weapon": "p23_sn_alpha50"
+      },
+      "verdansk": {
+        "actual_operator": "ghost",
+        "elapsed_ms": 36986,
+        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+        "hands_scene_loaded": true,
+        "map": "verdansk",
+        "passed": true,
+        "phase": "COUNTDOWN",
+        "player_valid": true,
+        "selected_operator": "mp_chili_iw9_2_1",
+        "weapon": "p23_sn_alpha50"
       }
     },
     "browser_playability_tested_this_update": false,
     "steam_deck_updated_this_update": false,
     "saved_choices_preserved": true,
-    "optional_preview_fallback": "Bundled Ghost/X12 while selected optional operator files are unavailable; selected operator retries on lobby entry.",
-    "private_source_commit": "7e736ae1518f96ec19f6311e96e4394c3abf9b20"
+    "optional_operator_fallback": "A complete bundled player operator is used for a native match when selected optional hands, body, legs or textures are unavailable.",
+    "private_source_commit": "a597133531de09b812857b7d37dacc0927787791"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -386,7 +400,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 3501999264,
+  "pack_bytes": 3502076384,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1545,6 +1559,66 @@
       "steam_deck_updated_this_update": false,
       "saved_choices_preserved": true,
       "optional_preview_fallback": "Bundled Ghost/X12 while selected optional operator files are unavailable; selected operator retries on lobby entry."
+    },
+    "windows_match_operator_20261217": {
+      "date": "2026-12-17",
+      "focus": "Windows match entry with complete player operator resources",
+      "shipping_core_sha256": "fefec2f0860028714867698c5b42803e4a3b8fbd21593185a8e0afc88da1775a",
+      "frontend_sha256": "eb3e69d3aa612c5991456af578b0c90f7a868b1007e7539945f39fa2723bf055",
+      "match_loading": {
+        "shipment": {
+          "actual_operator": "ghost",
+          "elapsed_ms": 24569,
+          "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+          "hands_scene_loaded": true,
+          "map": "shipment",
+          "passed": true,
+          "phase": "LIVE",
+          "player_valid": true,
+          "selected_operator": "mp_chili_iw9_2_1",
+          "weapon": "p23_sn_alpha50"
+        },
+        "hoth": {
+          "actual_operator": "ghost",
+          "elapsed_ms": 29398,
+          "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+          "hands_scene_loaded": true,
+          "map": "hoth",
+          "passed": true,
+          "phase": "LIVE",
+          "player_valid": true,
+          "selected_operator": "mp_chili_iw9_2_1",
+          "weapon": "p23_sn_alpha50"
+        },
+        "tatooine": {
+          "actual_operator": "ghost",
+          "elapsed_ms": 25380,
+          "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+          "hands_scene_loaded": true,
+          "map": "tatooine",
+          "passed": true,
+          "phase": "LIVE",
+          "player_valid": true,
+          "selected_operator": "mp_chili_iw9_2_1",
+          "weapon": "p23_sn_alpha50"
+        },
+        "verdansk": {
+          "actual_operator": "ghost",
+          "elapsed_ms": 36986,
+          "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
+          "hands_scene_loaded": true,
+          "map": "verdansk",
+          "passed": true,
+          "phase": "COUNTDOWN",
+          "player_valid": true,
+          "selected_operator": "mp_chili_iw9_2_1",
+          "weapon": "p23_sn_alpha50"
+        }
+      },
+      "browser_playability_tested_this_update": false,
+      "steam_deck_updated_this_update": false,
+      "saved_choices_preserved": true,
+      "optional_operator_fallback": "A complete bundled player operator is used for a native match when selected optional hands, body, legs or textures are unavailable."
     }
   },
   "limitations": {
@@ -1962,7 +2036,8 @@
     "windows_hoth_release_data_integrity_20261217": "Every encrypted core/frontend part verified by the shipping JavaScript; full plaintext SHA256 and outer-checksum/GCM tamper rejection passed.",
     "windows_verdansk_doors_20261217": "Official Windows release executable, actual aircraft drop and 120 seconds of grounded movement with 100 bots; complete resident source count, original texture pixel restoration and real capsule collision sweeps at eleven previously blocked native doorways. No browser or Steam Deck gameplay testing.",
     "windows_verdansk_release_data_integrity_20261217": "Every encrypted core/frontend part verified by the shipping JavaScript; full plaintext SHA256 and outer-checksum/GCM tamper rejection passed.",
-    "windows_startup_20261217": "Official Windows release executable, saved optional operator and weapon, early skip and complete playback; visible active menu, prepared forest lobby and Hoth selection validated. Optional asset download TLS failure reproduced; no weakening of certificate checks."
+    "windows_startup_20261217": "Official Windows release executable, saved optional operator and weapon, early skip and complete playback; visible active menu, prepared forest lobby and Hoth selection validated. Optional asset download TLS failure reproduced; no weakening of certificate checks.",
+    "windows_match_operator_20261217": "Previous Windows access violation reproduced from the ordinary menu with saved CHILI selection and missing first-person hands. Fixed complete-file readiness, consistent match operator identity and ordinary-menu entry tested on Shipment, Hoth, Mos Eisley and Verdansk."
   },
   "pck_download_encryption": {
     "algorithm": "AES-256-GCM",

@@ -244,3 +244,10 @@ The official Windows release test covers a normal aircraft drop and 120 seconds 
 
 Unavailable optional operator downloads no longer prevent a visible native menu. The prepared bundled preview remains available while saved selections are retained. The selected optional operator retries when entering the lobby. Early skip input is remembered until local menu preparation finishes. Full playback also transitions to the menu. Both paths were checked with the official Windows executable and saved optional selections; Hoth remains visible in map selection.
 
+
+## Windows match loading update - 2026-12-17
+
+2026-12-17 - Windows operator completeness and match crash repair
+
+Native packaging no longer implies that all optional operator files are present. First-person hands, legs, body, head, material data and referenced texture files are checked together. Native match entry uses a complete resident operator; an unavailable saved cosmetic choice is preserved while a bundled operator is used for that match. First-person hands, third-person body and action voice resolve through the same fixed match identity. The previous missing-hands access violation was reproduced through the ordinary menu. Shipment, Hoth, Mos Eisley and Verdansk are tested through menu entry with the saved optional selection. Earlier startup skip fixes and map contents are retained.
+
