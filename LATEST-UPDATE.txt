@@ -1,3 +1,15 @@
+2026-12-17 — Windows Hoth Team Deathmatch
+
+HOTH is available through Local Multiplayer > Private Match > Game Setup > Map. Hovering/focusing HOTH displays its own preview. The map uses original Battlefront II Classic Hoth meshes, texture pixels, native indexed terrain/cutouts, collision data, source steam/snow/mist placements, original Hoth ambient loops and the original Hoth music segment selection. The Verdansk skybox is used as requested. Coalition starts in the snowspeeder hangar; Allegiance starts beside the original AT-AT placements. Original AT-AT idle and vehicle source animation clips are retained. The vehicles are map landmarks, not new driveable Battlefront vehicles.
+
+Faction names now appear above the corresponding Team Deathmatch scoreboard logos. Allegiance remains red. Hoth routes retain distinct native planning layers instead of replacing identically named hubs from different layers. Import handedness and native primitive orientation are corrected; the map and its collisions are resident before play.
+
+The official Windows release test verified map/menu selection, match start, autonomous bot movement and gunfire, native music, ambience and effects. Local Godot adapters implement TDM, AI, rendering, particles and mixing; complete original engine graphs are not ported. Existing Verdansk terrain replacement surfaces and material differences remain unresolved. Frame spikes can still occur and other routes/hardware can differ. Browser/Steam Deck gameplay was not tested.
+
+Private source and public playable-data integrity/privacy checks passed. The pinned Windows executable and Weapons.pck are unchanged.
+
+Earlier release history:
+
 2026-12-16 — Windows full-map building visibility update
 
 
