@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-17",
+  "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 3502077632,
-  "pack_sha256": "fefec2f0860028714867698c5b42803e4a3b8fbd21593185a8e0afc88da1775a",
+  "download_bytes": 5470184248,
+  "pack_sha256": "7d9ea428484f3bf8c99af3ff8472f3e03e52d27e116edb5786f1bf727a5bda20",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "privacy-audited-minimap-vault-canopy-streaming",
+  "revision": "windows-cumulative-source-97f5ab1",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -301,65 +301,19 @@
   "exact_native_material_parity": false,
   "exact_native_movement_constants": false,
   "latest_update": {
-    "date": "2026-12-17",
-    "focus": "Windows match entry with complete player operator resources",
-    "shipping_core_sha256": "fefec2f0860028714867698c5b42803e4a3b8fbd21593185a8e0afc88da1775a",
-    "frontend_sha256": "eb3e69d3aa612c5991456af578b0c90f7a868b1007e7539945f39fa2723bf055",
-    "match_loading": {
-      "shipment": {
-        "actual_operator": "ghost",
-        "elapsed_ms": 24569,
-        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
-        "hands_scene_loaded": true,
-        "map": "shipment",
-        "passed": true,
-        "phase": "LIVE",
-        "player_valid": true,
-        "selected_operator": "mp_chili_iw9_2_1",
-        "weapon": "p23_sn_alpha50"
-      },
-      "hoth": {
-        "actual_operator": "ghost",
-        "elapsed_ms": 29398,
-        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
-        "hands_scene_loaded": true,
-        "map": "hoth",
-        "passed": true,
-        "phase": "LIVE",
-        "player_valid": true,
-        "selected_operator": "mp_chili_iw9_2_1",
-        "weapon": "p23_sn_alpha50"
-      },
-      "tatooine": {
-        "actual_operator": "ghost",
-        "elapsed_ms": 25380,
-        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
-        "hands_scene_loaded": true,
-        "map": "tatooine",
-        "passed": true,
-        "phase": "LIVE",
-        "player_valid": true,
-        "selected_operator": "mp_chili_iw9_2_1",
-        "weapon": "p23_sn_alpha50"
-      },
-      "verdansk": {
-        "actual_operator": "ghost",
-        "elapsed_ms": 36986,
-        "hands_path": "res://assets/operators/ghost/viewhands/original-skinned.glb",
-        "hands_scene_loaded": true,
-        "map": "verdansk",
-        "passed": true,
-        "phase": "COUNTDOWN",
-        "player_valid": true,
-        "selected_operator": "mp_chili_iw9_2_1",
-        "weapon": "p23_sn_alpha50"
-      }
-    },
+    "date": "2026-12-19",
+    "version": "windows-cumulative-97f5ab1",
+    "private_source_commit": "97f5ab1a27593804fb334202b4cfc4cc14a5f888",
+    "shipping_core_sha256": "7d9ea428484f3bf8c99af3ff8472f3e03e52d27e116edb5786f1bf727a5bda20",
+    "frontend_sha256": "c6754b9b4bbee46c14ed9f617cebd5c24853aa3f530b33cecc1a4d02dc9f99ca",
+    "focus": "Publish cumulative Windows gameplay changes and Verdansk terrain-facing/performance fixes to launcher packages",
+    "source_files_applied": 699,
+    "source_gameplay_test": "100 active bots; native walking median35.189ms at1920x1080 low settings; frame spikes remain",
+    "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
-    "steam_deck_updated_this_update": false,
-    "saved_choices_preserved": true,
-    "optional_operator_fallback": "A complete bundled player operator is used for a native match when selected optional hands, body, legs or textures are unavailable.",
-    "private_source_commit": "a597133531de09b812857b7d37dacc0927787791"
+    "bundled_original_operator_sets": 149,
+    "additional_original_operator_files": 2543,
+    "data_commit": "61122e2874aa176bd78e60ea4c9d97beb8da61b2"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -400,7 +354,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 3502076384,
+  "pack_bytes": 5470182296,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1619,6 +1573,20 @@
       "steam_deck_updated_this_update": false,
       "saved_choices_preserved": true,
       "optional_operator_fallback": "A complete bundled player operator is used for a native match when selected optional hands, body, legs or textures are unavailable."
+    },
+    "windows_cumulative_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-cumulative-97f5ab1",
+      "private_source_commit": "97f5ab1a27593804fb334202b4cfc4cc14a5f888",
+      "shipping_core_sha256": "7d9ea428484f3bf8c99af3ff8472f3e03e52d27e116edb5786f1bf727a5bda20",
+      "frontend_sha256": "c6754b9b4bbee46c14ed9f617cebd5c24853aa3f530b33cecc1a4d02dc9f99ca",
+      "focus": "Publish cumulative Windows gameplay changes and Verdansk terrain-facing/performance fixes to launcher packages",
+      "source_files_applied": 699,
+      "source_gameplay_test": "100 active bots; native walking median35.189ms at1920x1080 low settings; frame spikes remain",
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149,
+      "additional_original_operator_files": 2543
     }
   },
   "limitations": {

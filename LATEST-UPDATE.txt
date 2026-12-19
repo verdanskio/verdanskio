@@ -1,3 +1,7 @@
+2026-12-19 - Cumulative Windows launcher update
+
+Publishes 699 changed gameplay scripts/assets since the previous local package. Includes Verdansk resident ground facing correction, bot/loot presentation optimizations and prior Windows gameplay updates. Source commit97f5ab1. Frame spikes remain; this is not a locked60FPS claim.
+
 2026-12-17 - Windows operator completeness and match crash repair
 
 Native packaging no longer implies that all optional operator files are present. First-person hands, legs, body, head, material data and referenced texture files are checked together. Native match entry uses a complete resident operator; an unavailable saved cosmetic choice is preserved while a bundled operator is used for that match. First-person hands, third-person body and action voice resolve through the same fixed match identity. The previous missing-hands access violation was reproduced through the ordinary menu. Shipment, Hoth, Mos Eisley and Verdansk are tested through menu entry with the saved optional selection. Earlier startup skip fixes and map contents are retained.
@@ -8,7 +12,7 @@ Earlier release history:
 Unavailable optional operator downloads no longer prevent a visible native menu. The prepared bundled preview remains available while saved selections are retained. The selected optional operator retries when entering the lobby. Early skip input is remembered until local menu preparation finishes. Full playback also transitions to the menu. Both paths were checked with the official Windows executable and saved optional selections; Hoth remains visible in map selection.
 
 Earlier release history:
-2026-12-17 â€” Windows Verdansk distance visibility and native doorway repair
+2026-12-17 — Windows Verdansk distance visibility and native doorway repair
 
 Original source textures are now resident across 231 BSP tiles and 756 architectural/door chunks before aircraft gameplay. This retains 60,041 source placements, including all 2,798 supported door placements. The distant source albedo layer uses 128px textures; full local material detail remains streamed. Distant geometry is render-only and never supplies simplified collision meshes.
 
@@ -24,7 +28,7 @@ The official Windows release test covers a normal aircraft drop and 120 seconds 
 
 Earlier release history:
 
-2026-12-17 â€” Windows Hoth Team Deathmatch
+2026-12-17 — Windows Hoth Team Deathmatch
 
 HOTH is available through Local Multiplayer > Private Match > Game Setup > Map. Hovering/focusing HOTH displays its own preview. The map uses original Battlefront II Classic Hoth meshes, texture pixels, native indexed terrain/cutouts, collision data, source steam/snow/mist placements, original Hoth ambient loops and the original Hoth music segment selection. The Verdansk skybox is used as requested. Coalition starts in the snowspeeder hangar; Allegiance starts beside the original AT-AT placements. Original AT-AT idle and vehicle source animation clips are retained. The vehicles are map landmarks, not new driveable Battlefront vehicles.
 
@@ -36,7 +40,7 @@ Private source and public playable-data integrity/privacy checks passed. The pin
 
 Earlier release history:
 
-2026-12-16 â€” Windows full-map building visibility update
+2026-12-16 — Windows full-map building visibility update
 
 
 
@@ -66,7 +70,7 @@ Earlier release history:
 
 
 
-2026-12-16 â€” Windows Verdansk visibility and combat update
+2026-12-16 — Windows Verdansk visibility and combat update
 
 Fixed the reproduced black-player lighting problem with LIGHT REFLECTIONS enabled: the probe no longer replaces the environment's diffuse ambient light with a black capture.
 Original world geometry is partitioned into visibility cells without removing source triangles or collisions. Range checks include each part's extent so long nearby walls do not disappear because their centre is far away. Grounded players keep original building detail. Bot navigation now collects nearby original static geometry instead of repeatedly parsing the entire world.
@@ -362,7 +366,7 @@ The browser first loads a smaller frontend package and prepares the real menu, f
 
 Native packaged input, tab navigation and frontend reuse were checked, alongside actual Edge/WebGL2 keyboard input, simulated standard Gamepad API and rendered calling-card checks. Full payload integrity, privacy and shipping browser decryption are checked before publication. Native Steam Deck candidate updated; physical Deck/Linux execution remains unverified. Earlier native material/physics/FX adaptation limits remain documented.
 
-Browser lobby, crate interaction and original intro fixes â€” 11 December 2026
+Browser lobby, crate interaction and original intro fixes — 11 December 2026
 
 The actual browser release now loads the original animated lobby ground and builds imported weapon models. These operations previously lived inside debug-only assertions, which release exports skip. Related image/model/texture-array loading, original terrain headers and source parachute bindings now execute normally as well. The lobby operator appears before optional selected-weapon transfers finish, keeping a bundled weapon visible during the transfer. Removed lobby preview loading/retry labels. Streamed body/head albedos are available to the operator preview cache, covered by a cache-only regression.
 
@@ -372,7 +376,7 @@ Supply-box interaction ignores the box's own collider, checks reachable lid/side
 
 Validated the actual Godot Web/WebGL2 lobby with its ground, operator, selected GOLF36 and no loading text or runtime errors. Additional packaged Windows tests covered affected source assets, terrain parsing, crate interaction, original Gulag playback, intro isolation and menu navigation. Full payload integrity, source parity, physical privacy and shipping browser WebCrypto are checked before publication. Native Linux candidate updated; Steam Deck hardware remains untested. Earlier native material/physics/FX adaptation limits remain documented.
 
-Browser lobby, crate interaction and original intro fixes â€” 11 December 2026
+Browser lobby, crate interaction and original intro fixes — 11 December 2026
 
 The actual browser release now loads the original animated lobby ground and builds imported weapon models. These operations previously lived inside debug-only assertions, which release exports skip. Related image/model/texture-array loading, original terrain headers and source parachute bindings now execute normally as well. The lobby operator appears before optional selected-weapon transfers finish, keeping a bundled weapon visible during the transfer. Removed lobby preview loading/retry labels.
 
@@ -382,7 +386,7 @@ Supply-box interaction ignores the box's own collider, checks reachable lid/side
 
 Validated the actual Godot Web/WebGL2 lobby with its ground, operator, selected GOLF36 and no loading text or runtime errors. Additional packaged Windows tests covered affected source assets, terrain parsing, crate interaction, original Gulag playback, intro isolation and menu navigation. Full payload integrity, source parity, physical privacy and shipping browser WebCrypto are checked before publication. Native Linux candidate updated; Steam Deck hardware remains untested. Earlier native material/physics/FX adaptation limits remain documented.
 
-Startup intro and menu handoff fix â€” 11 December 2026
+Startup intro and menu handoff fix — 11 December 2026
 
 The lightweight frontend is ready before the first visible intro frame. Skipping or finishing the original intro activates that existing menu instead of synchronously constructing the whole frontend. Menu images, video and music load asynchronously. The forest/operator preview is constructed on entering multiplayer, and hidden operator animation/IK work stops. The intro decoder stays paused behind the menu and is released when the frontend closes, avoiding a first-frame destruction stall. Original intro imagery/audio and keyboard, mouse and controller skip remain.
 
@@ -390,7 +394,7 @@ Actual packaged Windows tests (RTX2070Super, Compatibility,1280x720) measured ab
 
 Checked silent prewarm, accidental click-through prevention, lazy settings/co-op/Campaign screens, actual pointer closing the modal Back button, multiplayer tabs, private match, music and parked-intro cleanup. Fixed an existing deferred Campaign focus callback after rapid close. Native Linux candidate updated locally; Steam Deck hardware remains untested. Earlier native material/physics/FX adaptation limits remain documented; this patch does not claim that every earlier request has full native-engine parity.
 
-Cluster Strike, original vehicles and loot fixes â€” 11 December 2026
+Cluster Strike, original vehicles and loot fixes — 11 December 2026
 
 Added rare Cluster Strike loot with the original MW2019 laser and missile models, native laser animation clips, original request/announcer and impact recordings, map icon, wall-aware explosion damage and one-charge targeting. Added orange legendary crates using recovered original textures, legendary rewards and original pickup sound. All authored crate locations can now open.
 
