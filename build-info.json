@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5470320880,
-  "pack_sha256": "1b1546b29370e170e4c1146c0ff338e17e3c240a0aa2d8e5ced2203684f98537",
+  "download_bytes": 5472973804,
+  "pack_sha256": "3027775fcf4fbbd9f824d5187e0ac343d5b6dd96a16baa8075677168d40d695f",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-render-resolution-f2e7cd7",
+  "revision": "windows-gameplay-followups-1f3cbd5",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,17 +302,17 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-19",
-    "version": "windows-render-resolution-f2e7cd7",
-    "private_source_commit": "f2e7cd795f61c7b1419f7924accdbe60d463925b",
-    "shipping_core_sha256": "1b1546b29370e170e4c1146c0ff338e17e3c240a0aa2d8e5ced2203684f98537",
-    "frontend_sha256": "0018758bcacbfe9bc5a3f0ceaf43260df68f67454604569347256665456db4f7",
-    "focus": "Actual pixel render resolution selector in main and pause Graphics settings",
-    "source_files_applied": 5,
-    "source_gameplay_test": "Normal menu and Verdansk saved operator; actual render texture sizes; fullscreen, pause, mouse scale and restart persistence",
+    "version": "windows-gameplay-followups-1f3cbd5",
+    "private_source_commit": "1f3cbd5663ea0e85b5f04947e6f1f4e16422cf5a",
+    "shipping_core_sha256": "3027775fcf4fbbd9f824d5187e0ac343d5b6dd96a16baa8075677168d40d695f",
+    "frontend_sha256": "46a1600e12f87a91d5197f8c9f2bcfc40b6a2a2c2ed6baa0a368ce2c84b48584",
+    "focus": "BR bot defence, procedural Campaign level1, extraction name and Kar98k ADS; pickup, detail and native-hand fixes",
+    "source_files_applied": 29,
+    "source_gameplay_test": "Normal menu and saved original operator; pickup latency, full detail ranges with distant LOD retained, two stone throws, fists sprint, native-obstacle vault, BR gas defence, Campaign4waves, native Kar sight alignment and extraction label layout",
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "a84a649d5d28979fe285517eea367c497b173c7a"
+    "data_commit": "81ae379cece0693565251fe0097fea8c17b3823b"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -353,7 +353,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5470318928,
+  "pack_bytes": 5472971852,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1623,6 +1623,19 @@
       "focus": "Actual pixel render resolution selector in main and pause Graphics settings",
       "source_files_applied": 5,
       "source_gameplay_test": "Normal menu and Verdansk saved operator; actual render texture sizes; fullscreen, pause, mouse scale and restart persistence",
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_gameplay_followups_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-gameplay-followups-1f3cbd5",
+      "private_source_commit": "1f3cbd5663ea0e85b5f04947e6f1f4e16422cf5a",
+      "shipping_core_sha256": "3027775fcf4fbbd9f824d5187e0ac343d5b6dd96a16baa8075677168d40d695f",
+      "frontend_sha256": "46a1600e12f87a91d5197f8c9f2bcfc40b6a2a2c2ed6baa0a368ce2c84b48584",
+      "focus": "BR bot defence, procedural Campaign level1, extraction name and Kar98k ADS; pickup, detail and native-hand fixes",
+      "source_files_applied": 29,
+      "source_gameplay_test": "Normal menu and saved original operator; pickup latency, full detail ranges with distant LOD retained, two stone throws, fists sprint, native-obstacle vault, BR gas defence, Campaign4waves, native Kar sight alignment and extraction label layout",
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
