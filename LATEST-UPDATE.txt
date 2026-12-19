@@ -1,3 +1,7 @@
+2026-12-19 - Crate weapon pickup fix
+
+Firearms prepare before other crate rewards. Reachable ejected guns retain their prepared hand models instead of being evicted by the next box. The replaced weapon world model builds after the incoming gun can render. Original ready animation retained. Source 7997af6.
+
 2026-12-19 - Windows gameplay fixes
 
 BR bots defend against nearby enemies while escaping gas. Campaign level1: Operation Stonebridge, a generated small town and4enemy waves with original synthetic radio dialogue (not exact Price voice). Larger fixed extraction player name, farther Kar98k ADS. Also prepared pickups, working detail ranges retaining far LOD, Gulag stone pose, fists sprint and vault camera. Hospital strip investigation remains open; no speculative geometry removal. Source 1f3cbd5.

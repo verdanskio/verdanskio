@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5472973804,
-  "pack_sha256": "3027775fcf4fbbd9f824d5187e0ac343d5b6dd96a16baa8075677168d40d695f",
+  "download_bytes": 5473114476,
+  "pack_sha256": "cbcca0d1c1b74b9920beb6433f6718f5046a1fca89b28d2f13f5391e5acd6662",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-gameplay-followups-1f3cbd5",
+  "revision": "windows-crate-pickup-7997af6",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,17 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-19",
-    "version": "windows-gameplay-followups-1f3cbd5",
-    "private_source_commit": "1f3cbd5663ea0e85b5f04947e6f1f4e16422cf5a",
-    "shipping_core_sha256": "3027775fcf4fbbd9f824d5187e0ac343d5b6dd96a16baa8075677168d40d695f",
-    "frontend_sha256": "46a1600e12f87a91d5197f8c9f2bcfc40b6a2a2c2ed6baa0a368ce2c84b48584",
-    "focus": "BR bot defence, procedural Campaign level1, extraction name and Kar98k ADS; pickup, detail and native-hand fixes",
-    "source_files_applied": 29,
-    "source_gameplay_test": "Normal menu and saved original operator; pickup latency, full detail ranges with distant LOD retained, two stone throws, fists sprint, native-obstacle vault, BR gas defence, Campaign4waves, native Kar sight alignment and extraction label layout",
+    "version": "windows-crate-pickup-7997af6",
+    "private_source_commit": "7997af636b496e0443075873629110bf1060dbcd",
+    "shipping_core_sha256": "cbcca0d1c1b74b9920beb6433f6718f5046a1fca89b28d2f13f5391e5acd6662",
+    "frontend_sha256": "45e4396077f106790826cf31d3a3949a2d6d1135b13ec205fe112cdc42ac0b9b",
+    "focus": "Prioritize and retain crate firearm views; render incoming gun before building replacement world drop",
+    "source_files_applied": 3,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "81ae379cece0693565251fe0097fea8c17b3823b"
+    "data_commit": "ddc6c4a12febe9eaf89cccf6762decb406566ea3"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -353,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5472971852,
+  "pack_bytes": 5473112524,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1636,6 +1635,18 @@
       "focus": "BR bot defence, procedural Campaign level1, extraction name and Kar98k ADS; pickup, detail and native-hand fixes",
       "source_files_applied": 29,
       "source_gameplay_test": "Normal menu and saved original operator; pickup latency, full detail ranges with distant LOD retained, two stone throws, fists sprint, native-obstacle vault, BR gas defence, Campaign4waves, native Kar sight alignment and extraction label layout",
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_crate_pickup_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-crate-pickup-7997af6",
+      "private_source_commit": "7997af636b496e0443075873629110bf1060dbcd",
+      "shipping_core_sha256": "cbcca0d1c1b74b9920beb6433f6718f5046a1fca89b28d2f13f5391e5acd6662",
+      "frontend_sha256": "45e4396077f106790826cf31d3a3949a2d6d1135b13ec205fe112cdc42ac0b9b",
+      "focus": "Prioritize and retain crate firearm views; render incoming gun before building replacement world drop",
+      "source_files_applied": 3,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
