@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5470209064,
-  "pack_sha256": "c69087987f22b7e18f2edc4e51667b2dac1860dc981d9b540f07054e360e56c2",
+  "download_bytes": 5470231080,
+  "pack_sha256": "f2fe9ad38c90461f41079ea19ffa279eefd1656a5422c336c68788ac88ea1bfb",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-gulag-skip-cells-4cc6a96",
+  "revision": "windows-flashbang-grip-ee7213f",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,18 +302,17 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-19",
-    "version": "windows-gulag-skip-cells-4cc6a96",
-    "private_source_commit": "4cc6a96294c6d28417f950f247022df4ab70af20",
-    "shipping_core_sha256": "c69087987f22b7e18f2edc4e51667b2dac1860dc981d9b540f07054e360e56c2",
-    "frontend_sha256": "22cb1175a7b4e4b29e2e6ce4899855bd5b73e0150842db2c18dac37b5cac950b",
-    "focus": "Gulag movie F skip prompt and random original prison cells facing center",
-    "source_files_applied": 4,
-    "source_gameplay_test": "Normal menu saved operator; F skip reaches WAITING;16floor/capsule checks passed; center-facing dot greater than.999",
+    "version": "windows-flashbang-grip-ee7213f",
+    "private_source_commit": "ee7213fcc81812f5977ab78b643159813c0d1c83",
+    "shipping_core_sha256": "f2fe9ad38c90461f41079ea19ffa279eefd1656a5422c336c68788ac88ea1bfb",
+    "frontend_sha256": "195c3dacc28a8e88aeb2c689605fbfc20c1d0c98822cb86f70107e13bcd6fd41",
+    "focus": "Flashbang left-hand grip corrected outside palm between curled fingers",
+    "source_files_applied": 1,
+    "source_gameplay_test": "Normal menu saved operator; Victus and X12 hold and toss; one inventory decrement per throw",
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "original_gulag_cell_spawns": 16,
-    "data_commit": "9935913d97081ab08090f5578d243cf54c94ae8a"
+    "data_commit": "31c30ff87faaaf89d52c63adc420daa7bb4bbbb5"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -354,7 +353,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5470207112,
+  "pack_bytes": 5470229128,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1601,6 +1600,19 @@
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149,
       "original_gulag_cell_spawns": 16
+    },
+    "windows_flashbang_grip_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-flashbang-grip-ee7213f",
+      "private_source_commit": "ee7213fcc81812f5977ab78b643159813c0d1c83",
+      "shipping_core_sha256": "f2fe9ad38c90461f41079ea19ffa279eefd1656a5422c336c68788ac88ea1bfb",
+      "frontend_sha256": "195c3dacc28a8e88aeb2c689605fbfc20c1d0c98822cb86f70107e13bcd6fd41",
+      "focus": "Flashbang left-hand grip corrected outside palm between curled fingers",
+      "source_files_applied": 1,
+      "source_gameplay_test": "Normal menu saved operator; Victus and X12 hold and toss; one inventory decrement per throw",
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
     }
   },
   "limitations": {

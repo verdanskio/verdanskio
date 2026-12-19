@@ -1,3 +1,7 @@
+2026-12-19 - Flashbang left-hand grip
+
+Held flashbang sits outside the palm between the curled fingers. Original operator hands, weapon pose, animations and throw timing retained. Source ee7213f.
+
 2026-12-19 - Gulag movie skip and original prison cells
 
 F or controller A skips the Gulag entry movie to a safely loaded waiting cell. Sixteen original prison spawn positions are randomized, floor/capsule checked and face the arena center. All149 bundled original operators from the previous package are retained. Source commit4cc6a96.
