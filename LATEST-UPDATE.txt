@@ -1,3 +1,7 @@
+2026-12-19 - Classic Battle Royale contracts
+
+Bounty, Scavenger, Recon, Most Wanted and Supply Run added to Verdansk and Rebirth with original MW2019 tablet models, icons and contract audio. Offline rules and HUD layout are reconstructed. Solo survival is supported; complete Buy Station inventory, squad revival and native Recon flare particles remain unported. Source f37b250.
+
 2026-12-19 - Crate weapon pickup fix
 
 Firearms prepare before other crate rewards. Reachable ejected guns retain their prepared hand models instead of being evicted by the next box. The replaced weapon world model builds after the incoming gun can render. Original ready animation retained. Source 7997af6.

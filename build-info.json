@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5473114476,
-  "pack_sha256": "cbcca0d1c1b74b9920beb6433f6718f5046a1fca89b28d2f13f5391e5acd6662",
+  "download_bytes": 5528548328,
+  "pack_sha256": "faad51e0dc8454b884bf4ff4cff648338c145fa236d4261edd6a83e17840e6be",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-crate-pickup-7997af6",
+  "revision": "windows-contracts-f37b250",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-19",
-    "version": "windows-crate-pickup-7997af6",
-    "private_source_commit": "7997af636b496e0443075873629110bf1060dbcd",
-    "shipping_core_sha256": "cbcca0d1c1b74b9920beb6433f6718f5046a1fca89b28d2f13f5391e5acd6662",
-    "frontend_sha256": "45e4396077f106790826cf31d3a3949a2d6d1135b13ec205fe112cdc42ac0b9b",
-    "focus": "Prioritize and retain crate firearm views; render incoming gun before building replacement world drop",
-    "source_files_applied": 3,
+    "version": "windows-contracts-f37b250",
+    "private_source_commit": "f37b2504be827528509df38981deea03e8ba3720",
+    "shipping_core_sha256": "faad51e0dc8454b884bf4ff4cff648338c145fa236d4261edd6a83e17840e6be",
+    "frontend_sha256": "e1728b1080cbea8caf5ab67c158003bea43fd7ec73533bcc8df474bb5f80cf1b",
+    "focus": "Five offline BR contracts with original MW2019 models, HUD art and audio; native rule parity remains incomplete",
+    "source_files_applied": 16,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "ddc6c4a12febe9eaf89cccf6762decb406566ea3"
+    "data_commit": "bf9efab8b76924a06f66293eb81a4c6c3b0e7a00"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5473112524,
+  "pack_bytes": 5528546360,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1647,6 +1647,18 @@
       "frontend_sha256": "45e4396077f106790826cf31d3a3949a2d6d1135b13ec205fe112cdc42ac0b9b",
       "focus": "Prioritize and retain crate firearm views; render incoming gun before building replacement world drop",
       "source_files_applied": 3,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_contracts_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-contracts-f37b250",
+      "private_source_commit": "f37b2504be827528509df38981deea03e8ba3720",
+      "shipping_core_sha256": "faad51e0dc8454b884bf4ff4cff648338c145fa236d4261edd6a83e17840e6be",
+      "frontend_sha256": "e1728b1080cbea8caf5ab67c158003bea43fd7ec73533bcc8df474bb5f80cf1b",
+      "focus": "Five offline BR contracts with original MW2019 models, HUD art and audio; native rule parity remains incomplete",
+      "source_files_applied": 16,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
