@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5470184248,
-  "pack_sha256": "7d9ea428484f3bf8c99af3ff8472f3e03e52d27e116edb5786f1bf727a5bda20",
+  "download_bytes": 5470209064,
+  "pack_sha256": "c69087987f22b7e18f2edc4e51667b2dac1860dc981d9b540f07054e360e56c2",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-cumulative-source-97f5ab1",
+  "revision": "windows-gulag-skip-cells-4cc6a96",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,18 +302,18 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-19",
-    "version": "windows-cumulative-97f5ab1",
-    "private_source_commit": "97f5ab1a27593804fb334202b4cfc4cc14a5f888",
-    "shipping_core_sha256": "7d9ea428484f3bf8c99af3ff8472f3e03e52d27e116edb5786f1bf727a5bda20",
-    "frontend_sha256": "c6754b9b4bbee46c14ed9f617cebd5c24853aa3f530b33cecc1a4d02dc9f99ca",
-    "focus": "Publish cumulative Windows gameplay changes and Verdansk terrain-facing/performance fixes to launcher packages",
-    "source_files_applied": 699,
-    "source_gameplay_test": "100 active bots; native walking median35.189ms at1920x1080 low settings; frame spikes remain",
+    "version": "windows-gulag-skip-cells-4cc6a96",
+    "private_source_commit": "4cc6a96294c6d28417f950f247022df4ab70af20",
+    "shipping_core_sha256": "c69087987f22b7e18f2edc4e51667b2dac1860dc981d9b540f07054e360e56c2",
+    "frontend_sha256": "22cb1175a7b4e4b29e2e6ce4899855bd5b73e0150842db2c18dac37b5cac950b",
+    "focus": "Gulag movie F skip prompt and random original prison cells facing center",
+    "source_files_applied": 4,
+    "source_gameplay_test": "Normal menu saved operator; F skip reaches WAITING;16floor/capsule checks passed; center-facing dot greater than.999",
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "additional_original_operator_files": 2543,
-    "data_commit": "61122e2874aa176bd78e60ea4c9d97beb8da61b2"
+    "original_gulag_cell_spawns": 16,
+    "data_commit": "9935913d97081ab08090f5578d243cf54c94ae8a"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -354,7 +354,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5470182296,
+  "pack_bytes": 5470207112,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1587,6 +1587,20 @@
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149,
       "additional_original_operator_files": 2543
+    },
+    "windows_gulag_skip_cells_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-gulag-skip-cells-4cc6a96",
+      "private_source_commit": "4cc6a96294c6d28417f950f247022df4ab70af20",
+      "shipping_core_sha256": "c69087987f22b7e18f2edc4e51667b2dac1860dc981d9b540f07054e360e56c2",
+      "frontend_sha256": "22cb1175a7b4e4b29e2e6ce4899855bd5b73e0150842db2c18dac37b5cac950b",
+      "focus": "Gulag movie F skip prompt and random original prison cells facing center",
+      "source_files_applied": 4,
+      "source_gameplay_test": "Normal menu saved operator; F skip reaches WAITING;16floor/capsule checks passed; center-facing dot greater than.999",
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149,
+      "original_gulag_cell_spawns": 16
     }
   },
   "limitations": {
