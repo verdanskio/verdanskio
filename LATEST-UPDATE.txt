@@ -1,3 +1,7 @@
+2026-12-19 - Render resolution settings
+
+Graphics options now include a saved render resolution selector in the main menu and pause menu. Lower resolutions allocate a smaller actual pixel buffer and scale it to the window. Native restores normal output; mouse aiming retains its Native sensitivity. Source f2e7cd7.
+
 2026-12-19 - Flashbang left-hand grip
 
 Held flashbang sits outside the palm between the curled fingers. Original operator hands, weapon pose, animations and throw timing retained. Source ee7213f.

@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-19",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5470231080,
-  "pack_sha256": "f2fe9ad38c90461f41079ea19ffa279eefd1656a5422c336c68788ac88ea1bfb",
+  "download_bytes": 5470320880,
+  "pack_sha256": "1b1546b29370e170e4c1146c0ff338e17e3c240a0aa2d8e5ced2203684f98537",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-flashbang-grip-ee7213f",
+  "revision": "windows-render-resolution-f2e7cd7",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,17 +302,17 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-19",
-    "version": "windows-flashbang-grip-ee7213f",
-    "private_source_commit": "ee7213fcc81812f5977ab78b643159813c0d1c83",
-    "shipping_core_sha256": "f2fe9ad38c90461f41079ea19ffa279eefd1656a5422c336c68788ac88ea1bfb",
-    "frontend_sha256": "195c3dacc28a8e88aeb2c689605fbfc20c1d0c98822cb86f70107e13bcd6fd41",
-    "focus": "Flashbang left-hand grip corrected outside palm between curled fingers",
-    "source_files_applied": 1,
-    "source_gameplay_test": "Normal menu saved operator; Victus and X12 hold and toss; one inventory decrement per throw",
+    "version": "windows-render-resolution-f2e7cd7",
+    "private_source_commit": "f2e7cd795f61c7b1419f7924accdbe60d463925b",
+    "shipping_core_sha256": "1b1546b29370e170e4c1146c0ff338e17e3c240a0aa2d8e5ced2203684f98537",
+    "frontend_sha256": "0018758bcacbfe9bc5a3f0ceaf43260df68f67454604569347256665456db4f7",
+    "focus": "Actual pixel render resolution selector in main and pause Graphics settings",
+    "source_files_applied": 5,
+    "source_gameplay_test": "Normal menu and Verdansk saved operator; actual render texture sizes; fullscreen, pause, mouse scale and restart persistence",
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "31c30ff87faaaf89d52c63adc420daa7bb4bbbb5"
+    "data_commit": "a84a649d5d28979fe285517eea367c497b173c7a"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -353,7 +353,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5470229128,
+  "pack_bytes": 5470318928,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1610,6 +1610,19 @@
       "focus": "Flashbang left-hand grip corrected outside palm between curled fingers",
       "source_files_applied": 1,
       "source_gameplay_test": "Normal menu saved operator; Victus and X12 hold and toss; one inventory decrement per throw",
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_render_resolution_20261219": {
+      "date": "2026-12-19",
+      "version": "windows-render-resolution-f2e7cd7",
+      "private_source_commit": "f2e7cd795f61c7b1419f7924accdbe60d463925b",
+      "shipping_core_sha256": "1b1546b29370e170e4c1146c0ff338e17e3c240a0aa2d8e5ced2203684f98537",
+      "frontend_sha256": "0018758bcacbfe9bc5a3f0ceaf43260df68f67454604569347256665456db4f7",
+      "focus": "Actual pixel render resolution selector in main and pause Graphics settings",
+      "source_files_applied": 5,
+      "source_gameplay_test": "Normal menu and Verdansk saved operator; actual render texture sizes; fullscreen, pause, mouse scale and restart persistence",
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
