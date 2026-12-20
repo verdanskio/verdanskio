@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-20",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5554027744,
-  "pack_sha256": "59f778f1df8df5aa4b7610cdade11932867b8bdacf45026009e1de8a73e9702c",
+  "download_bytes": 5557556772,
+  "pack_sha256": "e54b59c0c6179cef7cdf8d8c2d1e69fb7adb56d54a5a4595fac2305436e272f0",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-buy-stations-d3ac0ad",
+  "revision": "windows-native-shop-97ba19f",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-20",
-    "version": "windows-buy-stations-d3ac0ad",
-    "private_source_commit": "d3ac0ad38fd92ce6a20d3f7513516d6a7e70d6a3",
-    "shipping_core_sha256": "59f778f1df8df5aa4b7610cdade11932867b8bdacf45026009e1de8a73e9702c",
-    "frontend_sha256": "9ae755b7b218294c8f0b7057997b7a170ceded0fe4e8e3462710fdab169482e0",
-    "focus": "Buy Stations with four supported purchases, original rig/animations/icons and prices; live Spectate fix; bounded navigation geometry copy and cheaper route searches. Full native shop parity and broad FPS improvements remain incomplete",
-    "source_files_applied": 16,
+    "version": "windows-native-shop-97ba19f",
+    "private_source_commit": "97ba19f54d07599e974dff3f8b1b2ae76b86ba43",
+    "shipping_core_sha256": "e54b59c0c6179cef7cdf8d8c2d1e69fb7adb56d54a5a4595fac2305436e272f0",
+    "frontend_sha256": "cd97599cad1546a7675441677d565fcdb8d5242a52f6a3e988e7f0bc5abeaa46",
+    "focus": "Original solo shop layout/fonts/state flow and verified kiosk audio; source-backed buyback launch/FX/sound sequence; opaque-only shader specialization. Full native renderer parity and severe frame spikes remain incomplete",
+    "source_files_applied": 11,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "cfd651a4a8b21aa6ea01ead1c97c4616fa5146f7"
+    "data_commit": "555262fdff947082da7a9d5a2753601b729a8e7b"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5554025760,
+  "pack_bytes": 5557554788,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1671,6 +1671,18 @@
       "frontend_sha256": "9ae755b7b218294c8f0b7057997b7a170ceded0fe4e8e3462710fdab169482e0",
       "focus": "Buy Stations with four supported purchases, original rig/animations/icons and prices; live Spectate fix; bounded navigation geometry copy and cheaper route searches. Full native shop parity and broad FPS improvements remain incomplete",
       "source_files_applied": 16,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_native_shop_20261220": {
+      "date": "2026-12-20",
+      "version": "windows-native-shop-97ba19f",
+      "private_source_commit": "97ba19f54d07599e974dff3f8b1b2ae76b86ba43",
+      "shipping_core_sha256": "e54b59c0c6179cef7cdf8d8c2d1e69fb7adb56d54a5a4595fac2305436e272f0",
+      "frontend_sha256": "cd97599cad1546a7675441677d565fcdb8d5242a52f6a3e988e7f0bc5abeaa46",
+      "focus": "Original solo shop layout/fonts/state flow and verified kiosk audio; source-backed buyback launch/FX/sound sequence; opaque-only shader specialization. Full native renderer parity and severe frame spikes remain incomplete",
+      "source_files_applied": 11,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149

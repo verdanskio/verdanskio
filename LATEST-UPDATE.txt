@@ -1,3 +1,7 @@
+2026-12-20 - Native shop interface, specific audio and buyback sequence
+
+Original classic solo shop geometry/fonts/colors/focus/confirmation/error flow restored, with verified original kiosk open/close/purchase/popup sound aliases and PCM. Native buyback launch constants, ScriptableFX/audio states and particle data integrated; solo still has no squad buyback. Opaque-only world shader costs less render time with original geometry/collision/detail distances retained. Remaining material/UI rendering adaptations and severe frame spikes are not declared fixed. Larger batches and alternative renderer experiments were not adopted. Source 97ba19f.
+
 2026-12-20 - Buy Stations, Spectate and BR navigation CPU work
 
 Buy Stations in Verdansk and Rebirth: plates, gas mask, cluster strike and loadout drop. Original kiosk rig/animations, item icons and purchase-table prices; reconstructed menu/placement/collider. Other catalog items and squad redeployment remain unavailable. Spectate now works when the original killer has died. Bot route searches are cheaper and navigation geometry copying is spread over frames. Remaining frame spikes and roughly 41 FPS walking in the measured 100-bot test are not fully resolved. Original flare imagery and source curves are adapted for Recon. Source d3ac0ad.
