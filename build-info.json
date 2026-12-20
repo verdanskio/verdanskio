@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-19",
+  "build_date": "2026-12-20",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5528548328,
-  "pack_sha256": "faad51e0dc8454b884bf4ff4cff648338c145fa236d4261edd6a83e17840e6be",
+  "download_bytes": 5554027744,
+  "pack_sha256": "59f778f1df8df5aa4b7610cdade11932867b8bdacf45026009e1de8a73e9702c",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-contracts-f37b250",
+  "revision": "windows-buy-stations-d3ac0ad",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -301,17 +301,17 @@
   "exact_native_material_parity": false,
   "exact_native_movement_constants": false,
   "latest_update": {
-    "date": "2026-12-19",
-    "version": "windows-contracts-f37b250",
-    "private_source_commit": "f37b2504be827528509df38981deea03e8ba3720",
-    "shipping_core_sha256": "faad51e0dc8454b884bf4ff4cff648338c145fa236d4261edd6a83e17840e6be",
-    "frontend_sha256": "e1728b1080cbea8caf5ab67c158003bea43fd7ec73533bcc8df474bb5f80cf1b",
-    "focus": "Five offline BR contracts with original MW2019 models, HUD art and audio; native rule parity remains incomplete",
+    "date": "2026-12-20",
+    "version": "windows-buy-stations-d3ac0ad",
+    "private_source_commit": "d3ac0ad38fd92ce6a20d3f7513516d6a7e70d6a3",
+    "shipping_core_sha256": "59f778f1df8df5aa4b7610cdade11932867b8bdacf45026009e1de8a73e9702c",
+    "frontend_sha256": "9ae755b7b218294c8f0b7057997b7a170ceded0fe4e8e3462710fdab169482e0",
+    "focus": "Buy Stations with four supported purchases, original rig/animations/icons and prices; live Spectate fix; bounded navigation geometry copy and cheaper route searches. Full native shop parity and broad FPS improvements remain incomplete",
     "source_files_applied": 16,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "bf9efab8b76924a06f66293eb81a4c6c3b0e7a00"
+    "data_commit": "cfd651a4a8b21aa6ea01ead1c97c4616fa5146f7"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5528546360,
+  "pack_bytes": 5554025760,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1658,6 +1658,18 @@
       "shipping_core_sha256": "faad51e0dc8454b884bf4ff4cff648338c145fa236d4261edd6a83e17840e6be",
       "frontend_sha256": "e1728b1080cbea8caf5ab67c158003bea43fd7ec73533bcc8df474bb5f80cf1b",
       "focus": "Five offline BR contracts with original MW2019 models, HUD art and audio; native rule parity remains incomplete",
+      "source_files_applied": 16,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_buy_stations_20261220": {
+      "date": "2026-12-20",
+      "version": "windows-buy-stations-d3ac0ad",
+      "private_source_commit": "d3ac0ad38fd92ce6a20d3f7513516d6a7e70d6a3",
+      "shipping_core_sha256": "59f778f1df8df5aa4b7610cdade11932867b8bdacf45026009e1de8a73e9702c",
+      "frontend_sha256": "9ae755b7b218294c8f0b7057997b7a170ceded0fe4e8e3462710fdab169482e0",
+      "focus": "Buy Stations with four supported purchases, original rig/animations/icons and prices; live Spectate fix; bounded navigation geometry copy and cheaper route searches. Full native shop parity and broad FPS improvements remain incomplete",
       "source_files_applied": 16,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,

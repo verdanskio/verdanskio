@@ -1,3 +1,7 @@
+2026-12-20 - Buy Stations, Spectate and BR navigation CPU work
+
+Buy Stations in Verdansk and Rebirth: plates, gas mask, cluster strike and loadout drop. Original kiosk rig/animations, item icons and purchase-table prices; reconstructed menu/placement/collider. Other catalog items and squad redeployment remain unavailable. Spectate now works when the original killer has died. Bot route searches are cheaper and navigation geometry copying is spread over frames. Remaining frame spikes and roughly 41 FPS walking in the measured 100-bot test are not fully resolved. Original flare imagery and source curves are adapted for Recon. Source d3ac0ad.
+
 2026-12-19 - Classic Battle Royale contracts
 
 Bounty, Scavenger, Recon, Most Wanted and Supply Run added to Verdansk and Rebirth with original MW2019 tablet models, icons and contract audio. Offline rules and HUD layout are reconstructed. Solo survival is supported; complete Buy Station inventory, squad revival and native Recon flare particles remain unported. Source f37b250.
