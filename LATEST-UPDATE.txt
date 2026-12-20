@@ -1,3 +1,7 @@
+2026-12-20 - Windows memory cleanup and gameplay fixes
+
+Unused weapon artwork tasks and images now expire, with bounded background work, paused cleanup and shutdown draining. Contextual object pings, firestation ladder continuity, brief bot-shot radar contacts, asynchronous crate artwork, subtle clouds, larger occasional cash drops and bot wallets are included. Three normal-menu Verdansk cycles with two bots released old maps; high loading memory, five shutdown RefCounted warnings and severe frame spikes remain unresolved. Desktop play.bat still starts the source project directly. Source b47f91c.
+
 2026-12-20 - Native shop interface, specific audio and buyback sequence
 
 Original classic solo shop geometry/fonts/colors/focus/confirmation/error flow restored, with verified original kiosk open/close/purchase/popup sound aliases and PCM. Native buyback launch constants, ScriptableFX/audio states and particle data integrated; solo still has no squad buyback. Opaque-only world shader costs less render time with original geometry/collision/detail distances retained. Remaining material/UI rendering adaptations and severe frame spikes are not declared fixed. Larger batches and alternative renderer experiments were not adopted. Source 97ba19f.
