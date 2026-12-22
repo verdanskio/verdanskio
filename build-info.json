@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-20",
+  "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5557748840,
-  "pack_sha256": "f78c2844feda23884084abc8727c7c8c5af749256be0b511fcd482a20e229748",
+  "download_bytes": 5737232160,
+  "pack_sha256": "e1ab3d8d87c12156143d352f675345c1c0e2851ae68e25535f1faa11ec0304ca",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-memory-cleanup-b47f91c",
+  "revision": "windows-verdansk-ascenders-aea601c",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -301,17 +301,17 @@
   "exact_native_material_parity": false,
   "exact_native_movement_constants": false,
   "latest_update": {
-    "date": "2026-12-20",
-    "version": "windows-memory-cleanup-b47f91c",
-    "private_source_commit": "b47f91ceee1e8e8165962348b5f79647b10c8303",
-    "shipping_core_sha256": "f78c2844feda23884084abc8727c7c8c5af749256be0b511fcd482a20e229748",
-    "frontend_sha256": "838e238929927b39b6b2bfdeba557741c54d5810e555074a78aa34ef8f641998",
-    "focus": "Bounded unused weapon-art tasks with paused and shutdown cleanup; contextual pings, ladder continuity, shot radar, crate UI prewarming, clouds and cash drops. Three Verdansk cycles tested with two bots; loading footprint, five RefCounted exit warnings and frame spikes remain unresolved",
-    "source_files_applied": 17,
+    "date": "2026-12-23",
+    "version": "windows-verdansk-ascenders-aea601c",
+    "private_source_commit": "aea601c744e0cd8e995d66018226ecbb0bf38831",
+    "shipping_core_sha256": "e1ab3d8d87c12156143d352f675345c1c0e2851ae68e25535f1faa11ec0304ca",
+    "frontend_sha256": "d7bc87b2ed5ddba5aa7a23c2bf4c066949f8d2e3f11df2d14fa3383caba79354",
+    "focus": "Redesigned options menu, Verdansk streaming and distant detail improvements, indoor ascenders, resolution-aware HUD, larger minimap icons, gas mask, shotgun reloads and 200 ms vehicle horn cooldown. Frame spikes can still occur.",
+    "source_files_applied": 33,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "bbc528d69a22c681e95ae18917be86dc8322bd87"
+    "data_commit": "a68df835d04d1137ed75c066322e10708f33b15a"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5557746856,
+  "pack_bytes": 5737230112,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1695,6 +1695,18 @@
       "frontend_sha256": "838e238929927b39b6b2bfdeba557741c54d5810e555074a78aa34ef8f641998",
       "focus": "Bounded unused weapon-art tasks with paused and shutdown cleanup; contextual pings, ladder continuity, shot radar, crate UI prewarming, clouds and cash drops. Three Verdansk cycles tested with two bots; loading footprint, five RefCounted exit warnings and frame spikes remain unresolved",
       "source_files_applied": 17,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_verdansk_ascenders_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-verdansk-ascenders-aea601c",
+      "private_source_commit": "aea601c744e0cd8e995d66018226ecbb0bf38831",
+      "shipping_core_sha256": "e1ab3d8d87c12156143d352f675345c1c0e2851ae68e25535f1faa11ec0304ca",
+      "frontend_sha256": "d7bc87b2ed5ddba5aa7a23c2bf4c066949f8d2e3f11df2d14fa3383caba79354",
+      "focus": "Redesigned options menu, Verdansk streaming and distant detail improvements, indoor ascenders, resolution-aware HUD, larger minimap icons, gas mask, shotgun reloads and 200 ms vehicle horn cooldown. Frame spikes can still occur.",
+      "source_files_applied": 33,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
