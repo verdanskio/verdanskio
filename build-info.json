@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 6190466668,
-  "pack_sha256": "48385821db92db503d7d25fe014cbfeae532fb1b2e51cfcac36743879032fb51",
+  "download_bytes": 6681947632,
+  "pack_sha256": "559faa375ce111859b5e7cc5542c2509fff7379a63da2b1f0e3a1acf16e76a3e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-caldera-9ded399",
+  "revision": "windows-caldera-0b07730",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-caldera-9ded399",
-    "private_source_commit": "9ded3997f2652b3028017e1f195e16c254aedb75",
-    "shipping_core_sha256": "48385821db92db503d7d25fe014cbfeae532fb1b2e51cfcac36743879032fb51",
-    "frontend_sha256": "02ded77fd0b460996ceceed9990f72a6f11e8c2022ddb64bc886d74a5a66ce24",
-    "focus": "Caldera Battle Royale with HD terrain, Peak bunker passages, vegetation, shallow water and splash effects.",
-    "source_files_applied": 162,
+    "version": "windows-caldera-0b07730",
+    "private_source_commit": "0b0773089dcdd3871d5e554dc1d8d3e9d12b2d06",
+    "shipping_core_sha256": "559faa375ce111859b5e7cc5542c2509fff7379a63da2b1f0e3a1acf16e76a3e",
+    "frontend_sha256": "39e5559dd936b0af3abe48a5163a9939983169b20502114c25fa57552a41af58",
+    "focus": "Caldera waterfalls, riverbank vegetation, rocks, bridges, ladders and earlier building detail loading. Updated tactical map marker and Kar98k scope and camo.",
+    "source_files_applied": 38,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "430435cd15d1be4711797dc2a379687b48d7e621"
+    "data_commit": "5ce80d98dacc854a3c3a7e2d32caaad36d9984a4"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 6190464460,
+  "pack_bytes": 6681945248,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1779,6 +1779,18 @@
       "frontend_sha256": "02ded77fd0b460996ceceed9990f72a6f11e8c2022ddb64bc886d74a5a66ce24",
       "focus": "Caldera Battle Royale with HD terrain, Peak bunker passages, vegetation, shallow water and splash effects.",
       "source_files_applied": 162,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_caldera_nature_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-caldera-0b07730",
+      "private_source_commit": "0b0773089dcdd3871d5e554dc1d8d3e9d12b2d06",
+      "shipping_core_sha256": "559faa375ce111859b5e7cc5542c2509fff7379a63da2b1f0e3a1acf16e76a3e",
+      "frontend_sha256": "39e5559dd936b0af3abe48a5163a9939983169b20502114c25fa57552a41af58",
+      "focus": "Caldera waterfalls, riverbank vegetation, rocks, bridges, ladders and earlier building detail loading. Updated tactical map marker and Kar98k scope and camo.",
+      "source_files_applied": 38,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149

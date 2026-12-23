@@ -1,3 +1,3 @@
 2026-12-23 - Verdanskio Windows update
 
-Caldera Battle Royale with HD terrain, Peak bunker passages, vegetation, shallow water and splash effects.
+Caldera waterfalls, riverbank vegetation, rocks, bridges, ladders and earlier building detail loading. Updated tactical map marker and Kar98k scope and camo.
