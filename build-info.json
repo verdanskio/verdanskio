@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5737232160,
-  "pack_sha256": "e1ab3d8d87c12156143d352f675345c1c0e2851ae68e25535f1faa11ec0304ca",
+  "download_bytes": 5737409596,
+  "pack_sha256": "32e647095d9ad591d00c96f3ba64cadc26c93354078642adc3aaab836e866c92",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-verdansk-ascenders-aea601c",
+  "revision": "windows-hud-bots-06f131c",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-verdansk-ascenders-aea601c",
-    "private_source_commit": "aea601c744e0cd8e995d66018226ecbb0bf38831",
-    "shipping_core_sha256": "e1ab3d8d87c12156143d352f675345c1c0e2851ae68e25535f1faa11ec0304ca",
-    "frontend_sha256": "d7bc87b2ed5ddba5aa7a23c2bf4c066949f8d2e3f11df2d14fa3383caba79354",
-    "focus": "Redesigned options menu, Verdansk streaming and distant detail improvements, indoor ascenders, resolution-aware HUD, larger minimap icons, gas mask, shotgun reloads and 200 ms vehicle horn cooldown. Frame spikes can still occur.",
-    "source_files_applied": 33,
+    "version": "windows-hud-bots-06f131c",
+    "private_source_commit": "06f131c3c77c72705cd6597142d6fde402ffa62f",
+    "shipping_core_sha256": "32e647095d9ad591d00c96f3ba64cadc26c93354078642adc3aaab836e866c92",
+    "frontend_sha256": "bd4bdbddd58c7377673c0fe101055134c79f3e83bd4fcb329a390e87af3b8510",
+    "focus": "Updated map icons, object pings, crosshair and menu news. Added Team Deathmatch bot difficulty options and adjusted Battle Royale bot behavior, weapon recoil and reload audio.",
+    "source_files_applied": 20,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "a68df835d04d1137ed75c066322e10708f33b15a"
+    "data_commit": "05bcdfa66e2345e5d74ee0844c6e9366cb75114a"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5737230112,
+  "pack_bytes": 5737407548,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1707,6 +1707,18 @@
       "frontend_sha256": "d7bc87b2ed5ddba5aa7a23c2bf4c066949f8d2e3f11df2d14fa3383caba79354",
       "focus": "Redesigned options menu, Verdansk streaming and distant detail improvements, indoor ascenders, resolution-aware HUD, larger minimap icons, gas mask, shotgun reloads and 200 ms vehicle horn cooldown. Frame spikes can still occur.",
       "source_files_applied": 33,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_hud_bots_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-hud-bots-06f131c",
+      "private_source_commit": "06f131c3c77c72705cd6597142d6fde402ffa62f",
+      "shipping_core_sha256": "32e647095d9ad591d00c96f3ba64cadc26c93354078642adc3aaab836e866c92",
+      "frontend_sha256": "bd4bdbddd58c7377673c0fe101055134c79f3e83bd4fcb329a390e87af3b8510",
+      "focus": "Updated map icons, object pings, crosshair and menu news. Added Team Deathmatch bot difficulty options and adjusted Battle Royale bot behavior, weapon recoil and reload audio.",
+      "source_files_applied": 20,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
