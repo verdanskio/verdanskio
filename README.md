@@ -1,10 +1,47 @@
-# Verdanskio browser prototype
+# Verdanskio — Pure Nostalgia
 
-Unofficial Godot prototype using the existing reconstructed gameplay and recovered local assets. This is not the original Android engine and is not affiliated with Activision.
+**[Download the Windows launcher](https://github.com/verdanskio/verdanskio/releases/latest/download/VerdanskioLauncher.exe)** · [All releases](https://github.com/verdanskio/verdanskio/releases/) · [Play in your browser](https://verdanskio.github.io/verdanskio/)
 
-This public repository distributes playable browser builds. Editable project source is maintained separately in a private repository. Browsers necessarily download the client data needed to play.
+Drop back into Verdansk, fight for the last safe zone on Rebirth Island, or set up a quick Team Deathmatch on Shipment. Verdanskio is a free, fan-made first-person shooter inspired by the original Warzone and Modern Warfare (2019). Play locally against bots without an Activision account or a matchmaking queue.
 
-Open the GitHub Pages website and choose a username and click **Enter Verdansk**. The complete asset download is large; use a recent desktop Chromium/Firefox browser with WebGL 2 and hardware acceleration. First loading can take several minutes. Keep the tab open while loading.
+## 🎮 Choose your map
+
+| Mode | Map | What to expect |
+| --- | --- | --- |
+| Battle Royale | **Verdansk** | Pick a landing spot, hunt for supplies and take on up to 100 bots across the city and countryside. |
+| Battle Royale | **Rebirth Island** | A smaller island with short rotations and frequent close-range fights. |
+| Team Deathmatch | **Shipment** | Tight container lanes and fast respawns. |
+| Team Deathmatch | **Mos Eisley** | Flank the other team through desert streets and alleyways. |
+| Team Deathmatch | **Hoth** | Cross snowy trenches and fight for control of the hangars. |
+
+## ⚡ Why play Verdanskio?
+
+If you miss the MW2019 era, Verdanskio puts classic Battle Royale maps and custom Team Deathmatch arenas in one place. You can play on your own schedule and choose how crowded each match gets.
+
+- **Free to play.** No purchase of Modern Warfare (2019) or separate Warzone installation required.
+- **Local matches.** Choose your bot count, set Team Deathmatch score and time limits, and start when you're ready.
+- **Classic Battle Royale mechanics.** Open supply boxes, complete contracts, spend cash at Buy Stations and fight for a second chance in the Gulag on Verdansk.
+- **Loadout variety.** Choose from over 80 weapons and more than 140 operator variants. Get around by ground vehicle or helicopter.
+- **Custom maps.** Take a break from Shipment with a match on Mos Eisley or Hoth.
+
+## 🖥️ Windows — Recommended
+
+[**Download VerdanskioLauncher.exe**](https://github.com/verdanskio/verdanskio/releases/latest/download/VerdanskioLauncher.exe)
+
+Open the launcher, choose your game folder and let it download the game files. Use the launcher to keep your installation up to date. You can also find the latest version on the [GitHub Releases page](https://github.com/verdanskio/verdanskio/releases/).
+
+## 🌐 Browser — Experimental
+
+[**Play Verdanskio in your browser**](https://verdanskio.github.io/verdanskio/)
+
+> [!WARNING]
+> Development focuses on Windows. The browser version may be incompatible with recent updates. Some features may be missing, performance may vary, and the game may fail to load. For the best experience, use the Windows launcher.
+
+Use a recent desktop browser with WebGL 2 and hardware acceleration enabled. Choose a username and click **Enter Verdansk**. The first download can take several minutes. Keep the tab open while the game loads.
+
+---
+
+*Verdanskio is an unofficial fan project built with Godot. It is not affiliated with or endorsed by Activision or Infinity Ward. This repository distributes playable builds. The editable project source is maintained separately.*
 
 ## Controls
 
@@ -17,6 +54,9 @@ Open the GitHub Pages website and choose a username and click **Enter Verdansk**
 - Escape: pause/settings; V: weapon melee; T: third person and K: noclip require `sv_cheats 1`.
 
 The browser may release pointer lock on Escape or tab changes. Click inside the game to recapture it. Browser-reserved shortcuts remain controlled by your browser.
+
+<details>
+<summary>Hosting, technical limitations and previous build notes</summary>
 
 ## Hosting
 
@@ -251,3 +291,4 @@ Unavailable optional operator downloads no longer prevent a visible native menu.
 
 Native packaging no longer implies that all optional operator files are present. First-person hands, legs, body, head, material data and referenced texture files are checked together. Native match entry uses a complete resident operator; an unavailable saved cosmetic choice is preserved while a bundled operator is used for that match. First-person hands, third-person body and action voice resolve through the same fixed match identity. The previous missing-hands access violation was reproduced through the ordinary menu. Shipment, Hoth, Mos Eisley and Verdansk are tested through menu entry with the saved optional selection. Earlier startup skip fixes and map contents are retained.
 
+</details>
