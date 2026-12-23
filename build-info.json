@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5775216560,
-  "pack_sha256": "c1c0998d07ab76c62af3161a7321b214a61e8993a5e427a7bee0ce1d6512047f",
+  "download_bytes": 5775286736,
+  "pack_sha256": "fde182a2f491fc8cdf753a61bb9555b1435d2f0a755bdc51288c8a5f52d3e1fb",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-map-gas-1a5d9ec",
+  "revision": "windows-wall-stadium-dd6a93c",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-map-gas-1a5d9ec",
-    "private_source_commit": "1a5d9ec49ccec82b151a2716b57a452f1c79a7e4",
-    "shipping_core_sha256": "c1c0998d07ab76c62af3161a7321b214a61e8993a5e427a7bee0ce1d6512047f",
-    "frontend_sha256": "95e8ada9e16b1f923f93ca0e7eec18e92b24929107781ceb55311f23481ac1ae",
-    "focus": "Restored tactical map overlays, icons and gas visibility. Improved Verdansk frame times, collision streaming and movement around wrecked cars on Windows.",
-    "source_files_applied": 302,
+    "version": "windows-wall-stadium-dd6a93c",
+    "private_source_commit": "dd6a93cd543c4c6de713d179bc362ecb6b43a94e",
+    "shipping_core_sha256": "fde182a2f491fc8cdf753a61bb9555b1435d2f0a755bdc51288c8a5f52d3e1fb",
+    "frontend_sha256": "527087f7aa9bedf7871a296e824456905a7f516c99c54ab963e0dc5d262528f1",
+    "focus": "Improved frame pacing on contact with obstacles in Verdansk, Stadium roof collision and the out-of-bounds countdown audio.",
+    "source_files_applied": 5,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "0442ea765f9d109918084d918fd77e7704cce39d"
+    "data_commit": "d0a08a50f0e3e0d2f868f3f1b75d65c18746a5c5"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5775214496,
+  "pack_bytes": 5775284672,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1755,6 +1755,18 @@
       "frontend_sha256": "95e8ada9e16b1f923f93ca0e7eec18e92b24929107781ceb55311f23481ac1ae",
       "focus": "Restored tactical map overlays, icons and gas visibility. Improved Verdansk frame times, collision streaming and movement around wrecked cars on Windows.",
       "source_files_applied": 302,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_wall_stadium_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-wall-stadium-dd6a93c",
+      "private_source_commit": "dd6a93cd543c4c6de713d179bc362ecb6b43a94e",
+      "shipping_core_sha256": "fde182a2f491fc8cdf753a61bb9555b1435d2f0a755bdc51288c8a5f52d3e1fb",
+      "frontend_sha256": "527087f7aa9bedf7871a296e824456905a7f516c99c54ab963e0dc5d262528f1",
+      "focus": "Improved frame pacing on contact with obstacles in Verdansk, Stadium roof collision and the out-of-bounds countdown audio.",
+      "source_files_applied": 5,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
