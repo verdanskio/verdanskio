@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5739003748,
-  "pack_sha256": "68b75bd1461abc61bb5d128553952e525b3bc81b609b3f8737adf6243c6521ff",
+  "download_bytes": 5775216560,
+  "pack_sha256": "c1c0998d07ab76c62af3161a7321b214a61e8993a5e427a7bee0ce1d6512047f",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-frametime-1a1a5d5",
+  "revision": "windows-map-gas-1a5d9ec",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-frametime-1a1a5d5",
-    "private_source_commit": "1a1a5d5ae657e0e72066791f0680cd8486455edf",
-    "shipping_core_sha256": "68b75bd1461abc61bb5d128553952e525b3bc81b609b3f8737adf6243c6521ff",
-    "frontend_sha256": "83ee766b34788ef0b546aadf71e9f158c3b7b95602eff1cf4ec20221285fdc25",
-    "focus": "Reduced stutters while moving and turning in Verdansk. Improved collision streaming, foliage, vehicle and weapon loading. Restricted killbot to matches with cheats enabled. Added separate Split Screen and LAN choices in Local Co-op.",
-    "source_files_applied": 26,
+    "version": "windows-map-gas-1a5d9ec",
+    "private_source_commit": "1a5d9ec49ccec82b151a2716b57a452f1c79a7e4",
+    "shipping_core_sha256": "c1c0998d07ab76c62af3161a7321b214a61e8993a5e427a7bee0ce1d6512047f",
+    "frontend_sha256": "95e8ada9e16b1f923f93ca0e7eec18e92b24929107781ceb55311f23481ac1ae",
+    "focus": "Restored tactical map overlays, icons and gas visibility. Improved Verdansk frame times, collision streaming and movement around wrecked cars on Windows.",
+    "source_files_applied": 302,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "691ffe8c615a8d59952b502342b8e49ed4c0541f"
+    "data_commit": "0442ea765f9d109918084d918fd77e7704cce39d"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5739001700,
+  "pack_bytes": 5775214496,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1743,6 +1743,18 @@
       "frontend_sha256": "83ee766b34788ef0b546aadf71e9f158c3b7b95602eff1cf4ec20221285fdc25",
       "focus": "Reduced stutters while moving and turning in Verdansk. Improved collision streaming, foliage, vehicle and weapon loading. Restricted killbot to matches with cheats enabled. Added separate Split Screen and LAN choices in Local Co-op.",
       "source_files_applied": 26,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_map_gas_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-map-gas-1a5d9ec",
+      "private_source_commit": "1a5d9ec49ccec82b151a2716b57a452f1c79a7e4",
+      "shipping_core_sha256": "c1c0998d07ab76c62af3161a7321b214a61e8993a5e427a7bee0ce1d6512047f",
+      "frontend_sha256": "95e8ada9e16b1f923f93ca0e7eec18e92b24929107781ceb55311f23481ac1ae",
+      "focus": "Restored tactical map overlays, icons and gas visibility. Improved Verdansk frame times, collision streaming and movement around wrecked cars on Windows.",
+      "source_files_applied": 302,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
