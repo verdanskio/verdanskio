@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5775286736,
-  "pack_sha256": "fde182a2f491fc8cdf753a61bb9555b1435d2f0a755bdc51288c8a5f52d3e1fb",
+  "download_bytes": 6190466668,
+  "pack_sha256": "48385821db92db503d7d25fe014cbfeae532fb1b2e51cfcac36743879032fb51",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-wall-stadium-dd6a93c",
+  "revision": "windows-caldera-9ded399",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-wall-stadium-dd6a93c",
-    "private_source_commit": "dd6a93cd543c4c6de713d179bc362ecb6b43a94e",
-    "shipping_core_sha256": "fde182a2f491fc8cdf753a61bb9555b1435d2f0a755bdc51288c8a5f52d3e1fb",
-    "frontend_sha256": "527087f7aa9bedf7871a296e824456905a7f516c99c54ab963e0dc5d262528f1",
-    "focus": "Improved frame pacing on contact with obstacles in Verdansk, Stadium roof collision and the out-of-bounds countdown audio.",
-    "source_files_applied": 5,
+    "version": "windows-caldera-9ded399",
+    "private_source_commit": "9ded3997f2652b3028017e1f195e16c254aedb75",
+    "shipping_core_sha256": "48385821db92db503d7d25fe014cbfeae532fb1b2e51cfcac36743879032fb51",
+    "frontend_sha256": "02ded77fd0b460996ceceed9990f72a6f11e8c2022ddb64bc886d74a5a66ce24",
+    "focus": "Caldera Battle Royale with HD terrain, Peak bunker passages, vegetation, shallow water and splash effects.",
+    "source_files_applied": 162,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "d0a08a50f0e3e0d2f868f3f1b75d65c18746a5c5"
+    "data_commit": "430435cd15d1be4711797dc2a379687b48d7e621"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5775284672,
+  "pack_bytes": 6190464460,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1767,6 +1767,18 @@
       "frontend_sha256": "527087f7aa9bedf7871a296e824456905a7f516c99c54ab963e0dc5d262528f1",
       "focus": "Improved frame pacing on contact with obstacles in Verdansk, Stadium roof collision and the out-of-bounds countdown audio.",
       "source_files_applied": 5,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_caldera_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-caldera-9ded399",
+      "private_source_commit": "9ded3997f2652b3028017e1f195e16c254aedb75",
+      "shipping_core_sha256": "48385821db92db503d7d25fe014cbfeae532fb1b2e51cfcac36743879032fb51",
+      "frontend_sha256": "02ded77fd0b460996ceceed9990f72a6f11e8c2022ddb64bc886d74a5a66ce24",
+      "focus": "Caldera Battle Royale with HD terrain, Peak bunker passages, vegetation, shallow water and splash effects.",
+      "source_files_applied": 162,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
