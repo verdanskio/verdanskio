@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 5738590124,
-  "pack_sha256": "36a9ceb5ce779bbd47fd944af502bd879f6a32654e656eb14f54263c0b545b0e",
+  "download_bytes": 5739003748,
+  "pack_sha256": "68b75bd1461abc61bb5d128553952e525b3bc81b609b3f8737adf6243c6521ff",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-freight-fd88bf8",
+  "revision": "windows-frametime-1a1a5d5",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-freight-fd88bf8",
-    "private_source_commit": "fd88bf811d2dfd31e3e89c43355df547c61c6939",
-    "shipping_core_sha256": "36a9ceb5ce779bbd47fd944af502bd879f6a32654e656eb14f54263c0b545b0e",
-    "frontend_sha256": "47e7c849006c05633cb3d4f521626176b19ccde70493ce4662bf9e6547e91a12",
-    "focus": "Restored gas mask loot textures, enabled grenade reload interrupts and corrected fire indicator directions. Added killbot, matched distant tree shading and aligned operator heads. Windows startup icon, station freight train, canal terrain repairs, tree rendering, boundary warning, Cluster Strike zoom, vault camera and weapon updates. Restored missing parts, adjusted recoil and kept one X12.",
-    "source_files_applied": 29,
+    "version": "windows-frametime-1a1a5d5",
+    "private_source_commit": "1a1a5d5ae657e0e72066791f0680cd8486455edf",
+    "shipping_core_sha256": "68b75bd1461abc61bb5d128553952e525b3bc81b609b3f8737adf6243c6521ff",
+    "frontend_sha256": "83ee766b34788ef0b546aadf71e9f158c3b7b95602eff1cf4ec20221285fdc25",
+    "focus": "Reduced stutters while moving and turning in Verdansk. Improved collision streaming, foliage, vehicle and weapon loading. Restricted killbot to matches with cheats enabled. Added separate Split Screen and LAN choices in Local Co-op.",
+    "source_files_applied": 26,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "cadc976d3494fdaf608c439243ade2e60e7ed27d"
+    "data_commit": "691ffe8c615a8d59952b502342b8e49ed4c0541f"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 5738588076,
+  "pack_bytes": 5739001700,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1731,6 +1731,18 @@
       "frontend_sha256": "47e7c849006c05633cb3d4f521626176b19ccde70493ce4662bf9e6547e91a12",
       "focus": "Restored gas mask loot textures, enabled grenade reload interrupts and corrected fire indicator directions. Added killbot, matched distant tree shading and aligned operator heads. Windows startup icon, station freight train, canal terrain repairs, tree rendering, boundary warning, Cluster Strike zoom, vault camera and weapon updates. Restored missing parts, adjusted recoil and kept one X12.",
       "source_files_applied": 29,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_frametime_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-frametime-1a1a5d5",
+      "private_source_commit": "1a1a5d5ae657e0e72066791f0680cd8486455edf",
+      "shipping_core_sha256": "68b75bd1461abc61bb5d128553952e525b3bc81b609b3f8737adf6243c6521ff",
+      "frontend_sha256": "83ee766b34788ef0b546aadf71e9f158c3b7b95602eff1cf4ec20221285fdc25",
+      "focus": "Reduced stutters while moving and turning in Verdansk. Improved collision streaming, foliage, vehicle and weapon loading. Restricted killbot to matches with cheats enabled. Added separate Split Screen and LAN choices in Local Co-op.",
+      "source_files_applied": 26,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
