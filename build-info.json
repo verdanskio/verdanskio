@@ -1,8 +1,8 @@
 {
   "build_date": "2026-12-23",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 6681947632,
-  "pack_sha256": "559faa375ce111859b5e7cc5542c2509fff7379a63da2b1f0e3a1acf16e76a3e",
+  "download_bytes": 6802622036,
+  "pack_sha256": "deb6741cd06f44b1a5d29e4e896ce3dc19622d1d228aee5f6661a3de372b742e",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-caldera-0b07730",
+  "revision": "windows-caldera-8a7187f",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -302,16 +302,16 @@
   "exact_native_movement_constants": false,
   "latest_update": {
     "date": "2026-12-23",
-    "version": "windows-caldera-0b07730",
-    "private_source_commit": "0b0773089dcdd3871d5e554dc1d8d3e9d12b2d06",
-    "shipping_core_sha256": "559faa375ce111859b5e7cc5542c2509fff7379a63da2b1f0e3a1acf16e76a3e",
-    "frontend_sha256": "39e5559dd936b0af3abe48a5163a9939983169b20502114c25fa57552a41af58",
-    "focus": "Caldera waterfalls, riverbank vegetation, rocks, bridges, ladders and earlier building detail loading. Updated tactical map marker and Kar98k scope and camo.",
-    "source_files_applied": 38,
+    "version": "windows-caldera-8a7187f",
+    "private_source_commit": "8a7187f773b5c9ab2222a8be0c0be6877c076eab",
+    "shipping_core_sha256": "deb6741cd06f44b1a5d29e4e896ce3dc19622d1d228aee5f6661a3de372b742e",
+    "frontend_sha256": "52dcdd0ee8be87e24d64f49ac39c2ab1bb87313e276a16270ee2d2f9a95b4008",
+    "focus": "Caldera Gulag, working vertical ziplines, Peak stairs, terrain repairs and grounded props. Updated cache positions, vehicle map markers, deployment music, regional ambience and performance.",
+    "source_files_applied": 22,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "5ce80d98dacc854a3c3a7e2d32caaad36d9984a4"
+    "data_commit": "b57c0a1c9f94116700065f23d5cf34601e4cec5e"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 6681945248,
+  "pack_bytes": 6802619604,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1791,6 +1791,18 @@
       "frontend_sha256": "39e5559dd936b0af3abe48a5163a9939983169b20502114c25fa57552a41af58",
       "focus": "Caldera waterfalls, riverbank vegetation, rocks, bridges, ladders and earlier building detail loading. Updated tactical map marker and Kar98k scope and camo.",
       "source_files_applied": 38,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_caldera_gulag_20261223": {
+      "date": "2026-12-23",
+      "version": "windows-caldera-8a7187f",
+      "private_source_commit": "8a7187f773b5c9ab2222a8be0c0be6877c076eab",
+      "shipping_core_sha256": "deb6741cd06f44b1a5d29e4e896ce3dc19622d1d228aee5f6661a3de372b742e",
+      "frontend_sha256": "52dcdd0ee8be87e24d64f49ac39c2ab1bb87313e276a16270ee2d2f9a95b4008",
+      "focus": "Caldera Gulag, working vertical ziplines, Peak stairs, terrain repairs and grounded props. Updated cache positions, vehicle map markers, deployment music, regional ambience and performance.",
+      "source_files_applied": 22,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
