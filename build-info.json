@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-23",
+  "build_date": "2026-12-24",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 6802622036,
-  "pack_sha256": "deb6741cd06f44b1a5d29e4e896ce3dc19622d1d228aee5f6661a3de372b742e",
+  "download_bytes": 6985856644,
+  "pack_sha256": "444b8910aa763934f7e419b7f39f5167d131c3483d27a7973358872b42e8ae9b",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-caldera-8a7187f",
+  "revision": "windows-caldera-a3780b1",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -301,17 +301,17 @@
   "exact_native_material_parity": false,
   "exact_native_movement_constants": false,
   "latest_update": {
-    "date": "2026-12-23",
-    "version": "windows-caldera-8a7187f",
-    "private_source_commit": "8a7187f773b5c9ab2222a8be0c0be6877c076eab",
-    "shipping_core_sha256": "deb6741cd06f44b1a5d29e4e896ce3dc19622d1d228aee5f6661a3de372b742e",
-    "frontend_sha256": "52dcdd0ee8be87e24d64f49ac39c2ab1bb87313e276a16270ee2d2f9a95b4008",
-    "focus": "Caldera Gulag, working vertical ziplines, Peak stairs, terrain repairs and grounded props. Updated cache positions, vehicle map markers, deployment music, regional ambience and performance.",
-    "source_files_applied": 22,
+    "date": "2026-12-24",
+    "version": "windows-caldera-a3780b1",
+    "private_source_commit": "a3780b1d7ff26948ff534c38d86adb6d67993b1f",
+    "shipping_core_sha256": "444b8910aa763934f7e419b7f39f5167d131c3483d27a7973358872b42e8ae9b",
+    "frontend_sha256": "cee3aa9cf88b2ac9676803b356d247d5ef61442a3babcad07f251304aac6b378",
+    "focus": "Caldera gondolas, vertical cables and Peak rock corrections, cabin walls, cargo and stair fixes. 126-bot lobbies on Verdansk and Caldera, Fennec ADS recoil, kill icons, lighting, sound and bot updates.",
+    "source_files_applied": 97,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "b57c0a1c9f94116700065f23d5cf34601e4cec5e"
+    "data_commit": "441e00790ebe65e9438b89334ee6de488176f505"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 6802619604,
+  "pack_bytes": 6985854148,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1803,6 +1803,18 @@
       "frontend_sha256": "52dcdd0ee8be87e24d64f49ac39c2ab1bb87313e276a16270ee2d2f9a95b4008",
       "focus": "Caldera Gulag, working vertical ziplines, Peak stairs, terrain repairs and grounded props. Updated cache positions, vehicle map markers, deployment music, regional ambience and performance.",
       "source_files_applied": 22,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_caldera_lifts_20261224": {
+      "date": "2026-12-24",
+      "version": "windows-caldera-a3780b1",
+      "private_source_commit": "a3780b1d7ff26948ff534c38d86adb6d67993b1f",
+      "shipping_core_sha256": "444b8910aa763934f7e419b7f39f5167d131c3483d27a7973358872b42e8ae9b",
+      "frontend_sha256": "cee3aa9cf88b2ac9676803b356d247d5ef61442a3babcad07f251304aac6b378",
+      "focus": "Caldera gondolas, vertical cables and Peak rock corrections, cabin walls, cargo and stair fixes. 126-bot lobbies on Verdansk and Caldera, Fennec ADS recoil, kill icons, lighting, sound and bot updates.",
+      "source_files_applied": 97,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149
