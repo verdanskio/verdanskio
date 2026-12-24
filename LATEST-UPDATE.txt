@@ -1,3 +1,3 @@
 2026-12-24 - Verdanskio Windows update
 
-Caldera gondolas, vertical cables and Peak rock corrections, cabin walls, cargo and stair fixes. 126-bot lobbies on Verdansk and Caldera, Fennec ADS recoil, kill icons, lighting, sound and bot updates.
+Cheats-only give_money in Battle Royale, Precision Airstrike, deployable loadout markers and keybindings. Faster semi-auto fire, improved stair movement and flare performance, Verdansk Gulag on Caldera, gas, parachute, armor, loot, lighting and reload fixes.
