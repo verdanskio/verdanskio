@@ -1,8 +1,8 @@
 {
-  "build_date": "2026-12-24",
+  "build_date": "2026-12-26",
   "kind": "experimental Godot HTML5 prototype",
-  "download_bytes": 6986478444,
-  "pack_sha256": "0d1575d1ecba13a6412292aa884c8b833d8b6629dfbf0e6d4ea5f6c7a1a73b8e",
+  "download_bytes": 6987840696,
+  "pack_sha256": "67b5ba2bef8ba3b0a476497235d28c809d8699dd8b432e094917196e25b393ea",
   "checks": {
     "main_menu_ready": true,
     "verdansk_ready": true,
@@ -50,7 +50,7 @@
     "rifle_hidden_during_equipment": true,
     "original_frag_texture_layers_connected": 5
   },
-  "revision": "windows-support-a9f5588",
+  "revision": "windows-sprint-ff9822b",
   "settings_update": {
     "fov_slider_degrees": [
       60,
@@ -301,17 +301,17 @@
   "exact_native_material_parity": false,
   "exact_native_movement_constants": false,
   "latest_update": {
-    "date": "2026-12-24",
-    "version": "windows-support-a9f5588",
-    "private_source_commit": "a9f55880f86b43839cbd0d86dd5b3a77f04eb52b",
-    "shipping_core_sha256": "0d1575d1ecba13a6412292aa884c8b833d8b6629dfbf0e6d4ea5f6c7a1a73b8e",
-    "frontend_sha256": "d5cca2ffb1e2616d3765ffeb9bcba142d1dd62c4583b14ebd2617a62b78bd17d",
-    "focus": "Cheats-only give_money in Battle Royale, Precision Airstrike, deployable loadout markers and keybindings. Faster semi-auto fire, improved stair movement and flare performance, Verdansk Gulag on Caldera, gas, parachute, armor, loot, lighting and reload fixes.",
-    "source_files_applied": 27,
+    "date": "2026-12-26",
+    "version": "windows-sprint-ff9822b",
+    "private_source_commit": "ff9822bc0ae0462a175318e6e3eb5620ad35fe46",
+    "shipping_core_sha256": "67b5ba2bef8ba3b0a476497235d28c809d8699dd8b432e094917196e25b393ea",
+    "frontend_sha256": "cb8d01d7bcaa7e3f78d9bd06b3896d4c1f205138cc760f22cbac3977085c6c98",
+    "focus": "Adjust tactical sprint camera shake in Aim Settings (0-150%). Updated Weapons workbench, vehicle finishes, munitions box materials, lighting, airstrike audio and movement.",
+    "source_files_applied": 53,
     "packaged_runtime_boot_test": true,
     "browser_playability_tested_this_update": false,
     "bundled_original_operator_sets": 149,
-    "data_commit": "60139a907745291f6968c83beded3021da8f76c1"
+    "data_commit": "7a5a7e75b6eec618e347dd322be125f52646e37a"
   },
   "previous_verified_update": {
     "date": "2026-11-29",
@@ -352,7 +352,7 @@
     ],
     "native_movement_code_reconstructed": false
   },
-  "pack_bytes": 6986475948,
+  "pack_bytes": 6987838200,
   "operators": {
     "validated_skins": 149,
     "operator_groups": 69,
@@ -1827,6 +1827,18 @@
       "frontend_sha256": "d5cca2ffb1e2616d3765ffeb9bcba142d1dd62c4583b14ebd2617a62b78bd17d",
       "focus": "Cheats-only give_money in Battle Royale, Precision Airstrike, deployable loadout markers and keybindings. Faster semi-auto fire, improved stair movement and flare performance, Verdansk Gulag on Caldera, gas, parachute, armor, loot, lighting and reload fixes.",
       "source_files_applied": 27,
+      "packaged_runtime_boot_test": true,
+      "browser_playability_tested_this_update": false,
+      "bundled_original_operator_sets": 149
+    },
+    "windows_tactical_sprint_20261226": {
+      "date": "2026-12-26",
+      "version": "windows-sprint-ff9822b",
+      "private_source_commit": "ff9822bc0ae0462a175318e6e3eb5620ad35fe46",
+      "shipping_core_sha256": "67b5ba2bef8ba3b0a476497235d28c809d8699dd8b432e094917196e25b393ea",
+      "frontend_sha256": "cb8d01d7bcaa7e3f78d9bd06b3896d4c1f205138cc760f22cbac3977085c6c98",
+      "focus": "Adjust tactical sprint camera shake in Aim Settings (0-150%). Updated Weapons workbench, vehicle finishes, munitions box materials, lighting, airstrike audio and movement.",
+      "source_files_applied": 53,
       "packaged_runtime_boot_test": true,
       "browser_playability_tested_this_update": false,
       "bundled_original_operator_sets": 149

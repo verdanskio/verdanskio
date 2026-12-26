@@ -1,3 +1,3 @@
-2026-12-24 - Verdanskio Windows update
+2026-12-26 - Verdanskio Windows update
 
-Cheats-only give_money in Battle Royale, Precision Airstrike, deployable loadout markers and keybindings. Faster semi-auto fire, improved stair movement and flare performance, Verdansk Gulag on Caldera, gas, parachute, armor, loot, lighting and reload fixes.
+Adjust tactical sprint camera shake in Aim Settings (0-150%). Updated Weapons workbench, vehicle finishes, munitions box materials, lighting, airstrike audio and movement.
